@@ -2233,6 +2233,12 @@ let highlightedCards   = [];    // matching card elements in step-highlight mode
 let highlightStep      = -1;    // current step index (-1 = not yet stepped)
 let currentSearchMode   = 'concepts'; // 'papers' | 'concepts' | 'fulltext'
 
+function saveBrowseState() {
+  localStorage.setItem('llm-wiki-browse-state', JSON.stringify({
+    query, sortBy, activeTab, currentSearchMode
+  }));
+}
+
 // ── reading progress ──────────────────────────────────────────────────────
 let readProgress = {};
 try { readProgress = JSON.parse(localStorage.getItem('llm-wiki-reading-progress') || '{}'); } catch(e) {}
@@ -2333,14 +2339,29 @@ async function init() {
     byId[n.id] = n;
     if (n.arxiv) byArxiv[n.arxiv] = n;
   });
+  try {
+    const saved = JSON.parse(localStorage.getItem('llm-wiki-browse-state') || '{}');
+    if (typeof saved.query === 'string') query = saved.query;
+    if (['title', 'year', 'citations'].includes(saved.sortBy)) sortBy = saved.sortBy;
+    if (['all', 'by-theme', 'timeline', 'top-cited', 'agent'].includes(saved.activeTab)) {
+      activeTab = saved.activeTab;
+    }
+    if (['papers', 'concepts', 'fulltext'].includes(saved.currentSearchMode)) {
+      currentSearchMode = saved.currentSearchMode;
+    }
+  } catch (e) {}
+  searchEl.value = query;
+  updateSearchClearBtn();
   headerCount.textContent = `${notes.length} notes`;
-  setSearchMode(currentSearchMode || 'concepts');
+  setSearchMode(currentSearchMode);
 
   document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.tab === activeTab);
     btn.addEventListener('click', () => {
       activeTab = btn.dataset.tab;
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
+      saveBrowseState();
       render();
     });
   });
@@ -2446,6 +2467,7 @@ function matchesSearch(note, term) {
 
 function setSearchMode(mode) {
   currentSearchMode = mode;
+  saveBrowseState();
   document.querySelectorAll('.mode-btn').forEach(btn =>
     btn.classList.toggle('active', btn.dataset.mode === mode)
   );
@@ -2625,6 +2647,7 @@ function renderAll() {
   `;
   document.getElementById('sort-select').addEventListener('change', e => {
     sortBy = e.target.value;
+    saveBrowseState();
     render();
   });
 
@@ -3950,6 +3973,7 @@ searchEl.addEventListener('input', () => {
     clearCardHighlighting();
   }
   query = searchEl.value.trim();
+  saveBrowseState();
   if (!query) hideMatchNav();
   if (activeTab !== 'top-cited') render();
   updateSearchClearBtn();
