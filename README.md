@@ -133,7 +133,7 @@ Notes grouped by theme in the **By Theme** tab:
 - Dark: deep background (`#0d1117`), glowing colored nodes, high-contrast text
 - Light: clean white background, rich color nodes, dark labels
 - Preference saved between sessions via `localStorage` key `appearance`
-- Search text, search mode, sort order, and active view restored after reload
+- Search mode, sort order, and active view restored after reload; search text always starts cleared
 - All components respond: cards, graph nodes, citation bars, side panel, legends
 
 ### Reading Progress Tracker

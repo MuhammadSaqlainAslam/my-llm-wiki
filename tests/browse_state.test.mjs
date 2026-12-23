@@ -49,19 +49,20 @@ function createHarness(savedState) {
   };
 }
 
-test('valid browsing state is restored and tab changes persist', async () => {
+test('preferences restore but saved search text is cleared', async () => {
   const harness = createHarness({
     query: 'delta attention', sortBy: 'year', activeTab: 'by-theme',
     currentSearchMode: 'fulltext',
   });
   await harness.saveAndInit();
 
-  assert.equal(harness.query, 'delta attention');
-  assert.equal(harness.searchEl.value, 'delta attention');
+  assert.equal(harness.query, '');
+  assert.equal(harness.searchEl.value, '');
   assert.equal(harness.sortBy, 'year');
   assert.equal(harness.activeTab, 'by-theme');
   assert.equal(harness.currentSearchMode, 'fulltext');
   assert.equal(harness.headerCount.textContent, '1 notes');
+  assert.equal(JSON.parse(harness.store['llm-wiki-browse-state']).query, undefined);
 
   harness.listeners.timeline();
   assert.equal(harness.activeTab, 'timeline');
