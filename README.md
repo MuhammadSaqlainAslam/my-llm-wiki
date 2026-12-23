@@ -24,7 +24,7 @@ What makes this wiki distinct is a full citation intelligence layer on top of th
 
 > Citation counts sourced from [Semantic Scholar](https://semanticscholar.org). Last verified: December 2026. Auto-updated monthly via `python3 agent.py update-citations`.
 
-The most referenced note in the wiki is "Attention Is All You Need" with 98 backlinks — reflecting its foundational role across all modern LLM research.
+The most referenced note in the wiki is "Attention Is All You Need" with 99 backlinks — reflecting its foundational role across all modern LLM research.
 
 ---
 
@@ -234,13 +234,13 @@ Three search scope modes are available via the mode selector above the result ba
 - Clicking any backlink pill opens that note in the same panel
 - First 8 backlinks shown; click **"+X more"** to expand the full list
 - **← X** backlink count badge on every note card
-- Example: "Attention Is All You Need" shows ← 98, meaning 98 other notes reference it — the most central paper in the wiki
+- Example: "Attention Is All You Need" shows ← 99, meaning 99 other notes reference it — the most central paper in the wiki
 
 ---
 
 ## 📚 Wiki Contents
 
-[![Wiki Notes](https://img.shields.io/badge/dynamic/json?url=https://MuhammadSaqlainAslam.github.io/my-llm-wiki/notes.json&query=$.length&label=wiki+notes&color=7c3aed&style=flat&cacheSeconds=30)](https://MuhammadSaqlainAslam.github.io/my-llm-wiki) — 268 paper, reference, and research notes + 82 concept/glossary notes (350 total). Badge reads `notes.json` from the live site and auto-updates with each deploy.
+[![Wiki Notes](https://img.shields.io/badge/dynamic/json?url=https://MuhammadSaqlainAslam.github.io/my-llm-wiki/notes.json&query=$.length&label=wiki+notes&color=7c3aed&style=flat&cacheSeconds=30)](https://MuhammadSaqlainAslam.github.io/my-llm-wiki) — 272 paper, reference, and research notes + 82 concept/glossary notes (354 total). Badge reads `notes.json` from the live site and auto-updates with each deploy.
 
 ### Papers
 
@@ -266,12 +266,15 @@ Three search scope modes are available via the mode selector above the result ba
 | Byte Latent Transformer (BLT) | 2024 | ~232 | [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) |
 | Titans | 2025 | ~516 | [arXiv:2501.00663](https://arxiv.org/abs/2501.00663) |
 | Native Sparse DeltaNet | 2026 | — | [arXiv:2612.30355](https://arxiv.org/abs/2612.30355) |
+| DiffuMamba-H-8B | 2026 | — | [arXiv:2612.36106](https://arxiv.org/abs/2612.36106) |
 
 #### Scaling / Parameter Efficiency
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
 | Switch Transformers / Mixtral | 2022 | — | — |
+| Nested-MoE | 2026 | — | [arXiv:2612.37744](https://arxiv.org/abs/2612.37744) |
+| Beyond Token Balance | 2026 | — | [arXiv:2612.37069](https://arxiv.org/abs/2612.37069) |
 
 #### Hardware & Systems
 
@@ -297,6 +300,7 @@ Three search scope modes are available via the mode selector above the result ba
 | Sluice | 2026 | — | [arXiv:2612.36934](https://arxiv.org/abs/2612.36934) |
 | AttuneKV | 2026 | — | [arXiv:2612.37607](https://arxiv.org/abs/2612.37607) |
 | FuseSpec | 2026 | — | [arXiv:2612.37709](https://arxiv.org/abs/2612.37709) |
+| LinTree | 2026 | — | [arXiv:2612.34279](https://arxiv.org/abs/2612.34279) |
 
 #### Reasoning & RL
 

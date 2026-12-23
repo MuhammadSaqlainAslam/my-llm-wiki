@@ -18,7 +18,7 @@ the same per-mode warnings inline so nothing gets skipped.
 **Remote**: `github.com:MuhammadSaqlainAslam/my-llm-wiki.git`
 **Vertex AI**: configured via `ANTHROPIC_VERTEX_PROJECT_ID` / `VERTEX_REGION_CLAUDE_4_6_SONNET`
 in `.env` (region defaults to `europe-west1` in code if unset — see `.env.example`)
-**Notes**: 350 as of 2026-12-23 (`python3 -c "import json; print(len(json.load(open('docs/notes.json'))))"`)
+**Notes**: 354 as of 2026-12-23 (`python3 -c "import json; print(len(json.load(open('docs/notes.json'))))"`)
 
 ### Dependencies — always check first
 

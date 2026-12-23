@@ -24,6 +24,7 @@ AI research knowledge base — papers, concepts & intuitions. Artificial Intelli
 | [[Griffin]] | Google DeepMind hybrid: RG-LRU + local attention. Matches LLaMA-2 at 7× fewer training tokens. |
 | [[Titans]] | Test-time-written neural long-term memory + short-term attention. >2M context. |
 | [[Native Sparse DeltaNet]] | Hardware-paged recurrent memory: 53.0% 64K RULER accuracy, 5.9× sparse-training speedup, up to 85% less GPU memory. |
+| [[DiffuMamba-H-8B]] | Hybrid block diffusion: 26 Mamba-2 layers + 6 attention layers; 4.8× faster GSM8K than LLaDA. |
 | [[Mixture-of-Depths]] | Top-k tokens per layer — adaptive compute with a static graph. |
 | [[MegaByte]] | Multiscale global+local Transformers on raw bytes. Million-byte text/image/audio without a tokenizer. |
 | [[Byte Latent Transformer]] | Entropy-patched byte LLM: matches Llama 3 FLOP parity; patches are a second scaling axis. |
@@ -34,6 +35,8 @@ AI research knowledge base — papers, concepts & intuitions. Artificial Intelli
 | Article | One Line |
 |---|---|
 | [[Mixture-of-Experts]] | Decouple parameters from compute. Route tokens to specialized FFN subnetworks. |
+| [[Nested-MoE]] | One checkpoint exports nested intact-expert models: 97.1% teacher accuracy at half capacity and 45.9% less memory. |
+| [[Beyond Token Balance]] | Online expert-placement optimization: 18.0% lower latency on 8×A100 and 43.4% on 8×RTX 3090. |
 
 ## Hardware & Systems
 
@@ -62,6 +65,7 @@ AI research knowledge base — papers, concepts & intuitions. Artificial Intelli
 | [[Sluice]] | NUMA-local KV reload scheduling: 428 GB/s and 4.3–4.4× lower median reload TTFT. |
 | [[AttuneKV]] | One receiver token guides KV recomputation and retention: 2.92× faster TTFT with half the message KV. |
 | [[FuseSpec]] | Verify and draft in one target-model pass: 30–51% faster than DSpark with exact verification. |
+| [[LinTree]] | Query-guided 256-token compression for frozen backbones: 3.6–15.1× faster long-context inference. |
 | [[GraphRAG]] | Entity graph + community map-reduce for global corpus questions. |
 | [[HippoRAG]] | PageRank over a KG for multi-hop RAG in one retrieve. |
 
