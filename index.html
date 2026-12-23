@@ -2370,6 +2370,7 @@ async function init() {
   searchEl.value = query;
   updateSearchClearBtn();
   headerCount.textContent = `${notes.length} notes`;
+  loadWikiMeta();
   updateSearchModeLabels();
   setSearchMode(currentSearchMode);
 
@@ -2392,6 +2393,25 @@ async function init() {
   });
 
   render();
+}
+
+function formatWikiDate(value) {
+  if (!value) return 'Unavailable';
+  const date = new Date(`${String(value).slice(0, 10)}T00:00:00`);
+  if (Number.isNaN(date.getTime())) return String(value);
+  return new Intl.DateTimeFormat('en-GB', {
+    day: 'numeric', month: 'short', year: 'numeric'
+  }).format(date);
+}
+
+async function loadWikiMeta() {
+  try {
+    const response = await fetch('meta.json');
+    if (!response.ok) return;
+    const meta = await response.json();
+    document.getElementById('wiki-updated').textContent = formatWikiDate(meta.wiki_updated);
+    document.getElementById('citations-updated').textContent = formatWikiDate(meta.citations_updated);
+  } catch (e) {}
 }
 
 // ── format citation count ─────────────────────────────────────────────────
@@ -3304,9 +3324,14 @@ function renderAgent() {
         <div class="agent-stat-sub">arXiv · GitHub · blogs · YT · Scholar</div>
       </div>
       <div class="agent-stat-card">
-        <div class="agent-stat-label">Citations updated</div>
-        <div class="agent-stat-value" id="citations-updated" style="font-size:1.05rem">October 2026</div>
-        <div class="agent-stat-sub">Semantic Scholar live API</div>
+        <div class="agent-stat-label">Wiki content updated</div>
+        <div class="agent-stat-value" id="wiki-updated" style="font-size:1.05rem">—</div>
+        <div class="agent-stat-sub">Latest note publication date</div>
+      </div>
+      <div class="agent-stat-card">
+        <div class="agent-stat-label">Citations refreshed</div>
+        <div class="agent-stat-value" id="citations-updated" style="font-size:1.05rem">—</div>
+        <div class="agent-stat-sub">Latest Semantic Scholar update</div>
       </div>
     </div>
 
