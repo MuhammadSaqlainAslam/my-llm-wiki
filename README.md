@@ -262,9 +262,9 @@ Three search scope modes are available via the mode selector above the result ba
 | Griffin | 2024 | ~326 | [arXiv:2402.19427](https://arxiv.org/abs/2402.19427) |
 | Transformers are SSMs (Mamba-2) | 2024 | ~2,510 | [arXiv:2405.21060](https://arxiv.org/abs/2405.21060) |
 | xLSTM | 2024 | ~792 | [arXiv:2405.04517](https://arxiv.org/abs/2405.04517) |
-| MegaByte | 2023 | — | [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) |
-| Byte Latent Transformer (BLT) | 2024 | — | [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) |
-| Titans | 2025 | — | [arXiv:2501.00663](https://arxiv.org/abs/2501.00663) |
+| MegaByte | 2023 | ~227 | [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) |
+| Byte Latent Transformer (BLT) | 2024 | ~232 | [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) |
+| Titans | 2025 | ~516 | [arXiv:2501.00663](https://arxiv.org/abs/2501.00663) |
 
 #### Scaling / Parameter Efficiency
 
@@ -279,7 +279,7 @@ Three search scope modes are available via the mode selector above the result ba
 | FlashAttention | 2022 | ~6,427 | [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) |
 | FlashAttention-2 | 2023 | ~3,973 | [arXiv:2307.08691](https://arxiv.org/abs/2307.08691) |
 | FlashAttention-3 | 2024 | ~985 | [arXiv:2407.08608](https://arxiv.org/abs/2407.08608) |
-| BitNet b1.58 | 2024 | — | [arXiv:2402.17764](https://arxiv.org/abs/2402.17764) |
+| BitNet b1.58 | 2024 | ~574 | [arXiv:2402.17764](https://arxiv.org/abs/2402.17764) |
 | Hardware Acceleration for Neural Networks | 2025 | ~11 | [arXiv:2512.23914](https://arxiv.org/abs/2512.23914) |
 | Architecture-aware Kimi Delta Attention Inference on AMX CPUs | 2026 | — | [arXiv:2612.12960](https://arxiv.org/abs/2612.12960) |
 
@@ -290,16 +290,16 @@ Three search scope modes are available via the mode selector above the result ba
 | Medusa | 2024 | ~1,250 | [arXiv:2401.10774](https://arxiv.org/abs/2401.10774) |
 | EAGLE | 2024 | ~907 | [arXiv:2401.15077](https://arxiv.org/abs/2401.15077) |
 | Speculative Decoding | 2025 | ~6 | [arXiv:2601.11580](https://arxiv.org/abs/2601.11580) |
-| KV Cache Optimization | 2026 | ~1 | [arXiv:2603.20397](https://arxiv.org/abs/2603.20397) |
-| Native Sparse Attention (NSA) | 2025 | — | [arXiv:2502.11089](https://arxiv.org/abs/2502.11089) |
-| YOCO | 2024 | — | [arXiv:2405.05254](https://arxiv.org/abs/2405.05254) |
+| KV Cache Optimization | 2026 | ~9 | [arXiv:2603.20397](https://arxiv.org/abs/2603.20397) |
+| Native Sparse Attention (NSA) | 2025 | ~723 | [arXiv:2502.11089](https://arxiv.org/abs/2502.11089) |
+| YOCO | 2024 | ~224 | [arXiv:2405.05254](https://arxiv.org/abs/2405.05254) |
 
 #### Reasoning & RL
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
 | Chain-of-Thought Prompting | 2022 | ~25,444 | [arXiv:2201.11903](https://arxiv.org/abs/2201.11903) |
-| ReAct: Reasoning + Acting | 2022 | ~4,500 | [arXiv:2210.03629](https://arxiv.org/abs/2210.03629) |
+| ReAct: Reasoning + Acting | 2022 | ~12,685 | [arXiv:2210.03629](https://arxiv.org/abs/2210.03629) |
 | DeepSeek-R1 | 2025 | ~6,873 | [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) |
 
 #### Fine-tuning & Alignment
@@ -401,7 +401,18 @@ python3 -m pip install -r requirements.txt
 cp .env.example .env   # LLM modes only (agent.py / build_wiki.py)
 ```
 
-`build.py` needs `pyyaml` + `markdown`. `agent.py` / `build_wiki.py` also need `anthropic` (and `pymupdf` for PDFs).
+`build.py` needs `pyyaml` + `markdown`. `agent.py` / `build_wiki.py` also need `anthropic` (and `pymupdf` for PDFs). The build also regenerates `docs/notes.json` and synchronizes README note totals, backlink counts, and arXiv-linked citation figures.
+
+### Validation
+
+```bash
+python3 -m unittest discover -s tests -v
+node --test tests/browse_state.test.mjs
+python3 build.py
+git diff --exit-code
+```
+
+The validation workflow runs these checks on every push and pull request. Deployment waits for validation to pass.
 
 ---
 
@@ -471,13 +482,15 @@ Scans every `cited_by_details` block across the wiki and verifies each arXiv ID 
 | Blogs | Karpathy, Lilian Weng, HuggingFace, Distill | Web fetch |
 | YouTube | Lecture transcripts (yt-dlp) | Free |
 
-### Why Manual Over Automated
+### Why Content Ingestion Stays Manual
 
-The agent is intentionally triggered manually rather than running on a cron schedule:
+LLM-driven content ingestion is intentionally triggered manually:
 - Full control over what enters the knowledge base
 - No unnecessary server load on shared infrastructure
-- Every update is intentional and visible
+- Every content update is intentional and visible
 - API credits used only when needed
+
+Citation counts are the exception: `.github/workflows/update-citations.yml` runs the deterministic refresh monthly and on demand. It requires no LLM credentials, validates the repository first, and uses the workflow's built-in `GITHUB_TOKEN` to commit and push changes.
 
 ### Agent Log
 

@@ -7,8 +7,10 @@ import subprocess
 import sys
 from pathlib import Path
 
-WIKI_DIR = Path(__file__).parent / "wiki"
-DOCS_DIR = Path(__file__).parent / "docs"
+ROOT_DIR = Path(__file__).parent
+WIKI_DIR = ROOT_DIR / "wiki"
+DOCS_DIR = ROOT_DIR / "docs"
+README_PATH = ROOT_DIR / "README.md"
 
 
 def ensure_deps():
@@ -261,7 +263,55 @@ def file_id(path: Path) -> str:
     return path.stem.replace(" ", "-")
 
 
-def build():
+def render_readme_stats(readme, notes):
+    glossary_count = sum("glossary" in n["tags"] for n in notes)
+    research_count = len(notes) - glossary_count
+    readme = re.sub(
+        r"\d+ paper, reference, and research notes \+ \d+ concept/glossary notes \(\d+ total\)",
+        f"{research_count} paper, reference, and research notes + "
+        f"{glossary_count} concept/glossary notes ({len(notes)} total)",
+        readme,
+    )
+
+    most_linked = max(notes, key=lambda n: len(n.get("backlinks", [])))
+    backlink_count = len(most_linked.get("backlinks", []))
+    readme = re.sub(r"with \d+ backlinks", f"with {backlink_count} backlinks", readme)
+    readme = re.sub(
+        r"shows ← \d+, meaning \d+ other notes",
+        f"shows ← {backlink_count}, meaning {backlink_count} other notes",
+        readme,
+    )
+
+    citations_by_arxiv = {}
+    for note in notes:
+        count = note.get("citation_count")
+        if note.get("arxiv") and count is not None:
+            citations_by_arxiv[note["arxiv"]] = max(
+                count, citations_by_arxiv.get(note["arxiv"], 0)
+            )
+
+    lines = []
+    for line in readme.splitlines():
+        match = re.search(r"arxiv\.org/abs/(\d{4}\.\d{4,5})", line)
+        if line.startswith("|") and match and match.group(1) in citations_by_arxiv:
+            cells = line.split("|")
+            count = citations_by_arxiv[match.group(1)]
+            curated = " (curated)" if "(curated)" in cells[3] else ""
+            cells[3] = f" ~{count:,}{curated} " if count > 0 or curated else " — "
+            line = "|".join(cells)
+        lines.append(line)
+    return "\n".join(lines) + "\n"
+
+
+def sync_readme(notes):
+    original = README_PATH.read_text(encoding="utf-8")
+    updated = render_readme_stats(original, notes)
+    if updated != original:
+        README_PATH.write_text(updated, encoding="utf-8")
+        print(f"Updated README statistics → {README_PATH}")
+
+
+def build(update_readme=True):
     ensure_deps()
     import markdown as md_lib
 
@@ -343,6 +393,8 @@ def build():
     out_path = DOCS_DIR / "notes.json"
     out_path.write_text(json.dumps(notes, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Processed {len(notes)} notes → {out_path}")
+    if update_readme:
+        sync_readme(notes)
 
     # Warn about broken wikilinks so authors notice them at build time.
     # Normalize everything to lowercase-with-hyphens for comparison.

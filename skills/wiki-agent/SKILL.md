@@ -66,6 +66,7 @@ Prefer reviewing the commit (`git show`) then `git push origin main` over `--pus
   `raw/`, asks Claude to write a structured note, saves to `wiki/`. Used when a paper was
   added via the `download_pdf` tool (raw PDF only, no note yet).
 - `build.py` — deterministic `wiki/*.md` → `docs/notes.json` compiler for the graph viewer.
+  It also synchronizes README note totals, backlink counts, and arXiv-linked citation figures.
   Always run this after ANY manual edit to a `.md` file — it's what makes edits visible on
   the live demo.
 
@@ -146,7 +147,7 @@ never rely on web-search absence as a hallucination signal.
 ```bash
 python3 agent.py update-citations
 ```
-**Deterministic, no LLM.** Fetches fresh `citation_count` values from Semantic Scholar
+**Deterministic, no LLM.** Runs automatically through the monthly GitHub Actions workflow and can also be run manually. Fetches fresh `citation_count` values from Semantic Scholar
 (`fetch_citations_bulk`) and writes them into each note's frontmatter
 (`update_citations_in_wiki`). Auto-commits locally **if any counts changed** — same
 `results["added"]` gate as the LLM modes, not unconditional. Review and push manually,
