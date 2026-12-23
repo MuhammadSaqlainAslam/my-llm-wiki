@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-19"
 title: "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving"
 authors: "Ruoyu Qin, Zheming Li, Weiran He, Mingxing Zhang, Yongwei Wu, Weimin Zheng, Xinran Xu (Moonshot AI / Tsinghua)"

@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-11"
 title: "Vegas: Self-Speculative Decoding with Verification-Guided Sparse Attention"
 authors: "Yikang Yue, Yuqi Xue, Jian Huang"

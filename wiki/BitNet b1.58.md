@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-19"
 title: "The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits (BitNet b1.58)"
 authors: "Shuming Ma, Hongyu Wang, Lingxiao Ma, Lei Wang, Wenhui Wang, Shaohan Huang, Li Dong, Ruiping Wang, Jilong Xue, Furu Wei (Microsoft Research / UCAS)"

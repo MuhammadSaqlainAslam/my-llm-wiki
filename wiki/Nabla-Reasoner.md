@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-13"
 title: "∇-Reasoner: LLM Reasoning via Test-Time Gradient Descent in Latent Space"
 authors: "Peihao Wang, Ruisi Cai, Zhen Wang, Hongyuan Mei, Qiang Liu, Pan Li, Zhangyang Wang"

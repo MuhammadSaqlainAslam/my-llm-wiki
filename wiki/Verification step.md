@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "Verification Step"
 tags: [speculative-decoding, inference, sampling]

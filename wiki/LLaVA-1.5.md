@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-21"
 title: "Improved Baselines with Visual Instruction Tuning"
 authors: "Liu, Li, Li, Lee"

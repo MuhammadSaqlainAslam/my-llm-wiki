@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-29"
 title: "Diffusion for World Modeling: Visual Details Matter in Atari"
 authors: "Alonso, Jelley, Micheli, Kanervisto, Storkey, Pearce, Fleuret"

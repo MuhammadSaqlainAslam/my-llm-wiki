@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-19"
 title: "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models"
 authors: "Bernal Jiménez Gutiérrez, Yiheng Shu, Yu Gu, Michihiro Yasunaga, Yu Su (OSU / collaborators)"

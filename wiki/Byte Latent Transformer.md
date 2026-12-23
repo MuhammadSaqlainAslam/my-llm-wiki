@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-19"
 title: "Byte Latent Transformer: Patches Scale Better Than Tokens"
 authors: "Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, Benjamin Muller, Margaret Li, Chunting Zhou, Lili Yu, Jason Weston, Luke Zettlemoyer, Gargi Ghosh, Mike Lewis, Ari Holtzman, Srinivasan Iyer (Meta FAIR / UW / UChicago)"

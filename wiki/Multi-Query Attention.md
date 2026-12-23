@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "Multi-Query Attention (MQA)"
 tags: [attention, kv-cache, gqa, efficiency]

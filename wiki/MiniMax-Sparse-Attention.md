@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-13"
 title: "MiniMax Sparse Attention"
 authors: "Xunhao Lai, Weiqi Xu, Yufeng Yang, Qiaorui Chen, Yang Xu, Lunbin Zeng, Xiaolong Li, Haohai Sun, Haichao Zhu, Vito Zhang, Jinkai Hu, Jiayao Li, et al. (MiniMax)"

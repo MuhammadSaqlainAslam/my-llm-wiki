@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "IO-Awareness"
 tags: [glossary, hardware, attention, efficiency, memory]

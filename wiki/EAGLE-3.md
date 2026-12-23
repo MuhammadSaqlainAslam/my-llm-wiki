@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-08-02"
 title: "EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test"
 authors: "Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang"

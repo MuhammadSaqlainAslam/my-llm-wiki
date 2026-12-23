@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-30"
 title: "Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters"
 authors: "StepFun (Ailin Huang, Ang Li, Aobo Kong, et al.)"

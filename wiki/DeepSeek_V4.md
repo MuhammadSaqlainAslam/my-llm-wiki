@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-04-28"
 title: "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence"
 authors: "DeepSeek-AI"

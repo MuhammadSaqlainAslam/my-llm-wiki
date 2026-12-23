@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-29"
 title: "Mastering Diverse Domains through World Models"
 authors: "Hafner, Pasukonis, Ba, Lillicrap"

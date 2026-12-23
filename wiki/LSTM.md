@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "Long Short-Term Memory (LSTM)"
 tags: [rnn, recurrence, gating, history, language-model]

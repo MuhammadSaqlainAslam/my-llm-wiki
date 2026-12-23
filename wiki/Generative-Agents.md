@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-08-14"
 title: "Generative Agents: Interactive Simulacra of Human Behavior"
 authors: "Joon Sung Park, Joseph C. O'Brien, Carrie J. Cai, Meredith Ringel Morris, Percy Liang, Michael S. Bernstein"

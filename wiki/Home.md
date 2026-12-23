@@ -1,3 +1,7 @@
+---
+note_type: navigation
+---
+
 # LLM Wiki
 
 AI research knowledge base — papers, concepts & intuitions. Artificial Intelligence Research Center, Hon Hai Research Institute.

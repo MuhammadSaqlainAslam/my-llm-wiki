@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-06-03"
 title: "Softmax"
 tags: [glossary, activation-functions]

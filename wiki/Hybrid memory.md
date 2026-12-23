@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "Hybrid Memory (KV-Cache Tiering)"
 tags: [kv-cache, paging, hbm, dram, nvme]

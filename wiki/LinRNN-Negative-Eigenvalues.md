@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-16"
 title: "Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues"
 authors: "Riccardo Grazzi, Julien Siems, Arber Zela, Jörg K. H. Franke, Frank Hutter, Massimiliano Pontil"

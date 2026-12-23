@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-06-03"
 title: "DeltaNet"
 tags: [glossary, linear-attention]

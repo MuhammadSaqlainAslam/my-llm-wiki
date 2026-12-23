@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Retention Mechanism"
 tags: [glossary, retnet, linear-attention, recurrence, efficiency]

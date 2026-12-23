@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-09-01"
 title: "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents"
 authors: "Yi Yu, Liuyi Yao, Yuexiang Xie, Q. Tan, Jiaqi Feng, Yaliang Li, Libing Wu"

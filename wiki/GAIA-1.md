@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-29"
 title: "GAIA-1: A Generative World Model for Autonomous Driving"
 authors: "Hu, Russell, Yeo, Murez, Fedoseev, Kendall, Shotton, Corrado"

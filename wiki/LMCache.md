@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-19"
 title: "LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference"
 authors: "Yuhan Liu, Yihua Cheng, Jiayi Yao, Yuwei An, Xiaokun Chen, Shaoting Feng, Yuyang Huang, Samuel Shen, Rui Zhang, Kuntai Du, Junchen Jiang"

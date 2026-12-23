@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-12-23"
 title: "LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference"
 authors: "Elisabeth Fink"

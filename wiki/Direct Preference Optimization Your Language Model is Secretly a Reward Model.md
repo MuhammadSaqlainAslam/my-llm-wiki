@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-10"
 title: "Direct Preference Optimization: Your Language Model is Secretly a Reward Model"
 aliases: ["DPO", "Direct-Preference-Optimization"]

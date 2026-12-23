@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "mLSTM (matrix xLSTM cell)"
 tags: [xlstm, lstm, matrix-memory, parallelizable]

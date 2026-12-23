@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-08-14"
 title: "Reflexion: Language Agents with Verbal Reinforcement Learning"
 authors: "Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik Narasimhan, Shunyu Yao"

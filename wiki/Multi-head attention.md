@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Multi-Head Attention (MHA)"
 tags: [glossary, attention, transformer, architecture, foundational]

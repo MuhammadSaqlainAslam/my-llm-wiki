@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-04-28"
 title: "State Space Model (SSM)"
 tags: [ssm, recurrence, math, linear-systems, mamba]

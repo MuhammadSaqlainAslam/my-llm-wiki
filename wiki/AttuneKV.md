@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-12-23"
 title: "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference"
 authors: "Hung-Chun Lin, Ching-Lun Tai, Cheng-Yeh Chen, Yuan-Hsiang Lu, Raghupathy Sivakumar"

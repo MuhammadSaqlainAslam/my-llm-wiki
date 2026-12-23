@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-21"
 title: "MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models"
 authors: "Zhu, Chen, Shen, Li, Elhoseiny"

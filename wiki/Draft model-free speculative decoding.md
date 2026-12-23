@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Draft-Model-Free Speculative Decoding"
 tags: [glossary, speculative-decoding, medusa, inference, efficiency]

@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "GPU (Graphics Processing Unit)"
 tags: [hardware, gpu, parallelism, tensor-cores]

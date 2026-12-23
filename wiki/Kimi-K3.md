@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-30"
 title: "Kimi K3: Open Frontier Intelligence"
 authors: "Kimi Team, Moonshot AI"

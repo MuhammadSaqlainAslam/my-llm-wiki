@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-04-28"
 title: "Switch Transformers / Mixtral of Experts"
 arxiv: "2101.03961"

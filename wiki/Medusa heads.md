@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Medusa Heads"
 tags: [glossary, medusa, speculative-decoding, inference, decoding-heads]

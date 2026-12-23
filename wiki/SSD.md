@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-06-03"
 title: "Structured State Space Duality (SSD)"
 tags: [glossary, ssm, mamba, linear-attention, efficient-transformers]

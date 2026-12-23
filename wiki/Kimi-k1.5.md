@@ -1,4 +1,5 @@
 ---
+note_type: paper
 title: "Kimi k1.5: Scaling Reinforcement Learning with LLMs"
 authors: "Kimi Team (Moonshot AI)"
 year: "2025"

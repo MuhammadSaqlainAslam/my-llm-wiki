@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-04-28"
 title: "Load Balancing Loss"
 tags: [moe, training, routing, regularization]

@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-08-14"
 title: "Gorilla: Large Language Model Connected with Massive APIs"
 authors: "Shishir G. Patil, Tianjun Zhang, Xin Wang, Joseph E. Gonzalez"

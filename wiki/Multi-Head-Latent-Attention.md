@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-10"
 title: "Multi-Head Latent Attention"
 year: "2024"

@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-08"
 title: "LoRA-X: Bridging Foundation Models with Training-Free Cross-Model Adaptation"
 authors: "Farzad Farhadzadeh, Debasmit Das, Shubhankar Borse, Fatih Porikli"

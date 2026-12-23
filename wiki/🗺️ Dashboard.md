@@ -1,4 +1,5 @@
 ---
+note_type: navigation
 created: "2026-04-28"
 title: "Dashboard"
 tags: [meta, dashboard]

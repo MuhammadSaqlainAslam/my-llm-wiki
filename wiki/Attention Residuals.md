@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-30"
 title: "Attention Residuals"
 authors: "Kimi Team, Guangyu Chen, Yu Zhang, Jianlin Su, et al."

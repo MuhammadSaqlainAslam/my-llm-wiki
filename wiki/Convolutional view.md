@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Convolutional View of SSMs"
 tags: [glossary, ssm, s4, convolution, training, parallelism]

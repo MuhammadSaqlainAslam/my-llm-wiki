@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Medusa-2"
 tags: [glossary, medusa, speculative-decoding, inference, fine-tuning]

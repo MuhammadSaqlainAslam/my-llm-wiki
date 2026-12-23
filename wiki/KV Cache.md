@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-04-28"
 title: "KV Cache"
 tags: [inference, attention, memory, bottleneck]

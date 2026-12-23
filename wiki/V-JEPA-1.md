@@ -1,4 +1,5 @@
 ---
+note_type: navigation
 created: "2026-06-29"
 title: "Revisiting Feature Prediction for Learning Visual Representations from Video"
 authors: "Bardes, Garrido, Ponce, Chen, Rabbat, LeCun, Assran, Ballas"

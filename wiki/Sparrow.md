@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-08-02"
 title: "Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models"
 authors: "Yang Zhou, Ranajoy Sadhukhan, Zhaofeng Sun, Zhuoming Chen, Souvik Kundu, Saket Dingliwal, Sai Muralidhar Jayanthi, Aram Galstyan, Haizhong Zheng, Beidi Chen"

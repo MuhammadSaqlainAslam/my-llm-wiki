@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-12-23"
 title: "Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes"
 authors: "Achref Rebai, Marco Canini"

@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-28"
 title: "Gated DeltaNet"
 tags: [glossary, ssm, linear-attention, memory, recurrent-models]

@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "Cache Compression"
 tags: [kv-cache, inference, quantization, low-rank]

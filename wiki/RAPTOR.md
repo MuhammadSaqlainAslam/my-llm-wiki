@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-08-14"
 title: "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval"
 authors: "Parth Sarthi, Salman Abdullah, Aditi Tuli, Shubh Khanna, Anna Goldie, Christopher D. Manning"

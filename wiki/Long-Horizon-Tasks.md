@@ -1,4 +1,5 @@
 ---
+note_type: paper
 title: "On Training Large Language Models for Long-Horizon Tasks: An Empirical Study of Horizon Length"
 authors: "Sunghwan Kim, Junhee Cho, Beong-woo Kwak, Taeyoon Kwon, Liang Wang, Nan Yang, Xingxing Zhang, Furu Wei, Jinyoung Yeo"
 year: "2026"

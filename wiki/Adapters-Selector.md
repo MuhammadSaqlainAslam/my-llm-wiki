@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-08"
 title: "Adapters Selector: Cross-domains and Multi-tasks LoRA Modules Integration Usage Method"
 authors: "Yimin Tian, Bolin Zhang, Zhiying Tu, Dianhui Chu"

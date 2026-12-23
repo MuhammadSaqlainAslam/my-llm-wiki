@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Pallas Kernel"
 tags: [glossary, hardware, tpu, jax, google, kernel-programming]

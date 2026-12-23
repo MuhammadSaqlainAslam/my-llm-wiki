@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-12-23"
 title: "Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging"
 authors: "Lele Yang, Muxi Diao, Zhonghao Yan, Jiankang Chen, Bin Wen, Tingting Gao, Wentao Zhang, Kongming Liang, Zhanyu Ma, Weiran Xu"

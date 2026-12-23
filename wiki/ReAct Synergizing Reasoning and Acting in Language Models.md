@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-10"
 title: "ReAct: Synergizing Reasoning and Acting in Language Models"
 aliases: ["ReAct"]

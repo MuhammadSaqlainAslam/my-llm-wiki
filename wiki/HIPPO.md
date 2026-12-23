@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "HiPPO (High-order Polynomial Projection Operators)"
 tags: [glossary, ssm, s4, mathematics, long-range, theory]

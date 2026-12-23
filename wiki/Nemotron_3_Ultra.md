@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-17"
 title: "Nemotron 3 Ultra"
 authors: "NVIDIA"

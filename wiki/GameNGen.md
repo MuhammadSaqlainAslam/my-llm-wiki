@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-29"
 title: "Diffusion Models Are Real-Time Game Engines"
 authors: "Valevski, Leviathan, Arar, Fruchter"

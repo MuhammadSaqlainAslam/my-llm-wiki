@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-08-14"
 title: "Finetuned Language Models Are Zero-Shot Learners"
 authors: "Jason Wei, Maarten Bosma, Vincent Y. Zhao, Kelvin Guu, Adams Wei Yu, Brian Lester, Nan Du, Andrew M. Dai, Quoc V. Le"

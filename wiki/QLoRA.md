@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-10"
 title: "QLoRA: Efficient Finetuning of Quantized LLMs"
 year: "2023"

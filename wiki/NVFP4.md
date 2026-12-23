@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-04-28"
 title: "NVFP4"
 tags: [quantization, training, hardware, nvidia, precision]

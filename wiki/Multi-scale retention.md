@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Multi-Scale Retention (MSR)"
 tags: [glossary, retnet, attention, multi-head, efficiency]

@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-28"
 title: "Gated Linear Attention (GLA)"
 tags: [glossary, attention, linear-attention, ssm, efficient-transformers]

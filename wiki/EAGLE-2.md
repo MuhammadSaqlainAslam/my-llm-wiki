@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-08-02"
 title: "EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees"
 authors: "Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang"

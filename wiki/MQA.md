@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "MQA (Multi-Query Attention)"
 tags: [glossary, attention, efficiency, kv-cache, inference]

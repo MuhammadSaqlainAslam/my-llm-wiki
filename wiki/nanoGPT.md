@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-05-22"
 title: nanoGPT
 tags: [transformer, language model, GPT-2, training, deep learning, neural network, educational]

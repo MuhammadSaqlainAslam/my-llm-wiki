@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-12-23"
 title: "Architecture-aware Kimi Delta Attention Inference on AMX CPUs"
 authors: "Yukun Zhou, Yiming Qiao, Guangxin He"

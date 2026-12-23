@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Tree Attention"
 tags: [glossary, medusa, speculative-decoding, inference, tree, verification]

@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-05-22"
 title: micrograd
 tags: [autograd, backpropagation, deep learning, neural network, educational, scalar]

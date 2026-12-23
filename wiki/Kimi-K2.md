@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-06"
 title: "Kimi K2: Open Agentic Intelligence"
 authors: "Kimi Team, Moonshot AI"

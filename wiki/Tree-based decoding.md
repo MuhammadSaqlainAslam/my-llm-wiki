@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Tree-Based Decoding"
 tags: [glossary, speculative-decoding, inference, eagle, medusa, tree]

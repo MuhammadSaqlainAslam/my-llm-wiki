@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-09-01"
 title: "Memory for Autonomous LLM Agents: Mechanisms, Evaluation, and Emerging Frontiers"
 authors: "Pengfei Du"

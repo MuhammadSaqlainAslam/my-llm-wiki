@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-10"
 title: "Few-Shot Learners (GPT-3)"
 year: "2020"

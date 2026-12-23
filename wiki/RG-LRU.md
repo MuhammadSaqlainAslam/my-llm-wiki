@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "RG-LRU (Real-Gated Linear Recurrent Unit)"
 tags: [glossary, griffin, rnn, recurrence, gating, efficiency]

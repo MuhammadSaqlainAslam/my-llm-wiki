@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-12-23"
 title: "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone"
 authors: "Vaibhav Singh, Pierre-André Noël, Torsten Scholak, Eugene Belilovsky, Oleksiy Ostapenko"

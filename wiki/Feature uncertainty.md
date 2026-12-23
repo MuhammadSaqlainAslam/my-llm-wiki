@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Feature Uncertainty"
 tags: [glossary, eagle, speculative-decoding, inference, hidden-state]

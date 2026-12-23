@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "LRU (Linear Recurrent Unit)"
 tags: [glossary, rnn, recurrence, efficiency, complex-valued]

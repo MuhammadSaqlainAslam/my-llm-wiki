@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-24"
 title: "Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention"
 authors: "Hatamizadeh, Choi, Kautz"

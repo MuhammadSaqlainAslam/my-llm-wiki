@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-11"
 title: "QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache"
 authors: "Rishabh Tiwari, Haocheng Xi, Aditya Tomar, Coleman Hooper, Sehoon Kim, Maxwell Horton, Mahyar Najibi, Michael W. Mahoney, Kurt Keutzer, Amir Gholami"

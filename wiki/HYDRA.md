@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-08-02"
 title: "Hydra: Sequentially-Dependent Draft Heads for Medusa Decoding"
 authors: "Zachary Ankner, Rishab Parthasarathy, Aniruddha Nrusimha, Christopher Rinard, Jonathan Ragan-Kelley, William Brandon"

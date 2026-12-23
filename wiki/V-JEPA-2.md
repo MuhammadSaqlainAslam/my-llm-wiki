@@ -1,4 +1,5 @@
 ---
+note_type: navigation
 created: "2026-06-29"
 title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
 authors: "Assran, Bardes, Fan, Garrido, Howes, et al. (Meta)"

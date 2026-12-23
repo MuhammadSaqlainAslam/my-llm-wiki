@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Break the Sequential Dependency of LLM Inference Using Lookahead Decoding"
 authors: "Yichao Fu, Peter Bailis, Ion Stoica, Hao Zhang"

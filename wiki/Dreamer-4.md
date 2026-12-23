@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-29"
 title: "Training Agents Inside of Scalable World Models"
 authors: "Hafner, Yan, Lillicrap"

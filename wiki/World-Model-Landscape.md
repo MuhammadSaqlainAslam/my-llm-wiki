@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-29"
 title: "The World Model Landscape (2019-2026)"
 authors: "Bessemer Venture Partners (Nagda, Ma, Goldberg)"

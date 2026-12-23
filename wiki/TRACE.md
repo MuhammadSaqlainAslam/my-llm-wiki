@@ -1,4 +1,5 @@
 ---
+note_type: paper
 title: "Beyond the Final Answer: Evaluating the Reasoning Trajectories of Tool-Augmented Agents"
 authors: "Wonjoong Kim, Sangwu Park, Yeonjun In, Sein Kim, Dongha Lee, Chanyoung Park"
 year: "2025"

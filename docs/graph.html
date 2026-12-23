@@ -1282,7 +1282,8 @@ async function main() {
         ? `<a class="panel-action-btn primary" href="https://arxiv.org/abs/${esc(d.arxiv)}" target="_blank" rel="noopener">📄 Read on arXiv</a>`
         : '';
       const wikiBtn = `<a class="panel-action-btn" href="index.html#${esc(id)}" target="_blank" rel="noopener">🔗 Open in wiki</a>`;
-      panelActions.innerHTML = arxivBtn + wikiBtn;
+      const fullBtn = `<a class="panel-action-btn" href="note.html?id=${encodeURIComponent(id)}" target="_blank" rel="noopener">Full article →</a>`;
+      panelActions.innerHTML = arxivBtn + wikiBtn + fullBtn;
     }
 
     panelBody.innerHTML = resolveWikilinks(d.html || '');
@@ -1567,10 +1568,10 @@ init();
 fetch('notes.json')
   .then(r => r.json())
   .then(notes => {
-    const papers   = notes.filter(n => !n.tags?.includes('glossary')).length;
-    const concepts = notes.filter(n =>  n.tags?.includes('glossary')).length;
+    const papers   = notes.filter(n => n.note_type === 'paper').length;
+    const others   = notes.length - papers;
     const el = document.getElementById('footer-stats');
-    if (el) el.innerHTML = `${notes.length} notes · ${papers} papers · ${concepts} concepts`;
+    if (el) el.innerHTML = `${notes.length} notes · ${papers} papers · ${others} other notes`;
   }).catch(() => {});
 </script>
 </body>

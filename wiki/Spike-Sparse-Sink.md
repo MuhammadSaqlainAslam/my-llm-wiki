@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-24"
 title: "The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks"
 authors: "Shangwen Sun, Alfredo Canziani, Yann LeCun, Jiachen Zhu"

@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Ghost Attention"
 tags: [glossary, llama2, training, multi-turn, instruction-following, rlhf]

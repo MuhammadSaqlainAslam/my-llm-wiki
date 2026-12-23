@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-08"
 title: "Time-Varying LoRA: Towards Effective Cross-Domain Fine-Tuning of Diffusion Models"
 authors: "Zhan Zhuang, Yulong Zhang, Xuehao Wang, Jiangang Lu, Ying Wei, Yu Zhang"

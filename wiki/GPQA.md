@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-06-03"
 title: "GPQA"
 tags: [glossary, benchmarks, evaluation, reasoning, expert-knowledge]

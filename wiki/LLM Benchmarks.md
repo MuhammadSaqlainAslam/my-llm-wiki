@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-05-05"
 title: "LLM Benchmarks"
 tags: [benchmarks, evaluation, llm-comparison, claude, gpt, gemini, agentic]

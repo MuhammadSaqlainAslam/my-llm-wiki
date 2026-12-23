@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-19"
 title: "SimPO: Simple Preference Optimization with a Reference-Free Reward"
 authors: "Yu Meng, Mengzhou Xia, Danqi Chen (Princeton / NLP group)"

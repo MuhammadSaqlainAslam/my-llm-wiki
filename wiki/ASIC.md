@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "ASIC (Application-Specific Integrated Circuit)"
 tags: [hardware, asic, inference, fixed-function]

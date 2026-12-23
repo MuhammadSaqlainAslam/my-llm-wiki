@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-29"
 title: "World Models"
 authors: "Ha, Schmidhuber"

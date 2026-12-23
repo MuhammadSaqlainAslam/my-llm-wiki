@@ -1,4 +1,5 @@
 ---
+note_type: navigation
 created: "2026-05-20"
 title: "Lossless Speedup"
 tags: [glossary, speculative-decoding, inference, medusa, eagle, quality]

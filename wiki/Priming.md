@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-09-01"
 title: "Priming: Hybrid State Space Models From Pre-trained Transformers"
 authors: "Aditya Chattopadhyay, Elvis Nunez, Prannay Kaul, Benjamin Bowman, Evan Becker, Luca Zancato, David Thomas, Wei Xia, Stefano Soatto"

@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-16"
 title: "TokenFormer: Rethinking Transformer Scaling with Tokenized Model Parameters"
 authors: "Haiyang Wang, Yue Fan, Muhammad Ferjad Naeem, Yongqin Xian, Jan Eric Lenssen, Liwei Wang, Federico Tombari, Bernt Schiele"

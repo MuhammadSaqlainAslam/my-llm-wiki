@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-12-23"
 title: "Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving"
 authors: "Yicheng Xing, Xiayi Wang, Dahu Feng, Jianan Zhang, Yuping Zhao, Rong Zhao"

@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-09-01"
 title: "Revisiting Reinforcement Learning with Verifiable Rewards from a Contrastive Perspective"
 authors: "Feng Zhang, et al."

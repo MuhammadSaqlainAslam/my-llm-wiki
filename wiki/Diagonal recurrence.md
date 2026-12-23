@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Diagonal Recurrence"
 tags: [glossary, griffin, rnn, linear-rnn, efficiency, hardware]

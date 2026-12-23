@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "Novel Attention Mechanisms"
 tags: [kv-cache, attention, gqa, mqa, csa]

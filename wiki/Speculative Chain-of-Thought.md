@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-08-02"
 title: "Efficient Reasoning for LLMs through Speculative Chain-of-Thought"
 authors: "Jikai Wang, Juntao Li, Jianye Hou, Bowen Yan, Lijun Wu, Min Zhang"

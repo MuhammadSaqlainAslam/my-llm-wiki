@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-30"
 title: "Attention to Mamba: A Recipe for Cross-Architecture Distillation"
 authors: "Abhinav Moudgil, Ningyuan Huang, Eeshan Gunesh Dhekane, Pau Rodríguez, Luca Zappella, Federico Danieli"

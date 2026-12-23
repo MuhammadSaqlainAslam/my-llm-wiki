@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-10"
 title: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
 aliases: ["Chain-of-Thought-Prompting"]

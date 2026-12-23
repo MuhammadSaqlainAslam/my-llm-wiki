@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-09-07"
 title: "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach"
 authors: "Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein"

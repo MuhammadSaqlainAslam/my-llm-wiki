@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-04-28"
 title: "RLVR — Reinforcement Learning with Verifiable Rewards"
 tags: [post-training, rl, reasoning, nemotron, reward]

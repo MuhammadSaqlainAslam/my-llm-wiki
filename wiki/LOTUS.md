@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-09-07"
 title: "Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers"
 authors: "Ying Fan, Anej Svete, Kangwook Lee"

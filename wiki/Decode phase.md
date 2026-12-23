@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "Decode Phase (LLM Inference)"
 tags: [inference, kv-cache, autoregressive, bandwidth]

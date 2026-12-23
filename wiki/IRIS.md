@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-29"
 title: "Transformers are Sample-Efficient World Models"
 authors: "Micheli, Alonso, Fleuret"

@@ -511,7 +511,7 @@ TOOLS = [
         "description": (
             "Write a markdown note directly to wiki/ for non-PDF content "
             "(GitHub repos, blog posts, YouTube transcripts). "
-            "Include full YAML frontmatter: title, tags, year, tldr, wikilinks."
+            "Include full YAML frontmatter: title, note_type, tags, year, tldr, wikilinks."
         ),
         "input_schema": {
             "type": "object",
@@ -623,7 +623,7 @@ def _base_context(existing: list[str]) -> str:
         "2. score relevance 1–10; only proceed if ≥ 7\n"
         "3. for arXiv papers → download_pdf\n"
         "4. for GitHub/blog/YouTube → write_note with full YAML frontmatter "
-        "(title, authors, year, tags, tldr) and [[wikilinks]] to existing notes\n"
+        "(title, note_type, authors, year, tags, tldr) and [[wikilinks]] to existing notes\n"
         "5. call done when finished with summary, added list, skipped list"
     )
 

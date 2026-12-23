@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-11"
 title: "SnapKV: LLM Knows What You Are Looking for Before Generation"
 authors: "Yuhong Li, Yingbing Huang, Bowen Yang, Bharat Venkitesh, Acyr Locatelli, Hanchen Ye, Tianle Cai, Patrick Lewis, Deming Chen"

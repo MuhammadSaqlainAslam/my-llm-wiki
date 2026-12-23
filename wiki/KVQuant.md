@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-11"
 title: "KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization"
 authors: "Coleman Hooper, Sehoon Kim, Hiva Mohammadzadeh, Michael W. Mahoney, Yakun Sophia Shao, Kurt Keutzer, Amir Gholami"

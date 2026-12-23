@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "Quantization-Aware Datapath"
 tags: [hardware, quantization, int8, fp8, nvfp4]

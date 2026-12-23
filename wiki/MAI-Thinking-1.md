@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-24"
 title: "MAI-Thinking-1: Building a Hill-Climbing Machine"
 authors: "The Microsoft AI Team"

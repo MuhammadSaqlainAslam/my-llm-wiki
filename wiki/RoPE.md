@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "RoPE (Rotary Position Embedding)"
 authors: "Su et al."

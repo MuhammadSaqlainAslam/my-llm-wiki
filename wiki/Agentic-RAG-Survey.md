@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-09-01"
 title: "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG"
 authors: "Aditi Singh, Abul Ehtesham, Saket Kumar, Tala Talaei Khoei, Athanasios V. Vasilakos"

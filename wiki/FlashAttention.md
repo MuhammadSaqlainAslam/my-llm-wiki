@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-28"
 title: "FlashAttention"
 tags: [glossary, attention, efficiency, hardware-aware]

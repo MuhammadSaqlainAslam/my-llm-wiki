@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-04-28"
 title: "Hardware-Aware Scan"
 tags: [mamba, gpu, efficiency, kernel-fusion, sram]

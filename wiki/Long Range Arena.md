@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Long Range Arena (LRA)"
 tags: [glossary, benchmark, ssm, s4, evaluation, long-range]

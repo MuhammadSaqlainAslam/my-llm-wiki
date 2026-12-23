@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Local Attention (Sliding Window Attention)"
 tags: [glossary, attention, efficiency, hybrid, griffin, long-context]

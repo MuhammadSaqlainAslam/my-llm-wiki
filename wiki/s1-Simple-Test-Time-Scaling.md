@@ -1,4 +1,5 @@
 ---
+note_type: paper
 title: "s1: Simple Test-Time Scaling"
 authors: "Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li, Li Fei-Fei, Hannaneh Hajishirzi, Luke Zettlemoyer, Percy Liang, Emmanuel Candès, Tatsunori Hashimoto"
 year: "2025"

@@ -20,7 +20,7 @@ cp .env.example .env   # then fill in your values
 
 - `wiki/Home.md` — top-level index with concept map and recommended reading order
 - `wiki/000 Index.md` — full article list
-- `wiki/*.md` — individual concept articles
+- `wiki/*.md` — individual articles with `note_type: paper`, `concept`, `reference`, or `navigation` frontmatter
 - `raw/*.pdf` — source papers (Attention Is All You Need, Mamba, Mixtral, Switch Transformers, Nemotron-3)
 
 ## Architecture / Knowledge Graph

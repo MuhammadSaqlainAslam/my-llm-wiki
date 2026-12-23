@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-12-23"
 title: "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE"
 authors: "Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu, Difan Zou, Tao Chen"

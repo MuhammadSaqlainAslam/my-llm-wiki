@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-19"
 title: "ORPO & KTO: Preference Optimization without a Reference Model (or without Pairs)"
 authors: "ORPO: Jiwoo Hong, Noah Lee, James Thorne · KTO: Kawin Ethayarajh, Winnie Xu, Niklas Muennighoff, Dan Jurafsky, Douwe Kiela"

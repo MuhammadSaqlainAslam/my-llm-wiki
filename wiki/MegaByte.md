@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-19"
 title: "MegaByte: Predicting Million-byte Sequences with Multiscale Transformers"
 authors: "Lili Yu, Dániel Simig, Colin Flaherty, Armen Aghajanyan, Luke Zettlemoyer, Mike Lewis (Meta AI)"

@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-10"
 title: "GPT-4 Technical Report"
 year: "2023"

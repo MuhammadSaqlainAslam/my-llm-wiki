@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "Covariance Update Rule"
 tags: [xlstm, memory, associative, kernel]

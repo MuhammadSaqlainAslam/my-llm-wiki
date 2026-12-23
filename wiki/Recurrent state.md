@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Recurrent State"
 tags: [glossary, rnn, retnet, rwkv, ssm, inference, memory]

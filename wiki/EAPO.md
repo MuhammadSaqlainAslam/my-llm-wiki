@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-30"
 title: "EAPO: Experience Augmented Policy Optimization for LLM Reasoning"
 authors: "Jinda Lu, Kexin Huang, Junkang Wu, Shuo Yang, Jinghan Li, Chiyu Ma, Shaohang Wei, Xiang Wang, Guoyin Wang, Jingren Zhou"

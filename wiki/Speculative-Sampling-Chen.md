@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-13"
 title: "Accelerating Large Language Model Decoding with Speculative Sampling"
 authors: "Charlie Chen, Sebastian Borgeaud, Geoffrey Irving, Jean-Baptiste Lespiau, Laurent Sifre, John Jumper"

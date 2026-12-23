@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-13"
 title: "Fast Inference from Transformers via Speculative Decoding"
 authors: "Yaniv Leviathan, Matan Kalman, Yossi Matias"

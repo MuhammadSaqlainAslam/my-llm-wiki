@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-16"
 title: "Oscillatory State-Space Models"
 authors: "T. Konstantin Rusch, Daniela Rus"

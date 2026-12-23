@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "XPOS (Extrapolatable Position Embedding)"
 tags: [glossary, attention, position-encoding, retnet, length-extrapolation]

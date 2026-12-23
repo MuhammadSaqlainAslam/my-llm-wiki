@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-08"
 title: "OLoRA: Orthonormal Low-Rank Adaptation of Large Language Models"
 authors: "Kerim Büyükakyüz"

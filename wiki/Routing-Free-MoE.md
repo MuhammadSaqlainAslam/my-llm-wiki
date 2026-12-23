@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-09-01"
 title: "Routing-Free Mixture-of-Experts"
 authors: "Yilun Liu, Jinru Han, Sikuan Yan, Volker Tresp, Yunpu Ma"

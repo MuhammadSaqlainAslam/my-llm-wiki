@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-10-19"
 title: "Titans: Learning to Memorize at Test Time"
 authors: "Ali Behrouz, Peilin Zhong, Vahab Mirrokni (Google Research)"

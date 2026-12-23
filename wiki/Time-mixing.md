@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Time-Mixing (RWKV)"
 tags: [glossary, rwkv, rnn, attention, efficiency, recurrence]

@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "One-Step Token Advance"
 tags: [glossary, eagle, speculative-decoding, inference]

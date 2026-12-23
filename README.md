@@ -46,6 +46,7 @@ The most referenced note in the wiki is "Attention Is All You Need" with 99 back
 - Note cards showing title, year badge, citation count badge (🔖 N citations), tags, and 3-line TL;DR
 - Sort by title A–Z, year (newest first), or citation count descending
 - Side panel opens the full note — rendered Markdown with KaTeX math, live `[[wikilink]]` resolution, and clickable cross-references
+- **Full article** pages provide permanent `note.html?id=...` links, a wide reading layout, table of contents, backlinks, and shared reading progress
 
 ### Citation Explorer
 
@@ -366,6 +367,7 @@ my-wiki/
 ├── docs/                          # Static web demo (auto-deployed)
 │   ├── index.html                 # Browse, search, Citation Explorer
 │   ├── graph.html                 # D3 knowledge graph
+│   ├── note.html                  # Dedicated full-article view with permanent links
 │   └── notes.json                 # All notes as structured JSON
 ├── raw/                           # Source PDF papers
 ├── requirements.txt               # Python deps (anthropic, pymupdf, pyyaml, markdown)
@@ -399,7 +401,7 @@ GitHub Actions  —  auto-deploys on every push to main
 https://MuhammadSaqlainAslam.github.io/my-llm-wiki
 ```
 
-`build.py` handles: YAML frontmatter parsing, math protection (swap LaTeX for placeholders before Markdown rendering → restore raw LaTeX for KaTeX), Obsidian callout → HTML div conversion, `![[embed]]` → clickable link conversion, Dataview/Mermaid block stubbing, and emission of `id`, `title`, `authors`, `tags`, `year`, `tldr`, `aliases`, `links`, `citation_count`, `arxiv`, `cited_by_details`, and rendered `html` per note.
+`build.py` handles: YAML frontmatter parsing, math protection (swap LaTeX for placeholders before Markdown rendering → restore raw LaTeX for KaTeX), Obsidian callout → HTML div conversion, `![[embed]]` → clickable link conversion, Dataview/Mermaid block stubbing, and emission of `id`, `title`, `note_type`, `authors`, `tags`, `year`, `tldr`, `aliases`, `links`, `citation_count`, `arxiv`, `cited_by_details`, and rendered `html` per note. `note_type` is explicit metadata: `paper`, `concept`, `reference`, or `navigation`.
 
 ---
 

@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-04-28"
 title: "Multi-Token Prediction (MTP)"
 tags: [training, speculative-decoding, inference, nemotron, efficiency]

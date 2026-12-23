@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "SRAM (Static Random-Access Memory)"
 tags: [hardware, memory, on-chip, cache]

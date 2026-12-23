@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-28"
 title: "VinePPO: Refining Credit Assignment in RL Training of LLMs"
 authors: "Kazemnejad, Aghajohari, Portelance, Sordoni, Reddy, Courville, Le Roux"

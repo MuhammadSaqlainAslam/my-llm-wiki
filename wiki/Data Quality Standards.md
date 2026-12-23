@@ -1,4 +1,5 @@
 ---
+note_type: navigation
 created: "2026-06-03"
 title: "Data Quality Standards"
 tags: [meta, quality, standards, benchmarks]

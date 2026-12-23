@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Exponential Decay (in Linear RNNs)"
 tags: [glossary, rnn, rwkv, retnet, linear-attention, recurrence]

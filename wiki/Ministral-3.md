@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-24"
 title: "Ministral 3"
 authors: "Liu, Khandelwal, Subramanian, Jouault, et al. (Mistral AI)"

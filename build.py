@@ -263,6 +263,33 @@ def file_id(path: Path) -> str:
     return path.stem.replace(" ", "-")
 
 
+NOTE_TYPES = {"paper", "concept", "reference", "navigation"}
+
+
+def infer_note_type(meta, note_id=""):
+    explicit = str(meta.get("note_type", "")).strip().lower()
+    if explicit in NOTE_TYPES:
+        return explicit
+    tags = meta.get("tags", [])
+    if isinstance(tags, str):
+        tags = [t.strip() for t in tags.split(",")]
+    tags = {str(t).lower() for t in tags}
+    if note_id in {"Home", "000-Index", "🗺️-Dashboard"} or tags.intersection(
+        {"meta", "index", "dashboard", "navigation", "quality", "standards"}
+    ):
+        return "navigation"
+    if tags.intersection({"glossary", "stub"}):
+        return "concept"
+    if meta.get("arxiv") or meta.get("citation_count") or meta.get("authors"):
+        return "paper"
+    try:
+        if 1900 <= int(str(meta.get("year", ""))[:4]) <= 2100:
+            return "paper"
+    except ValueError:
+        pass
+    return "reference"
+
+
 def render_readme_stats(readme, notes):
     glossary_count = sum("glossary" in n["tags"] for n in notes)
     research_count = len(notes) - glossary_count
@@ -364,6 +391,7 @@ def build(update_readme=True):
         notes.append({
             "id": file_id(path),
             "title": meta.get("title") or path.stem,
+            "note_type": infer_note_type(meta, file_id(path)),
             "authors": meta.get("authors", ""),
             "tags": [str(t) for t in tags] if tags else [],
             "year": str(meta.get("year", "")),

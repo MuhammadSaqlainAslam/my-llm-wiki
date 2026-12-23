@@ -1,4 +1,5 @@
 ---
+note_type: reference
 created: "2026-05-12"
 title: "Sliding Window Attention"
 tags: [kv-cache, attention, eviction, locality]

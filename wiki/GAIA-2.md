@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-29"
 title: "GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving"
 authors: "Russell, Hu, Bertoni, Fedoseev, Shotton, Arani, Corrado"

@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-09-07"
 title: "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers"
 authors: "Shaowen Wang, Ge Zhang, Kairong Luo, Yuhao Wu, Shaofan Liu, Jiaheng Liu, Wenhao Huang, Shen Yan, Jian Li"

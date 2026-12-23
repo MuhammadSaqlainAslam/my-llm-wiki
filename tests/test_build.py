@@ -23,6 +23,13 @@ class BuildTestCase(unittest.TestCase):
         self.assertIn("$code_4$", protected)
         self.assertEqual(build.restore_math(protected, placeholders), source)
 
+    def test_note_type_inference_and_explicit_metadata(self):
+        self.assertEqual(build.infer_note_type({"arxiv": "2312.00752"}), "paper")
+        self.assertEqual(build.infer_note_type({"tags": ["glossary"]}), "concept")
+        self.assertEqual(build.infer_note_type({"tags": ["hardware"]}), "reference")
+        self.assertEqual(build.infer_note_type({"tags": ["meta"]}), "navigation")
+        self.assertEqual(build.infer_note_type({"note_type": "reference", "arxiv": "2312.00752"}), "reference")
+
     def test_readme_statistics_are_generated_from_notes(self):
         readme = (
             "1 paper, reference, and research notes + 1 concept/glossary notes (2 total)\n"

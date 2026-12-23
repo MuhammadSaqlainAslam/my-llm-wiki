@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-08"
 title: "Cross-LoRA: A Data-Free LoRA Transfer Framework across Heterogeneous LLMs"
 authors: "Feifan Xia, Mingyang Liao, Yuyang Fang, Defang Li, Yantong Xie, Weikang Li, Yang Li, Deguo Xia, Jizhou Huang"

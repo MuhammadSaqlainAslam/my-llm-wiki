@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-06-17"
 title: "State-Space Models"
 authors: ""

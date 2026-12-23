@@ -1,4 +1,5 @@
 ---
+note_type: navigation
 created: "2026-05-20"
 title: "Citation Map"
 tags: [citations, impact, tracking, meta]

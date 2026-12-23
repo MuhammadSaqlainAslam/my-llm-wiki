@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Thread Block (GPU)"
 tags: [glossary, hardware, gpu, parallelism, scheduling]

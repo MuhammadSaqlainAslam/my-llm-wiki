@@ -1,4 +1,5 @@
 ---
+note_type: concept
 created: "2026-05-20"
 title: "Cauchy Kernel"
 tags: [glossary, ssm, s4, mathematics, efficiency, structured-matrices]

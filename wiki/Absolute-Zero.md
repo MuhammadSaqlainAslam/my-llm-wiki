@@ -1,4 +1,5 @@
 ---
+note_type: paper
 title: "Absolute Zero: Reinforced Self-play Reasoning with Zero Data"
 authors: "Andrew Zhao, Yiran Wu, Yang Yue, Tong Wu, Quentin Xu, Yang Yue, Matthieu Lin, Shenzhi Wang, Qingyun Wu, Zilong Zheng, Gao Huang"
 year: "2025"

@@ -53,6 +53,7 @@ Given extracted text from a research paper, produce a complete wiki note in this
 ```markdown
 ---
 title: <Full Paper Title>
+note_type: paper
 authors: <Author1, Author2, ...>
 year: <YYYY>
 arxiv: <arXiv ID if identifiable, else omit>

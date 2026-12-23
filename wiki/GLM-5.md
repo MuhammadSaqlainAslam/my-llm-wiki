@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-07-06"
 title: "GLM-5: From Vibe Coding to Agentic Engineering"
 authors: "GLM-5 Team (Zhipu AI & Tsinghua University)"

@@ -1,4 +1,5 @@
 ---
+note_type: paper
 created: "2026-06-10"
 title: "PaLM: Scaling Language Modeling with Pathways"
 year: "2022"
