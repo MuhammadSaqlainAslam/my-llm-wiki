@@ -4,7 +4,7 @@ title: "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving"
 authors: "Ruoyu Qin, Zheming Li, Weiran He, Mingxing Zhang, Yongwei Wu, Weimin Zheng, Xinran Xu (Moonshot AI / Tsinghua)"
 year: 2024
 arxiv: "2407.00079"
-citation_count: 0
+citation_count: 378
 tags: [kv-cache, inference, serving, long-context, systems, disaggregation, prefill, decode-phase]
 tldr: "Kimi's production LLM serving stack: split prefill and decode clusters, store KV cache across GPU HBM / CPU DRAM / SSD, and schedule on cache reuse + latency SLOs (with early reject when overloaded). Up to 525% throughput in simulated long-context stress; +75% real Kimi requests."
 aliases: [Mooncake, KVCache-centric serving, Kimi serving]

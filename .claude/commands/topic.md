@@ -14,7 +14,7 @@ python3 agent.py topic "$ARGUMENTS"
 This is LLM-driven. It searches arXiv/GitHub/blogs for the given topic, scoring relevance
 1–10 (only proceeds at ≥7). It may call `download_pdf` (raw PDF only — run
 `python3 build_wiki.py` afterward to convert it into a note) or `write_note` (writes
-directly to `wiki/`). It auto-commits and pushes at the end **only if** something was added.
+directly to `wiki/`). It auto-commits locally at the end **only if** something was added.
 
 After it finishes:
 - Verify any new paper's arXiv ID and author list directly via the arXiv API

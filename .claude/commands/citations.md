@@ -16,6 +16,6 @@ Mamba-2 ("Transformers are SSMs"), xLSTM, FlashAttention, FlashAttention-2, S4, 
 RetNet. It does not cover the rest of the wiki — use `/topic` for other papers' citation
 graphs.
 
-Auto-commits and pushes only if any new citing papers were added.
+Auto-commits locally only if any new citing papers were added.
 
 > **Git policy:** default is commit-only. Pass `--push` to `agent.py` (or push manually) to publish to `origin/main`.

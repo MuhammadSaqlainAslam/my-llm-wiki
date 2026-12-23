@@ -4,7 +4,7 @@ title: "Large Language Diffusion Models (LLaDA)"
 authors: "Shen Nie, Fengqi Zhu, Zebin You, Xiaolu Zhang, Jingyang Ou, Jun Hu, Jun Zhou, Yankai Lin, Ji-Rong Wen, Chongxuan Li (RUC / collaborators)"
 year: 2025
 arxiv: "2502.09992"
-citation_count: 0
+citation_count: 1238
 tags: [architecture, diffusion, transformers, generation, scaling, reasoning]
 tldr: "Train a language **diffusion** Transformer from scratch (masking + unmasking) with the usual pretrain + SFT recipe. LLaDA 8B is competitive with LLaMA3-8B-class ARMs on ICL and math/code; after SFT it does multi-turn chat — and it fixes the reversal curse (beats GPT-4o on reversed poem completion). LLM skills are not AR-only."
 aliases: [LLaDA, Large Language Diffusion Models, diffusion LLM]

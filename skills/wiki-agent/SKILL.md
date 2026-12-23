@@ -18,7 +18,7 @@ the same per-mode warnings inline so nothing gets skipped.
 **Remote**: `github.com:MuhammadSaqlainAslam/my-llm-wiki.git`
 **Vertex AI**: configured via `ANTHROPIC_VERTEX_PROJECT_ID` / `VERTEX_REGION_CLAUDE_4_6_SONNET`
 in `.env` (region defaults to `europe-west1` in code if unset — see `.env.example`)
-**Notes**: 284 as of 2026-07-22 (`python3 -c "import json; print(len(json.load(open('docs/notes.json'))))"`)
+**Notes**: 346 as of 2026-12-23 (`python3 -c "import json; print(len(json.load(open('docs/notes.json'))))"`)
 
 ### Dependencies — always check first
 
@@ -47,7 +47,7 @@ If only `build.py` is needed: `python3 -c "import yaml, markdown" || python3 -m 
 | Flag | Effect |
 |------|--------|
 | *(default)* | rebuild + `git commit` only |
-| `--dry-run` / `--no-git` | no git at all (report only) |
+| `--dry-run` / `--no-git` | preview only; no note, PDF, log, build, or git writes |
 | `--no-push` | same as default (explicit) |
 | `--push` | commit **and** `git push origin main` |
 | `AGENT_DRY_RUN=1` | force dry-run |
@@ -56,7 +56,7 @@ If only `build.py` is needed: `python3 -c "import yaml, markdown" || python3 -m 
 ```bash
 python3 agent.py update-citations              # commit only — review, then push yourself
 python3 agent.py update-citations --push       # old auto-publish behavior
-python3 agent.py daily --dry-run               # see what would be added, no writes via git
+python3 agent.py daily --dry-run               # preview without content, log, build, or git writes
 ```
 
 Prefer reviewing the commit (`git show`) then `git push origin main` over `--push` after LLM-driven modes.
@@ -105,8 +105,8 @@ python3 agent.py topic "your topic here"
 ```
 LLM-driven. Searches arXiv/GitHub/blogs for the given topic, scores relevance 1–10 (only
 proceeds ≥7 per the system prompt), can call `download_pdf` (PDF only, needs `build_wiki.py`
-after) or `write_note` (writes directly to `wiki/`). Auto-commits and pushes at the end of
-`__main__` *only if* `results["added"]` is non-empty.
+after) or `write_note` (writes directly to `wiki/`). Auto-commits locally at the end of
+`__main__` *only if* `results["added"]` is non-empty. Pass `--push` to publish immediately.
 
 ---
 
@@ -148,9 +148,9 @@ python3 agent.py update-citations
 ```
 **Deterministic, no LLM.** Fetches fresh `citation_count` values from Semantic Scholar
 (`fetch_citations_bulk`) and writes them into each note's frontmatter
-(`update_citations_in_wiki`). Auto-commits and pushes **if any counts changed** — same
-`results["added"]` gate as the LLM modes, not unconditional, but there is no diff-review
-step before the push either way.
+(`update_citations_in_wiki`). Auto-commits locally **if any counts changed** — same
+`results["added"]` gate as the LLM modes, not unconditional. Review and push manually,
+or pass `--push` to publish immediately.
 
 **Known real incident**: `Mamba.md`'s `cited_by_details` block once carried two corrupted
 arXiv IDs from a Semantic Scholar ID mismatch — VMamba's ID pointed to an unrelated

@@ -34,11 +34,15 @@ def _strip_md_fence(text: str) -> str:
     text = re.sub(r'[\r\n]+```\s*$', '', text)
     return text.strip() + '\n'
 
-_PROJECT = os.environ.get("ANTHROPIC_VERTEX_PROJECT_ID", "your-gcp-project-id")
+_PROJECT = os.environ.get("ANTHROPIC_VERTEX_PROJECT_ID")
 _REGION  = os.environ.get("VERTEX_REGION_CLAUDE_4_6_SONNET", "europe-west1")
 _MODEL   = os.environ.get("ANTHROPIC_DEFAULT_SONNET_MODEL", "claude-sonnet-4-6")
 
-client = anthropic.AnthropicVertex(project_id=_PROJECT, region=_REGION)
+client = (
+    anthropic.AnthropicVertex(project_id=_PROJECT, region=_REGION)
+    if _PROJECT
+    else anthropic.Anthropic()
+)
 
 SYSTEM = """\
 You are an expert AI/ML research writer. You write Obsidian wiki notes in the style of

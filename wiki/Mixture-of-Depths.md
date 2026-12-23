@@ -4,7 +4,7 @@ title: "Mixture-of-Depths: Dynamically allocating compute in transformer-based l
 authors: "David Raposo, Sam Ritter, Blake Richards, Timothy Lillicrap, Peter Conway Humphreys, Adam Santoro (Google DeepMind)"
 year: 2024
 arxiv: "2404.02258"
-citation_count: 0
+citation_count: 362
 tags: [architecture, efficiency, routing, moe, adaptive-compute, scaling, inference]
 tldr: "Stop spending the same FLOPs on every token at every layer. Cap each block at top-k tokens (fixed k → static graph and known tensor sizes); the router picks *which* tokens go through attention+MLP. Matches dense baselines at equal FLOPs/wall-clock train, but far fewer FLOPs per forward and up to 50% faster sampling steps."
 aliases: [Mixture-of-Depths, MoD, dynamically allocating compute]

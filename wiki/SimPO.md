@@ -4,7 +4,7 @@ title: "SimPO: Simple Preference Optimization with a Reference-Free Reward"
 authors: "Yu Meng, Mengzhou Xia, Danqi Chen (Princeton / NLP group)"
 year: 2024
 arxiv: "2405.14734"
-citation_count: 0
+citation_count: 1345
 tags: [rlhf, post-training, alignment, training, reward, dpo, fine-tuning]
 tldr: "Replace DPO's reference-model reward with average log-prob of the sequence (length-normalized) and add a target margin in the Bradley-Terry loss. No reference model — cheaper and more stable. Beats DPO by up to 6.4 pts AlpacaEval 2 / 7.5 pts Arena-Hard; Gemma-2-9B-it tops Chatbot Arena <10B. NeurIPS 2024."
 aliases: [SimPO, Simple Preference Optimization, reference-free DPO]

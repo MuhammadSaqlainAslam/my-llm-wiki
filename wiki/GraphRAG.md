@@ -4,7 +4,7 @@ title: "From Local to Global: A Graph RAG Approach to Query-Focused Summarizatio
 authors: "Darren Edge, Ha Trinh, Newman Cheng, Joshua Bradley, Alex Chao, Apurva Mody, Steven Truitt, Dasha Metropolitansky, Robert Osazuwa Ness, Jonathan Larson (Microsoft Research)"
 year: 2024
 arxiv: "2404.16130"
-citation_count: 0
+citation_count: 2921
 tags: [rag, retrieval, agents, summarization, knowledge-graph, long-context, agentic]
 tldr: "Global questions ('main themes?') break chunk-level RAG. GraphRAG builds an entity KG from the corpus, clusters it into communities, pre-writes community summaries, then answers by map-reduce over those summaries. Beats conventional RAG on comprehensiveness and diversity for global sensemaking on ~1M-token corpora."
 aliases: [GraphRAG, Graph RAG, query-focused summarization]

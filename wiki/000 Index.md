@@ -96,6 +96,7 @@ The silicon and memory systems the algorithms have to run on. Knowing the hardwa
 | [[FlashAttention-3]] | FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision | 2024 | Hopper rewrite of FA2: warp-specialized producer/consumer + pingpong GEMM↔softmax + FP8 with block quantization and incoherent processing. 1.5–2.0× FP16 (up to 740 TFLOPS, ~75% H100 util), ~1.2 PFLOPS FP8, 2.6× lower FP8 error than naive quantization. |
 | [[BitNet b1.58]] | The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits | 2024 | Train ternary weights {−1,0,1} from scratch (1.58-bit) + 8-bit acts. Matches FP16 from 3B: 2.7× faster / 3.6× less memory at 3B; 4.1× faster and 8.9× throughput at 70B; ~71× matmul energy on 7nm. |
 | [[Hardware Acceleration for Neural Networks]] | Xu, Banerjee & Gupta — A Comprehensive Survey | 2025 | Survey of every chip family running NNs (GPU, TPU, NPU, FPGA, ASIC, LPU, in/near-memory, neuromorphic). The recurring theme: peak FLOPS doesn't matter — memory bandwidth and KV-cache I/O dominate end-to-end performance. |
+| [[Kimi Delta Attention AMX CPU Inference]] | Architecture-aware Kimi Delta Attention Inference on AMX CPUs | 2026 | Whole-head private-L2 locality and fused sequential decode for KDA on 64 Xeon AMX cores: 2.66–3.21× prefill-kernel and 1.17–1.59× decode-kernel speedups over GPU-flow CPU baselines. |
 
 **Tags:** `hardware` `gpu` `tpu` `npu` `fpga` `asic` `lpu` `in-memory` `kv-cache` `io-awareness` `kernel-fusion`
 

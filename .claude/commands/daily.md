@@ -11,7 +11,7 @@ python3 agent.py daily
 ```
 
 Searches arXiv for papers from the last 24 hours, plus a handful of watched GitHub repos.
-Auto-commits and pushes only if something was added.
+Auto-commits locally only if something was added.
 
 ⚠️ Known failure mode: a paper submitted to arXiv hours earlier can look "unverifiable"
 simply because web search hasn't indexed it yet — that is NOT the same as a hallucination.

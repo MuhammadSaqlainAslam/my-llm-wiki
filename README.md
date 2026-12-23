@@ -22,9 +22,9 @@ The writing philosophy is borrowed from Andrej Karpathy: lead with the concrete 
 
 What makes this wiki distinct is a full citation intelligence layer on top of the content. Every core paper carries its real citation count from Semantic Scholar, a `cited_by_details` list of the ten most-cited downstream works, and arXiv IDs throughout. The live web demo exposes all of this through a Citation Explorer, an interactive D3 knowledge graph sized by citation count, and a full-text search interface — all from a single static site deployed automatically via GitHub Actions to GitHub Pages.
 
-> Citation counts sourced from [Semantic Scholar](https://semanticscholar.org). Last verified: October 2026. Auto-updated monthly via `python3 agent.py update-citations`.
+> Citation counts sourced from [Semantic Scholar](https://semanticscholar.org). Last verified: December 2026. Auto-updated monthly via `python3 agent.py update-citations`.
 
-The most referenced note in the wiki is "Attention Is All You Need" with 46 backlinks — reflecting its foundational role across all modern LLM research.
+The most referenced note in the wiki is "Attention Is All You Need" with 98 backlinks — reflecting its foundational role across all modern LLM research.
 
 ---
 
@@ -131,6 +131,7 @@ Notes grouped by theme in the **By Theme** tab:
 - Dark: deep background (`#0d1117`), glowing colored nodes, high-contrast text
 - Light: clean white background, rich color nodes, dark labels
 - Preference saved between sessions via `localStorage` key `appearance`
+- Search text, search mode, sort order, and active view restored after reload
 - All components respond: cards, graph nodes, citation bars, side panel, legends
 
 ### Reading Progress Tracker
@@ -233,13 +234,13 @@ Three search scope modes are available via the mode selector above the result ba
 - Clicking any backlink pill opens that note in the same panel
 - First 8 backlinks shown; click **"+X more"** to expand the full list
 - **← X** backlink count badge on every note card
-- Example: "Attention Is All You Need" shows ← 46, meaning 46 other notes reference it — the most central paper in the wiki
+- Example: "Attention Is All You Need" shows ← 98, meaning 98 other notes reference it — the most central paper in the wiki
 
 ---
 
 ## 📚 Wiki Contents
 
-[![Wiki Notes](https://img.shields.io/badge/dynamic/json?url=https://MuhammadSaqlainAslam.github.io/my-llm-wiki/notes.json&query=$.length&label=wiki+notes&color=7c3aed&style=flat&cacheSeconds=30)](https://MuhammadSaqlainAslam.github.io/my-llm-wiki) — 128 full paper articles + 200+ concept/glossary notes (336 total). Badge reads `notes.json` from the live site and auto-updates with each deploy.
+[![Wiki Notes](https://img.shields.io/badge/dynamic/json?url=https://MuhammadSaqlainAslam.github.io/my-llm-wiki/notes.json&query=$.length&label=wiki+notes&color=7c3aed&style=flat&cacheSeconds=30)](https://MuhammadSaqlainAslam.github.io/my-llm-wiki) — 264 paper, reference, and research notes + 82 concept/glossary notes (346 total). Badge reads `notes.json` from the live site and auto-updates with each deploy.
 
 ### Papers
 
@@ -247,20 +248,20 @@ Three search scope modes are available via the mode selector above the result ba
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| Attention Is All You Need | 2017 | ~178,574 | [arXiv:1706.03762](https://arxiv.org/abs/1706.03762) |
-| LLaMA 2 | 2023 | ~17,078 | [arXiv:2307.09288](https://arxiv.org/abs/2307.09288) |
+| Attention Is All You Need | 2017 | ~211,360 | [arXiv:1706.03762](https://arxiv.org/abs/1706.03762) |
+| LLaMA 2 | 2023 | ~19,605 | [arXiv:2307.09288](https://arxiv.org/abs/2307.09288) |
 
 #### Efficient Sequence Modeling
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| S4: Structured State Spaces | 2022 | ~3,636 | [arXiv:2111.00396](https://arxiv.org/abs/2111.00396) |
-| RWKV | 2023 | ~1,063 | [arXiv:2305.13048](https://arxiv.org/abs/2305.13048) |
-| RetNet | 2023 | ~670 | [arXiv:2307.08621](https://arxiv.org/abs/2307.08621) |
-| Mamba | 2023 | ~7,268 | [arXiv:2312.00752](https://arxiv.org/abs/2312.00752) |
-| Griffin | 2024 | ~239 | [arXiv:2402.19427](https://arxiv.org/abs/2402.19427) |
-| Transformers are SSMs (Mamba-2) | 2024 | ~1,526 | [arXiv:2405.21060](https://arxiv.org/abs/2405.21060) |
-| xLSTM | 2024 | ~595 | [arXiv:2405.04517](https://arxiv.org/abs/2405.04517) |
+| S4: Structured State Spaces | 2022 | ~5,090 | [arXiv:2111.00396](https://arxiv.org/abs/2111.00396) |
+| RWKV | 2023 | ~1,386 | [arXiv:2305.13048](https://arxiv.org/abs/2305.13048) |
+| RetNet | 2023 | ~898 | [arXiv:2307.08621](https://arxiv.org/abs/2307.08621) |
+| Mamba | 2023 | ~11,314 | [arXiv:2312.00752](https://arxiv.org/abs/2312.00752) |
+| Griffin | 2024 | ~326 | [arXiv:2402.19427](https://arxiv.org/abs/2402.19427) |
+| Transformers are SSMs (Mamba-2) | 2024 | ~2,510 | [arXiv:2405.21060](https://arxiv.org/abs/2405.21060) |
+| xLSTM | 2024 | ~792 | [arXiv:2405.04517](https://arxiv.org/abs/2405.04517) |
 | MegaByte | 2023 | — | [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) |
 | Byte Latent Transformer (BLT) | 2024 | — | [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) |
 | Titans | 2025 | — | [arXiv:2501.00663](https://arxiv.org/abs/2501.00663) |
@@ -275,18 +276,19 @@ Three search scope modes are available via the mode selector above the result ba
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| FlashAttention | 2022 | ~4,404 | [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) |
-| FlashAttention-2 | 2023 | ~2,769 | [arXiv:2307.08691](https://arxiv.org/abs/2307.08691) |
-| FlashAttention-3 | 2024 | ~752 | [arXiv:2407.08608](https://arxiv.org/abs/2407.08608) |
+| FlashAttention | 2022 | ~6,427 | [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) |
+| FlashAttention-2 | 2023 | ~3,973 | [arXiv:2307.08691](https://arxiv.org/abs/2307.08691) |
+| FlashAttention-3 | 2024 | ~985 | [arXiv:2407.08608](https://arxiv.org/abs/2407.08608) |
 | BitNet b1.58 | 2024 | — | [arXiv:2402.17764](https://arxiv.org/abs/2402.17764) |
-| Hardware Acceleration for Neural Networks | 2025 | ~3 | [arXiv:2512.23914](https://arxiv.org/abs/2512.23914) |
+| Hardware Acceleration for Neural Networks | 2025 | ~11 | [arXiv:2512.23914](https://arxiv.org/abs/2512.23914) |
+| Architecture-aware Kimi Delta Attention Inference on AMX CPUs | 2026 | — | [arXiv:2612.12960](https://arxiv.org/abs/2612.12960) |
 
 #### Inference Optimization
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| Medusa | 2024 | ~728 | [arXiv:2401.10774](https://arxiv.org/abs/2401.10774) |
-| EAGLE | 2024 | ~474 | [arXiv:2401.15077](https://arxiv.org/abs/2401.15077) |
+| Medusa | 2024 | ~1,250 | [arXiv:2401.10774](https://arxiv.org/abs/2401.10774) |
+| EAGLE | 2024 | ~907 | [arXiv:2401.15077](https://arxiv.org/abs/2401.15077) |
 | Speculative Decoding | 2025 | ~6 | [arXiv:2601.11580](https://arxiv.org/abs/2601.11580) |
 | KV Cache Optimization | 2026 | ~1 | [arXiv:2603.20397](https://arxiv.org/abs/2603.20397) |
 | Native Sparse Attention (NSA) | 2025 | — | [arXiv:2502.11089](https://arxiv.org/abs/2502.11089) |
@@ -296,24 +298,24 @@ Three search scope modes are available via the mode selector above the result ba
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| Chain-of-Thought Prompting | 2022 | ~18,000 | [arXiv:2201.11903](https://arxiv.org/abs/2201.11903) |
+| Chain-of-Thought Prompting | 2022 | ~25,444 | [arXiv:2201.11903](https://arxiv.org/abs/2201.11903) |
 | ReAct: Reasoning + Acting | 2022 | ~4,500 | [arXiv:2210.03629](https://arxiv.org/abs/2210.03629) |
-| DeepSeek-R1 | 2025 | ~3,000 | [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) |
+| DeepSeek-R1 | 2025 | ~6,873 | [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) |
 
 #### Fine-tuning & Alignment
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| LoRA | 2021 | ~22,000 | [arXiv:2106.09685](https://arxiv.org/abs/2106.09685) |
-| Direct Preference Optimization (DPO) | 2023 | ~8,000 | [arXiv:2305.18290](https://arxiv.org/abs/2305.18290) |
+| LoRA | 2021 | ~28,586 | [arXiv:2106.09685](https://arxiv.org/abs/2106.09685) |
+| Direct Preference Optimization (DPO) | 2023 | ~12,358 | [arXiv:2305.18290](https://arxiv.org/abs/2305.18290) |
 
 #### Frontier Model Families
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| The Llama 3 Herd of Models | 2024 | ~5,000 | [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) |
-| DeepSeek-V3 | 2024 | ~2,500 | [arXiv:2412.19437](https://arxiv.org/abs/2412.19437) |
-| Qwen3 Technical Report | 2025 | ~800 | [arXiv:2505.09388](https://arxiv.org/abs/2505.09388) |
+| The Llama 3 Herd of Models | 2024 | ~22,510 | [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) |
+| DeepSeek-V3 | 2024 | ~292 (curated) | [arXiv:2412.19437](https://arxiv.org/abs/2412.19437) |
+| Qwen3 Technical Report | 2025 | ~11,684 | [arXiv:2505.09388](https://arxiv.org/abs/2505.09388) |
 
 #### Modern Synthesis
 
@@ -342,7 +344,7 @@ my-wiki/
 │   ├── 000 Index.md               # Full index: themes, glossary, narrative, citation table
 │   ├── Citation Map.md            # Citation scores + top-10 citing papers per core paper
 │   ├── 🗺️ Dashboard.md           # Live Dataview queries (Obsidian only)
-│   ├── Mamba.md                   # Paper notes (20 total)
+│   ├── Mamba.md                   # Paper and research notes
 │   ├── Transformer.md
 │   ├── ...
 │   ├── KV Cache.md                # Concept stub notes (100+ total)
@@ -432,7 +434,7 @@ Searches arXiv (cs.LG, cs.CL, cs.AI), checks GitHub repos for updates, fetches b
 ```bash
 python3 agent.py update-citations
 ```
-Queries the Semantic Scholar batch API for every note that has an arXiv ID in its frontmatter, updates `citation_count` in the YAML, rebuilds the web demo, and commits + pushes automatically. This is a deterministic API call (no LLM), so it's fast and cheap. Run monthly to keep counts current.
+Queries the Semantic Scholar batch API for every note that has an arXiv ID in its frontmatter, updates `citation_count` in the YAML, rebuilds the web demo, and commits locally when counts change. Review and push the commit yourself, or pass `--push` to publish immediately. This is a deterministic API call (no LLM), so it's fast and cheap. Run monthly to keep counts current. Use `--dry-run` to preview changes without writing files.
 
 **5. Conference papers sweep:**
 ```bash

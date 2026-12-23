@@ -5,7 +5,7 @@ authors: "Yinghui He, Ling Yang, Jiarui Liu, Yongjin Yang, Lechen Zhang, Yingche
 year: "2026"
 arxiv: "2608.05139"
 tags: [reasoning, benchmarks-evaluation, reinforcement-learning, rlvr, long-horizon, skills]
-citation_count: 0
+citation_count: 2
 tldr: "Introduces Skill Entropy, a directed measure of how hard it is to switch from one reasoning skill to another inside a single chain, and builds Skill²-Bench (558 skills, 9 domains) on it. Frontier models lose accuracy as skill entropy rises; turning the measure into an RL reward (Skill-Entropy RL) lifts Qwen3-4B-Instruct from 34.4% to 68.4% and Qwen3-1.7B from 14.6% to 40.1% on the benchmark."
 aliases: ["Skill²-Bench", "Skill-Entropy RL", "Skill Entropy"]
 ---

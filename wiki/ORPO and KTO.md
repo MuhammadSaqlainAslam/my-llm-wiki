@@ -5,7 +5,7 @@ authors: "ORPO: Jiwoo Hong, Noah Lee, James Thorne · KTO: Kawin Ethayarajh, Win
 year: 2024
 arxiv: "2403.07691"
 technical_report: "KTO arXiv:2402.01306"
-citation_count: 0
+citation_count: 787
 tags: [rlhf, post-training, alignment, training, reward, dpo, fine-tuning, preference]
 tldr: "Two ways past DPO's reference model: **ORPO** folds preference into SFT with an odds-ratio penalty (no second phase) — strong UltraFeedback results on Phi-2/Llama-2/Mistral 7B. **KTO** maximizes prospect-theory utility from *binary* good/bad labels (no preference pairs) and matches preference methods 1B–30B. ICML 2024 (KTO); ORPO preprint + widely used."
 aliases: [ORPO, KTO, Odds Ratio Preference Optimization, Kahneman-Tversky Optimization, reference-free preference optimization]

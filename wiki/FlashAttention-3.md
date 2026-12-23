@@ -4,7 +4,7 @@ title: "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-pr
 authors: "Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao"
 year: 2024
 arxiv: "2407.08608"
-citation_count: 752
+citation_count: 985
 tags: [attention, hardware, kernel-fusion, gpu, hopper, fp8, asynchrony, warp-specialization, efficiency]
 tldr: "FlashAttention for Hopper: warp-specialized producer/consumer pipelines + pingpong GEMM↔softmax overlap + FP8 with block quantization and incoherent processing. Same exact-attention math as FA2, but 1.5–2.0× faster FP16 (up to 740 TFLOPS, ~75% H100 util) and ~1.2 PFLOPS in FP8 — with 2.6× lower numerical error than naive FP8 attention."
 aliases: [FlashAttention-3, FlashAttention v3, FA3]

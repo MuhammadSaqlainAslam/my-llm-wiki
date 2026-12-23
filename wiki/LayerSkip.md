@@ -4,7 +4,7 @@ title: "LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding"
 authors: "Mostafa Elhoushi, Akshat Shrivastava, Diana Liskovich, Basil Hosmer, Bram Wasti, Liangzhen Lai, Anas Mahmoud, Bilge Acun, Saurabh Agarwal, Ahmed Roman, Ahmed A Aly, Beidi Chen, Carole-Jean Wu (Meta / CMU)"
 year: 2024
 arxiv: "2404.16710"
-citation_count: 0
+citation_count: 505
 tags: [speculative-decoding, inference, training, draft-model, efficiency, self-speculative, early-exit]
 tldr: "Train once so early layers exit cleanly (progressive layer dropout + shared early-exit loss), then self-speculate: draft with early layers, verify/correct with the rest of the *same* model. No second draft net — up to 2.16× summarization, 1.82× coding, 2.0× semantic parsing speedups (ACL 2024)."
 aliases: [LayerSkip, self-speculative decoding, early exit LLM]

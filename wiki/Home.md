@@ -43,6 +43,7 @@ AI research knowledge base — papers, concepts & intuitions. Artificial Intelli
 | [[FlashAttention-3]] | Hopper asynchrony + FP8: 1.5–2× FA2 on H100 (up to 740 TFLOPS), ~1.2 PFLOPS FP8. |
 | [[BitNet b1.58]] | Ternary weights trained from scratch: matches FP16 from 3B; 2.7–4.1× faster, ~71× matmul energy. |
 | [[Hardware Acceleration for Neural Networks]] | Survey of GPUs, TPUs, NPUs, FPGAs, ASICs, LPUs, in/near-memory. The bottleneck is bandwidth, not FLOPS. |
+| [[Kimi Delta Attention AMX CPU Inference]] | Whole-head L2 locality for KDA on AMX CPUs: 2.66–3.21× prefill-kernel and 1.17–1.59× decode-kernel speedups. |
 
 ## Inference Optimization
 

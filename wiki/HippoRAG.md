@@ -4,7 +4,7 @@ title: "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language
 authors: "Bernal Jiménez Gutiérrez, Yiheng Shu, Yu Gu, Michihiro Yasunaga, Yu Su (OSU / collaborators)"
 year: 2024
 arxiv: "2405.14831"
-citation_count: 0
+citation_count: 581
 tags: [rag, retrieval, memory, knowledge-graph, multi-hop, long-context, agentic]
 tldr: "Hippocampal-indexing-style RAG: LLM builds a KG (neocortex-ish), then Personalized PageRank over that graph (hippocampus-ish) does multi-hop retrieval in one step. Beats SOTA multi-hop RAG by up to 20%; matches IRCoT quality at 10–30× cheaper and 6–13× faster. NeurIPS 2024."
 aliases: [HippoRAG, hippocampal RAG, long-term memory RAG]

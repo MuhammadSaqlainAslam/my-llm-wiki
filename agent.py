@@ -75,12 +75,23 @@ SOURCES_TO_WATCH = {
     ],
 }
 
-# ── Client (Vertex AI) ─────────────────────────────────────────────────────
-_PROJECT = os.environ.get("ANTHROPIC_VERTEX_PROJECT_ID", "your-gcp-project-id")
+# ── Client (Anthropic API or Vertex AI) ────────────────────────────────────
+_PROJECT = os.environ.get("ANTHROPIC_VERTEX_PROJECT_ID")
 _REGION  = os.environ.get("VERTEX_REGION_CLAUDE_4_6_SONNET", "europe-west1")
 _MODEL   = os.environ.get("ANTHROPIC_DEFAULT_SONNET_MODEL", "claude-sonnet-4-6")
 
-client = anthropic.AnthropicVertex(project_id=_PROJECT, region=_REGION)
+client = None
+
+
+def get_client():
+    global client
+    if client is None:
+        client = (
+            anthropic.AnthropicVertex(project_id=_PROJECT, region=_REGION)
+            if _PROJECT
+            else anthropic.Anthropic()
+        )
+    return client
 
 
 # ── Tool implementations ───────────────────────────────────────────────────
@@ -548,7 +559,7 @@ TOOLS = [
 
 # ── Tool dispatcher ────────────────────────────────────────────────────────
 
-def execute_tool(name: str, inputs: dict) -> str:
+def execute_tool(name: str, inputs: dict, dry_run: bool = False) -> str:
     if name == "search_arxiv":
         result = search_arxiv(**inputs)
     elif name == "get_citations":
@@ -578,6 +589,9 @@ def execute_tool(name: str, inputs: dict) -> str:
                     "(or ID not found); paper not downloaded"
                 ),
             }
+        elif dry_run:
+            result = {"status": "dry-run", "filename": filename,
+                      "message": "PDF verified but not downloaded"}
         else:
             result = download_pdf(arxiv_id, filename)
     elif name == "propose_candidate":
@@ -585,8 +599,12 @@ def execute_tool(name: str, inputs: dict) -> str:
     elif name == "check_wiki":
         result = {"exists": check_already_in_wiki(inputs["title"])}
     elif name == "write_note":
-        clean_content = _sanitize_cited_by_details(inputs["content"])
-        result = write_content_note(inputs["filename"], clean_content)
+        if dry_run:
+            result = {"status": "dry-run", "filename": inputs["filename"],
+                      "message": "Note validated but not written"}
+        else:
+            clean_content = _sanitize_cited_by_details(inputs["content"])
+            result = write_content_note(inputs["filename"], clean_content)
     elif name == "done":
         result = inputs
     else:
@@ -694,61 +712,72 @@ def fetch_citations_bulk() -> dict:
     for i in range(0, len(items), batch_size):
         batch = items[i:i + batch_size]
         paper_ids = [f"ArXiv:{aid}" for _, aid in batch]
-        try:
-            payload = json.dumps({"ids": paper_ids}).encode("utf-8")
-            url = ("https://api.semanticscholar.org/graph/v1/paper/batch"
-                   "?fields=citationCount,title,year,externalIds")
-            req = urllib.request.Request(
-                url, data=payload,
-                headers={"Content-Type": "application/json",
-                         "User-Agent": "LLMWikiAgent/1.0"},
-                method="POST",
-            )
-            with urllib.request.urlopen(req, timeout=20) as r:
-                response = json.loads(r.read())
+        for attempt in range(4):
+            try:
+                payload = json.dumps({"ids": paper_ids}).encode("utf-8")
+                url = ("https://api.semanticscholar.org/graph/v1/paper/batch"
+                       "?fields=citationCount,title,year,externalIds")
+                req = urllib.request.Request(
+                    url, data=payload,
+                    headers={"Content-Type": "application/json",
+                             "User-Agent": "LLMWikiAgent/1.0"},
+                    method="POST",
+                )
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    response = json.loads(r.read())
 
-            # Match responses back to requested papers by the arXiv ID in
-            # externalIds, not by list position — the batch endpoint has been
-            # observed to return a response list misaligned with the request
-            # order, which silently corrupted citation counts across notes.
-            response_by_arxiv = {}
-            for entry in response:
-                if not entry:
-                    continue  # null = paper not found on Semantic Scholar
-                returned_arxiv = (entry.get("externalIds") or {}).get("ArXiv")
-                if returned_arxiv:
-                    response_by_arxiv[returned_arxiv] = entry
+                # Match responses back to requested papers by the arXiv ID in
+                # externalIds, not by list position — the batch endpoint has been
+                # observed to return a response list misaligned with the request
+                # order, which silently corrupted citation counts across notes.
+                response_by_arxiv = {}
+                for entry in response:
+                    if not entry:
+                        continue  # null = paper not found on Semantic Scholar
+                    returned_arxiv = (entry.get("externalIds") or {}).get("ArXiv")
+                    if returned_arxiv:
+                        response_by_arxiv[returned_arxiv] = entry
 
-            for filename, aid in batch:
-                entry = response_by_arxiv.get(aid)
-                if entry is None:
-                    print(f"  ⚠️  no match returned for {aid} ({filename})")
+                for filename, aid in batch:
+                    entry = response_by_arxiv.get(aid)
+                    if entry is None:
+                        print(f"  ⚠️  no match returned for {aid} ({filename})")
+                        continue
+                    count = entry.get("citationCount")
+                    if count is None:
+                        continue
+                    title = entry.get("title", filename)
+                    results[filename] = {
+                        "arxiv_id": aid,
+                        "citation_count": int(count),
+                        "title": title,
+                    }
+                    print(f"  {title[:40]:40} → {int(count):,}")
+
+                if i + batch_size < len(items):
+                    time.sleep(3)  # be polite to the unauthenticated rate limit
+                break
+            except urllib.error.HTTPError as e:
+                if e.code == 429 and attempt < 3:
+                    delay = 15 * (attempt + 1)
+                    print(f"  ⚠️  batch {i} rate-limited — retrying in {delay}s")
+                    time.sleep(delay)
                     continue
-                count = entry.get("citationCount")
-                if count is None:
-                    continue
-                title = entry.get("title", filename)
-                results[filename] = {
-                    "arxiv_id": aid,
-                    "citation_count": int(count),
-                    "title": title,
-                }
-                print(f"  {title[:40]:40} → {int(count):,}")
-
-            if i + batch_size < len(items):
-                time.sleep(2)  # be polite to the unauthenticated rate limit
-        except Exception as e:
-            errors.append(f"batch@{i}: {e}")
-            print(f"  ⚠️  batch error: {e}")
-            time.sleep(5)
+                errors.append(f"batch@{i}: {e}")
+                print(f"  ⚠️  batch error: {e}")
+                break
+            except Exception as e:
+                errors.append(f"batch@{i}: {e}")
+                print(f"  ⚠️  batch error: {e}")
+                break
 
     if errors:
         print(f"\nErrors ({len(errors)}): {errors}")
     return results
 
 
-def update_citations_in_wiki(citation_data: dict) -> dict:
-    """Write fresh citation_count values into wiki note frontmatter.
+def update_citations_in_wiki(citation_data: dict, dry_run: bool = False) -> dict:
+    """Apply or preview fresh citation_count values in wiki note frontmatter.
     Returns {updated: [...], unchanged: int, total: int}."""
     updated = []
     unchanged = 0
@@ -766,6 +795,10 @@ def update_citations_in_wiki(citation_data: dict) -> dict:
             if current == new_count:
                 unchanged += 1
                 continue
+            if current > 0 and new_count == 0:
+                print(f"  ⚠️  preserving {current} for {filename}: API returned implausible zero")
+                unchanged += 1
+                continue
             content = re.sub(r"^citation_count:\s*\d+\s*$",
                              f"citation_count: {new_count}",
                              content, count=1, flags=re.MULTILINE)
@@ -776,7 +809,8 @@ def update_citations_in_wiki(citation_data: dict) -> dict:
         else:
             continue  # no place to put it; skip rather than corrupt the file
 
-        path.write_text(content, encoding="utf-8")
+        if not dry_run:
+            path.write_text(content, encoding="utf-8")
         diff = new_count - current
         updated.append({
             "file": filename, "title": data["title"],
@@ -918,7 +952,8 @@ def audit_cited_by_details() -> dict:
 
 # ── Main agent loop ────────────────────────────────────────────────────────
 
-def run_agent(mode: str = "daily", topic: str = None, min_citations: int = 100) -> dict:
+def run_agent(mode: str = "daily", topic: str = None, min_citations: int = 100,
+              dry_run: bool = False) -> dict:
     existing = [f.stem for f in WIKI.glob("*.md")]
 
     # Deterministic (non-LLM) mode: refresh citation counts from Semantic Scholar.
@@ -929,7 +964,7 @@ def run_agent(mode: str = "daily", topic: str = None, min_citations: int = 100) 
             return {"mode": mode, "topic": None, "added": [], "skipped": [],
                     "message": "No papers with arXiv IDs found (or API unreachable)",
                     "timestamp": datetime.now().isoformat()}
-        changes = update_citations_in_wiki(citation_data)
+        changes = update_citations_in_wiki(citation_data, dry_run=dry_run)
         print(f"\nCitation update — {len(changes['updated'])} changed, "
               f"{changes['unchanged']} unchanged")
         for c in changes["updated"]:
@@ -1010,7 +1045,7 @@ def run_agent(mode: str = "daily", topic: str = None, min_citations: int = 100) 
     skipped = []
 
     for iteration in range(20):
-        response = client.messages.create(
+        response = get_client().messages.create(
             model=_MODEL,
             max_tokens=4096,
             system=system,
@@ -1031,7 +1066,7 @@ def run_agent(mode: str = "daily", topic: str = None, min_citations: int = 100) 
                 continue
 
             print(f"  → {block.name}({json.dumps(block.input)[:100]})")
-            result = execute_tool(block.name, block.input)
+            result = execute_tool(block.name, block.input, dry_run=dry_run)
 
             if block.name == "done":
                 data    = json.loads(result)
@@ -1132,7 +1167,7 @@ def _git_publish(results, mode, flags):
         return
 
     if dry:
-        print("\n[dry-run] Skipping rebuild/commit/push. Changes already written where allowed.")
+        print("\n[dry-run] No notes, PDFs, logs, builds, or git state were changed.")
         check_broken_links()
         return
 
@@ -1140,15 +1175,15 @@ def _git_publish(results, mode, flags):
     # update-citations only edits frontmatter — skip the PDF→note build so the
     # commit stays limited to citation changes.
     if mode != "update-citations":
-        subprocess.run(["python3", "build_wiki.py"], cwd=VAULT)
-    subprocess.run(["python3", "build.py"], cwd=VAULT)
-    subprocess.run(["git", "add", "."], cwd=VAULT)
+        subprocess.run(["python3", "build_wiki.py"], cwd=VAULT, check=True)
+    subprocess.run(["python3", "build.py"], cwd=VAULT, check=True)
+    subprocess.run(["git", "add", "."], cwd=VAULT, check=True)
     commit_msg = (
         f"Auto-update citations — {len(results['added'])} papers"
         if mode == "update-citations"
         else f"Agent ({mode}): added {len(results['added'])} item(s)"
     )
-    subprocess.run(["git", "commit", "-m", commit_msg], cwd=VAULT)
+    subprocess.run(["git", "commit", "-m", commit_msg], cwd=VAULT, check=True)
     if allow_push:
         push = subprocess.run(["git", "push", "origin", "main"], cwd=VAULT)
         if push.returncode == 0:
@@ -1165,16 +1200,19 @@ if __name__ == "__main__":
 
     print(f"\nRunning agent — mode: '{mode}'" + (f", topic: '{topic}'" if topic else "")
           + (f", min_citations: {min_citations}" if mode == "citations" else ""))
-    if flags["dry_run"]:
-        print("git policy: --dry-run (no commit/push)")
+    if flags["dry_run"] or os.environ.get("AGENT_DRY_RUN", "").lower() in {"1", "true", "yes"}:
+        print("dry-run: no content, log, build, commit, or push writes")
     elif flags["push"] or os.environ.get("AGENT_PUSH", "").lower() in {"1", "true", "yes"}:
         print("git policy: commit + PUSH (explicit --push)")
     else:
         print("git policy: commit only (pass --push to publish)")
     print("-" * 60)
 
-    results = run_agent(mode=mode, topic=topic, min_citations=min_citations)
-    log_agent_run(results)
+    dry_run = flags["dry_run"] or os.environ.get("AGENT_DRY_RUN", "").lower() in {"1", "true", "yes"}
+    results = run_agent(mode=mode, topic=topic, min_citations=min_citations,
+                        dry_run=dry_run)
+    if not dry_run:
+        log_agent_run(results)
 
     if mode == "conference":
         print(f"\nCandidates found: {results.get('candidates_count', 0)}")

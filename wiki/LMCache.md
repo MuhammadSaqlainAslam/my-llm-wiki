@@ -4,7 +4,7 @@ title: "LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference"
 authors: "Yuhan Liu, Yihua Cheng, Jiayi Yao, Yuwei An, Xiaokun Chen, Shaoting Feng, Yuyang Huang, Samuel Shen, Rui Zhang, Kuntai Du, Junchen Jiang"
 year: 2025
 arxiv: "2510.09665"
-citation_count: 0
+citation_count: 291
 tags: [kv-cache, inference, serving, long-context, systems, prefill, decode-phase, offloading]
 tldr: "Open-source KV cache **layer** for vLLM/SGLang: extract KV out of GPU memory, share across engines/queries, support prefix reuse and PD disaggregation. Batched moves + I/O pipelining + connector API + control API. Up to **15×** throughput with vLLM on multi-round QA / document analysis. Enterprise lesson: remote KV can *hurt* TTFT if the tier is too slow; truncation halves prefix hit rate."
 aliases: [LMCache, LMCACHE, enterprise KV cache]

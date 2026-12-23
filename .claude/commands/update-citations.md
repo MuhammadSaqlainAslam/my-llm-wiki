@@ -10,8 +10,8 @@ Run:
 python3 agent.py update-citations
 ```
 
-Deterministic, no LLM call. Auto-commits and pushes only if citation_count values actually
-changed — but there is no diff-review step before that push either way.
+Deterministic, no LLM call. Auto-commits locally only if citation_count values actually
+changed. Review the commit and push manually, or pass `--push` to publish immediately.
 
 After running, spot-check for implausible values (a real past incident: a Semantic Scholar
 ID mismatch corrupted `cited_by_details` arXiv IDs for VMamba/Zamba in `Mamba.md`):
