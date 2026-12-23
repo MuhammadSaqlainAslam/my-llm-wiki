@@ -1466,6 +1466,18 @@
       color: #1a1a1a;
       font-weight: 600;
     }
+    .reset-view-btn {
+      margin-left: auto; padding: 4px 13px; font-size: 12px;
+      border: 0.5px solid var(--border); border-radius: 20px;
+      background: transparent; color: var(--text); cursor: pointer;
+      white-space: nowrap;
+    }
+    .reset-view-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .ce-uncited-toggle {
+      display: flex; align-items: center; gap: 7px; margin-top: 10px;
+      color: var(--muted); font-size: 12px; cursor: pointer;
+    }
+    .ce-uncited-toggle input { accent-color: var(--accent); }
     .mode-desc {
       font-size: 11px;
       color: var(--muted);
@@ -2065,14 +2077,18 @@
       <!-- search mode selector — always visible -->
       <div class="search-modes" id="search-modes">
         <button class="mode-btn" data-mode="papers"
-                title="Search academic papers only (filters by arXiv / citations)"
-                onclick="setSearchMode('papers')">📄 Papers only</button>
+                title="Search academic papers only by title and tags"
+                onclick="setSearchMode('papers')">Papers</button>
         <button class="mode-btn active" data-mode="concepts"
                 title="Search all notes by title, tags and summaries"
-                onclick="setSearchMode('concepts')">💡 All notes</button>
+                onclick="setSearchMode('concepts')">All notes</button>
         <button class="mode-btn" data-mode="fulltext"
                 title="Search complete note content including body text"
-                onclick="setSearchMode('fulltext')">🔍 Full text</button>
+                onclick="setSearchMode('fulltext')">Full text</button>
+        <button class="reset-view-btn" id="reset-view" type="button"
+                onclick="resetView()" title="Clear search, filters, and selections">
+          Reset view
+        </button>
       </div>
       <p class="mode-desc" id="mode-desc">
         All notes — searching titles, tags and summaries
@@ -2223,6 +2239,7 @@ let sortBy     = 'title';
 let activeTab  = 'all';
 let ceSelectedId = null;
 let ceQuery      = '';
+let ceIncludeUncited = false;
 let progressFilter = 'all';
 let compareSet     = new Set(); // up to 3 paper IDs
 let cmpMode        = 'technical'; // 'technical' | 'summary'
@@ -2353,6 +2370,7 @@ async function init() {
   searchEl.value = query;
   updateSearchClearBtn();
   headerCount.textContent = `${notes.length} notes`;
+  updateSearchModeLabels();
   setSearchMode(currentSearchMode);
 
   document.querySelectorAll('.tab-btn').forEach(btn => {
@@ -2463,6 +2481,18 @@ function matchesSearch(note, term) {
   // fulltext
   const body = (note.search_text || '').toLowerCase();
   return inTitle || inTags || inTldr || body.includes(t);
+}
+
+function updateSearchModeLabels() {
+  const paperCount = notes.filter(isPaper).length;
+  const labels = {
+    papers: `Papers (${paperCount})`,
+    concepts: `All notes (${notes.length})`,
+    fulltext: `Full text (${notes.length})`,
+  };
+  document.querySelectorAll('.mode-btn').forEach(btn => {
+    btn.textContent = labels[btn.dataset.mode];
+  });
 }
 
 function setSearchMode(mode) {
@@ -2792,13 +2822,19 @@ function renderTopCited() {
 // ── CE Left panel ─────────────────────────────────────────────────────────
 function renderCeLeft() {
   const allCited = notes
-    .filter(n => n.citation_count > 0)
-    .sort((a, b) => b.citation_count - a.citation_count);
+    .filter(n => ceIncludeUncited ? isPaper(n) : n.citation_count > 0)
+    .sort((a, b) => (b.citation_count || 0) - (a.citation_count || 0));
 
   ceLeft.innerHTML = `
     <div class="ce-hd">
       <div class="ce-hd-title">Citation Explorer</div>
-      <div class="ce-hd-sub">Click any paper to see what it influenced</div>
+      <div class="ce-hd-sub">${ceIncludeUncited
+        ? 'All paper notes, including papers without citation data'
+        : 'Papers with citation data — click to explore their influence'}</div>
+      <label class="ce-uncited-toggle">
+        <input type="checkbox" id="ce-include-uncited"${ceIncludeUncited ? ' checked' : ''}>
+        Include uncited papers
+      </label>
       <div class="ce-search-wrap">
         <input class="ce-search${ceQuery ? ' has-value' : ''}" id="ce-search-input"
                placeholder="Filter papers…"
@@ -2843,6 +2879,10 @@ function renderCeLeft() {
   });
 
   ceSearchClearBtn.addEventListener('click', clearCeSearch);
+  document.getElementById('ce-include-uncited').addEventListener('change', e => {
+    ceIncludeUncited = e.target.checked;
+    renderCeLeft();
+  });
 
   buildCeList(allCited);
 }
@@ -2881,7 +2921,7 @@ function buildCeList(allCited) {
         <div class="ce-bar-track">
           <div class="ce-bar-fill ${cls}" style="width:${pct}%"></div>
         </div>
-        <div class="ce-bar-num">${fmtCitShort(n.citation_count)}</div>
+        <div class="ce-bar-num">${fmtCitShort(n.citation_count || 0)}</div>
       </div>
     `;
 
@@ -2911,8 +2951,8 @@ function renderCeSummary() {
 
     <div class="ce-summary-grid">
       <div class="ce-stat-card">
-        <div class="ce-stat-label">Papers in Wiki</div>
-        <div class="ce-stat-value">${notes.length}</div>
+        <div class="ce-stat-label">Papers with Citations</div>
+        <div class="ce-stat-value">${cited.length}</div>
       </div>
       <div class="ce-stat-card">
         <div class="ce-stat-label">Total Citations Tracked</div>
@@ -3842,6 +3882,29 @@ function removeTag(tag) {
 
 function clearTags() {
   activeTags.clear();
+  render();
+}
+
+function resetView() {
+  query = '';
+  activeTags.clear();
+  progressFilter = 'all';
+  sortBy = 'title';
+  activeTab = 'all';
+  ceQuery = '';
+  ceSelectedId = null;
+  ceIncludeUncited = false;
+  compareSet.clear();
+  searchHighlightMode = false;
+  clearCardHighlighting();
+  searchEl.value = '';
+  updateSearchClearBtn();
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.tab === 'all');
+  });
+  closePanel();
+  setSearchMode('concepts');
+  renderCompareTray();
   render();
 }
 

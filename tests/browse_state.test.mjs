@@ -33,6 +33,7 @@ function createHarness(savedState) {
     const saveBrowseState = eval(`${saveSource}\nsaveBrowseState`);
     function setSearchMode(mode) { currentSearchMode = mode; saveBrowseState(); }
     function updateSearchClearBtn() {}
+    function updateSearchModeLabels() {}
     function render() { renders++; }
     const restore = eval(`${initSource}\nrestoreInit`);
     return restore();

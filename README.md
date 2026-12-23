@@ -60,6 +60,7 @@ A master-detail two-panel layout — click the **Citation Explorer** tab to open
   - 🔵 Blue → 100–999 citations
   - ⬜ Gray → under 100 citations
 - Filter box at top to search the ranked list in real time
+- Defaults to papers with citation data; **Include uncited papers** reveals newly added and zero-citation papers
 
 **Right panel — default state** (nothing clicked): summary dashboard showing:
 - Total papers in wiki
@@ -192,7 +193,7 @@ Notes grouped by theme in the **By Theme** tab:
 
 ### Search Modes
 
-Three search scope modes are available via the mode selector above the result bar:
+Three search scope modes are available via the mode selector above the result bar. Buttons show live paper/note counts, and **Reset view** clears search, tags, reading filters, comparison selections, and Citation Explorer state without deleting reading history:
 
 | Mode | Button | Scope |
 |------|--------|-------|
