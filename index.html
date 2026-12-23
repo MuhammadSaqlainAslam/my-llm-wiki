@@ -2253,7 +2253,7 @@ let currentSearchMode   = 'concepts'; // 'papers' | 'concepts' | 'fulltext'
 
 function saveBrowseState() {
   localStorage.setItem('llm-wiki-browse-state', JSON.stringify({
-    query, sortBy, activeTab, currentSearchMode
+    sortBy, activeTab, currentSearchMode
   }));
 }
 
@@ -2359,7 +2359,6 @@ async function init() {
   });
   try {
     const saved = JSON.parse(localStorage.getItem('llm-wiki-browse-state') || '{}');
-    if (typeof saved.query === 'string') query = saved.query;
     if (['title', 'year', 'citations'].includes(saved.sortBy)) sortBy = saved.sortBy;
     if (['all', 'by-theme', 'timeline', 'top-cited', 'agent'].includes(saved.activeTab)) {
       activeTab = saved.activeTab;
