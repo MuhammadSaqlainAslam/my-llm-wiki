@@ -525,6 +525,33 @@
       backdrop-filter: blur(8px);
     }
 
+    /* ── GRAPH DISPLAY CONTROLS ─────────────────────────────────────── */
+    .graph-controls {
+      position: absolute; top: 70px; left: 50%; transform: translateX(-50%);
+      z-index: 70; display: flex; align-items: center; gap: 8px;
+      max-width: calc(100% - 510px); padding: 7px 9px;
+      background: var(--bg-overlay); border: 1px solid var(--border);
+      border-radius: 10px; backdrop-filter: blur(10px);
+      box-shadow: 0 4px 16px rgba(0,0,0,.16);
+    }
+    .graph-controls label {
+      display: flex; align-items: center; gap: 5px;
+      color: var(--muted); font-size: .68rem; white-space: nowrap;
+    }
+    .graph-controls select, .graph-controls button {
+      min-height: 30px; padding: 4px 8px;
+      border: 1px solid var(--border); border-radius: 6px;
+      background: var(--surface2); color: var(--text); font-size: .72rem;
+    }
+    .graph-controls button { cursor: pointer; white-space: nowrap; }
+    .graph-controls button:hover { border-color: var(--accent-lt); }
+    .graph-controls button[aria-pressed="true"] { border-color: var(--accent-lt); color: var(--accent-lt); }
+    .node { outline: none; }
+    .node:focus .node-ring { opacity: .85; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0s !important; }
+    }
+
     /* ── RESET BUTTON ────────────────────────────────────────────────── */
     #reset-btn {
       position: absolute; top: 70px; right: 16px; z-index: 50;
@@ -607,14 +634,23 @@
       .graph-search-hint { display: none; }
       .graph-search-input { width: 100%; }
 
-      /* Graph fills area below the (taller, wrapped) header */
-      #graph-wrap { inset: 104px 0 0 0; }
+      /* Graph fills area below the (taller, wrapped) header and controls */
+      #graph-wrap { inset: 174px 0 0 0; }
       .node-label { font-size: 11px; }
+      .graph-controls {
+        top: 108px; left: 8px; right: 8px; transform: none;
+        max-width: none; overflow-x: auto; padding: 6px;
+      }
+      .graph-controls label, .graph-controls button { min-height: 36px; }
+      #color-legend, #size-legend { display: none; }
+      #tag-filter-bar { top: 156px; left: 8px; max-width: calc(100% - 16px); }
+      #reset-btn { top: 112px; right: 8px; }
+      #status { bottom: 10px; right: 10px; }
 
       /* Mobile usage tip banner */
       .mobile-graph-notice {
         display: block; position: fixed;
-        left: 8px; right: 8px; top: 108px; z-index: 60;
+        left: 8px; right: 8px; bottom: 12px; z-index: 60;
         background: var(--bg-overlay);
         border: 1px solid var(--accent); border-radius: 10px;
         padding: 9px 14px; font-size: 12px; color: var(--text);
@@ -688,6 +724,25 @@
 <!-- ── GRAPH ─────────────────────────────────────────────────────────────── -->
 <div id="graph-wrap">
   <svg id="graph"></svg>
+</div>
+
+<div class="graph-controls" role="group" aria-label="Graph display controls">
+  <label>View
+    <select id="graph-scope" aria-label="Graph scope">
+      <option value="focus">Focused (top 50)</option>
+      <option value="full">Full graph</option>
+    </select>
+  </label>
+  <label>Type
+    <select id="graph-type" aria-label="Note type">
+      <option value="all">All types</option>
+      <option value="paper">Papers</option>
+      <option value="concept">Concepts</option>
+      <option value="reference">References</option>
+    </select>
+  </label>
+  <button id="nav-toggle" type="button" aria-pressed="false">Navigation hidden</button>
+  <button id="layout-btn" type="button">Resume layout</button>
 </div>
 
 <!-- mobile usage tip (shown only ≤768px via CSS) -->
@@ -946,6 +1001,29 @@ function hideTooltip() {
   tooltip.style.display = 'none';
 }
 
+function selectVisibleGraphItems(nodes, edges, state) {
+  const candidates = nodes.filter(n => {
+    if (n.note_type === 'navigation') return state.showNavigation;
+    if (state.noteType !== 'all' && n.note_type !== state.noteType) return false;
+    return state.mode === 'focus' && state.noteType === 'all' ? n.note_type === 'paper' : true;
+  });
+  const ranked = [...candidates].sort((a, b) =>
+    ((b.citation_count || 0) - (a.citation_count || 0)) || (b.inCount - a.inCount)
+  );
+  const visibleNodes = state.mode === 'focus' ? ranked.slice(0, 50) : ranked;
+  const visibleIds = new Set(visibleNodes.map(n => n.id));
+  const visibleEdges = edges.filter(e => {
+    const source = typeof e.source === 'object' ? e.source.id : e.source;
+    const target = typeof e.target === 'object' ? e.target.id : e.target;
+    return visibleIds.has(source) && visibleIds.has(target);
+  });
+  return { visibleNodes, visibleEdges };
+}
+
+function shouldShowGraphLabel(node, zoom, visibleCount, forced) {
+  return forced || visibleCount <= 60 || node.r >= 12 || zoom >= 1.05;
+}
+
 // ── Main ─────────────────────────────────────────────────────────────────
 async function main() {
   const raw = await fetch('notes.json').then(r => r.json());
@@ -964,6 +1042,7 @@ async function main() {
   const nodes = raw.map(n => ({
     id:             n.id,
     title:          n.title,
+    note_type:      n.note_type || '',
     tags:           n.tags,
     tldr:           n.tldr,
     year:           n.year,
@@ -1032,9 +1111,17 @@ async function main() {
       .attr('d', 'M0,-4L8,0L0,4')
       .attr('fill', getCSSVar('--border'));
 
+  const graphState = { mode: 'focus', noteType: 'all', showNavigation: false };
+  let currentZoom = 1;
+  const forcedLabels = new Set();
+
   const zoom = d3.zoom()
     .scaleExtent([0.2, 4])
-    .on('zoom', e => root.attr('transform', e.transform));
+    .on('zoom', e => {
+      currentZoom = e.transform.k;
+      root.attr('transform', e.transform);
+      updateLabelVisibility();
+    });
 
   svg.call(zoom);
   svg.on('click', closePanel);
@@ -1043,6 +1130,8 @@ async function main() {
 
   // ── Force simulation ─────────────────────────────────────────────────
   const sim = d3.forceSimulation(nodes)
+    .alphaDecay(0.035)
+    .on('end', () => sim.stop())
     .force('link',    d3.forceLink(edges).id(d => d.id)
                         .distance(120).strength(0.45))
     .force('charge',  d3.forceManyBody()
@@ -1065,6 +1154,9 @@ async function main() {
     .data(nodes)
     .join('g')
       .attr('class', 'node')
+      .attr('tabindex', 0)
+      .attr('role', 'button')
+      .attr('aria-label', d => `Open ${d.title}`)
       .call(
         d3.drag()
           .on('start', (e, d) => {
@@ -1103,11 +1195,55 @@ async function main() {
     .attr('font-size', '12px')
     .text(nodeLabel);
 
+  function updateLabelVisibility() {
+    const visibleCount = selectVisibleGraphItems(nodes, edges, graphState).visibleNodes.length;
+    nodeSel.select('.node-label')
+      .style('display', d => shouldShowGraphLabel(
+        d, currentZoom, visibleCount, forcedLabels.has(d.id)
+      ) ? null : 'none');
+  }
+
+  function applyGraphScope(restart = true) {
+    const { visibleNodes, visibleEdges } = selectVisibleGraphItems(nodes, edges, graphState);
+    const visibleIds = new Set(visibleNodes.map(n => n.id));
+    nodeSel.style('display', d => visibleIds.has(d.id) ? null : 'none');
+    linkSel.style('display', l => {
+      const source = typeof l.source === 'object' ? l.source.id : l.source;
+      const target = typeof l.target === 'object' ? l.target.id : l.target;
+      return visibleIds.has(source) && visibleIds.has(target) ? null : 'none';
+    });
+    sim.nodes(visibleNodes);
+    sim.force('link').links(visibleEdges);
+    if (restart) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        sim.tick(120);
+        sim.emit('tick');
+        sim.stop();
+      } else {
+        sim.alpha(0.35).restart();
+      }
+    }
+    document.getElementById('status').textContent =
+      `${visibleNodes.length} of ${nodes.length} notes · ${visibleEdges.length} edges` +
+      (graphState.mode === 'focus' ? ' · focused view' : ' · full graph');
+    updateLabelVisibility();
+  }
+
+  applyGraphScope(false);
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    sim.tick(180);
+    sim.emit('tick');
+    sim.stop();
+  }
+
   // ── Hover ────────────────────────────────────────────────────────────
   let hovered = null;
 
   function applyHover(id) {
     hovered = id;
+    forcedLabels.add(id);
+    (adj.get(id) || []).forEach(neighbor => forcedLabels.add(neighbor));
+    updateLabelVisibility();
     const cc = getCatColors();
 
     linkSel
@@ -1140,6 +1276,8 @@ async function main() {
 
   function clearHover() {
     hovered = null;
+    forcedLabels.clear();
+    updateLabelVisibility();
     linkSel
       .attr('class', 'link')
       .attr('stroke', getCSSVar('--border'))
@@ -1166,6 +1304,12 @@ async function main() {
       event.stopPropagation();
       hideTooltip();
       openPanel(d.id);
+    })
+    .on('keydown', (event, d) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openPanel(d.id);
+      }
     });
 
   // ── Tick ─────────────────────────────────────────────────────────────
@@ -1422,13 +1566,39 @@ async function main() {
 
   buildColorLegend(getCatColors(), usedCats);
 
-  // ── Status ───────────────────────────────────────────────────────────
-  const citedCount = nodes.filter(n => n.citation_count > 0).length;
-  document.getElementById('status').textContent =
-    `${nodes.length} nodes · ${edges.length} edges · ${citedCount} with citations`;
+  // ── Graph scope and layout controls ───────────────────────────────────
+  document.getElementById('graph-scope').addEventListener('change', e => {
+    graphState.mode = e.target.value;
+    applyGraphScope();
+  });
+  document.getElementById('graph-type').addEventListener('change', e => {
+    graphState.noteType = e.target.value;
+    applyGraphScope();
+  });
+  document.getElementById('nav-toggle').addEventListener('click', e => {
+    graphState.showNavigation = !graphState.showNavigation;
+    e.currentTarget.setAttribute('aria-pressed', String(graphState.showNavigation));
+    e.currentTarget.textContent = graphState.showNavigation ? 'Navigation shown' : 'Navigation hidden';
+    applyGraphScope();
+  });
+  document.getElementById('layout-btn').addEventListener('click', () => {
+    sim.alpha(0.5).restart();
+  });
 
-  // ── Reset zoom ────────────────────────────────────────────────────────
+  // ── Reset zoom and graph controls ─────────────────────────────────────
   document.getElementById('reset-btn').addEventListener('click', () => {
+    graphState.mode = 'focus';
+    graphState.noteType = 'all';
+    graphState.showNavigation = false;
+    activeTags.clear();
+    forcedLabels.clear();
+    document.getElementById('graph-scope').value = 'focus';
+    document.getElementById('graph-type').value = 'all';
+    document.getElementById('nav-toggle').setAttribute('aria-pressed', 'false');
+    document.getElementById('nav-toggle').textContent = 'Navigation hidden';
+    graphSearchEl.value = '';
+    applyTagFilter();
+    applyGraphScope(false);
     svg.transition().duration(500)
       .call(zoom.transform, d3.zoomIdentity
         .translate(width / 2, height / 2)
@@ -1441,12 +1611,15 @@ async function main() {
 
   if (graphSearchEl) {
     graphSearchEl.addEventListener('input', () => {
+      forcedLabels.clear();
       const term = graphSearchEl.value.toLowerCase().trim();
 
       if (!term) {
+        forcedLabels.clear();
         nodeSel.select('.node-circle').attr('class', 'node-circle');
         nodeSel.select('.node-label').attr('class', 'node-label');
         linkSel.attr('class', 'link');
+        updateLabelVisibility();
         return;
       }
 
@@ -1461,7 +1634,9 @@ async function main() {
           .style('stroke-width', matches ? 2 : null);
         d3.select(this).select('.node-label')
           .attr('class', 'node-label' + (matches ? '' : ' dimmed'));
+        if (matches) forcedLabels.add(d.id);
       });
+      updateLabelVisibility();
       linkSel.attr('class', 'link dimmed');
     });
 
