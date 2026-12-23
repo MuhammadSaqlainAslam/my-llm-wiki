@@ -98,7 +98,12 @@
     }
     .brand-title .dot { color: var(--accent-lt); }
 
-    .brand-sub { font-size: .72rem; color: var(--muted); }
+    .brand-sub { font-size: .72rem; color: var(--muted); white-space: nowrap; }
+    header > div:first-child { flex-shrink: 0; }
+    .graph-search-wrap { margin-left: auto; }
+    @media (max-width: 1200px) {
+      .header-hint { display: none; }
+    }
 
     .header-hint {
       margin-left: auto;
@@ -629,6 +634,8 @@
     @media (max-width: 768px) {
       /* Header — compact single area */
       header { flex-wrap: wrap; height: auto; padding: 10px 14px; gap: 8px; }
+      .graph-search-wrap { margin-left: 0; flex: 1; min-width: 180px; }
+      .theme-controls { margin-left: auto; }
       .header-hint { display: none; }
       .brand-sub { display: none; }
       .graph-search-hint { display: none; }
@@ -691,7 +698,7 @@
 <header>
   <div>
     <div class="brand-title">Knowledge Graph<span class="dot">.</span></div>
-    <div class="brand-sub">HHRI-AI Research Wiki — force-directed concept map · Artificial Intelligence Research Center, Hon Hai Research Institute</div>
+    <div class="brand-sub">HHRI-AI Research Wiki</div>
   </div>
 
   <nav class="site-nav">
