@@ -82,6 +82,8 @@ A master-detail two-panel layout — click the **Citation Explorer** tab to open
 ### Knowledge Graph
 
 - Interactive D3.js v7 force-directed graph (`graph.html`)
+- Focused top-50 view by default, optional full graph, note-type filters, and navigation nodes hidden by default
+- Zoom-aware labels, stable physics that settles, resume/reset controls, keyboard node selection, and reduced-motion support
 - Every node = one wiki note, sized logarithmically by `citation_count`; nodes without citation data sized by incoming link count
 - Every edge = a `[[wikilink]]` connection between notes
 - Color-coded by theme tag (foundations, efficiency, hardware, inference-optimization, scaling, synthesis, meta)
