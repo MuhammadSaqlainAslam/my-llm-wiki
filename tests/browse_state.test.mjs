@@ -34,6 +34,7 @@ function createHarness(savedState) {
     function setSearchMode(mode) { currentSearchMode = mode; saveBrowseState(); }
     function updateSearchClearBtn() {}
     function updateSearchModeLabels() {}
+    function loadWikiMeta() {}
     function render() { renders++; }
     const restore = eval(`${initSource}\nrestoreInit`);
     return restore();

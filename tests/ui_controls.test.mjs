@@ -8,6 +8,13 @@ function source(name, signature) {
   return html.match(new RegExp(`function ${name}\\(${signature}\\) \\{[\\s\\S]*?\\n\\}`))[0];
 }
 
+test('wiki update dates use readable local calendar dates', () => {
+  const formatWikiDate = eval(`${source('formatWikiDate', 'value')}\nformatWikiDate`);
+  assert.equal(formatWikiDate('2026-12-23'), '23 Dec 2026');
+  assert.equal(formatWikiDate('2026-12-23T14:25:25'), '23 Dec 2026');
+  assert.equal(formatWikiDate(''), 'Unavailable');
+});
+
 test('search mode labels use live paper and note counts', () => {
   const notes = [
     {arxiv: '1234.5678'},

@@ -370,7 +370,8 @@ my-wiki/
 │   ├── index.html                 # Browse, search, Citation Explorer
 │   ├── graph.html                 # D3 knowledge graph
 │   ├── note.html                  # Dedicated full-article view with permanent links
-│   └── notes.json                 # All notes as structured JSON
+│   ├── notes.json                 # All notes as structured JSON
+│   └── meta.json                  # Build-generated content and citation update dates
 ├── raw/                           # Source PDF papers
 ├── requirements.txt               # Python deps (anthropic, pymupdf, pyyaml, markdown)
 ├── build.py                       # wiki/*.md → docs/notes.json + HTML

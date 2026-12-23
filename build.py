@@ -338,6 +338,28 @@ def sync_readme(notes):
         print(f"Updated README statistics → {README_PATH}")
 
 
+def wiki_metadata(notes):
+    latest_content = max((n["created"] for n in notes if n.get("created")), default="")
+    latest_citations = ""
+    log_path = ROOT_DIR / "agent_log.json"
+    if log_path.exists():
+        try:
+            runs = json.loads(log_path.read_text(encoding="utf-8"))
+            latest_citations = max(
+                (r["timestamp"] for r in runs
+                 if r.get("mode") == "update-citations" and r.get("timestamp")),
+                default="",
+            )
+        except (json.JSONDecodeError, TypeError):
+            pass
+    return {
+        "note_count": len(notes),
+        "paper_count": sum(n["note_type"] == "paper" for n in notes),
+        "wiki_updated": latest_content,
+        "citations_updated": latest_citations,
+    }
+
+
 def build(update_readme=True):
     ensure_deps()
     import markdown as md_lib
@@ -421,6 +443,10 @@ def build(update_readme=True):
     out_path = DOCS_DIR / "notes.json"
     out_path.write_text(json.dumps(notes, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Processed {len(notes)} notes → {out_path}")
+    meta_path = DOCS_DIR / "meta.json"
+    meta_path.write_text(
+        json.dumps(wiki_metadata(notes), indent=2, ensure_ascii=False), encoding="utf-8"
+    )
     if update_readme:
         sync_readme(notes)
 

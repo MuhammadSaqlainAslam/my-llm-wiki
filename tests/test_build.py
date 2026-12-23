@@ -53,6 +53,12 @@ class BuildTestCase(unittest.TestCase):
             with mock.patch.object(build, "DOCS_DIR", Path(tmp)):
                 build.build(update_readme=False)
                 fresh = json.loads((Path(tmp) / "notes.json").read_text(encoding="utf-8"))
+                meta = json.loads((Path(tmp) / "meta.json").read_text(encoding="utf-8"))
+
+        self.assertEqual(meta["note_count"], len(fresh))
+        self.assertEqual(meta["paper_count"], sum(n["note_type"] == "paper" for n in fresh))
+        self.assertTrue(meta["wiki_updated"])
+        self.assertTrue(meta["citations_updated"].startswith("2026-"))
 
         committed = json.loads((ROOT / "docs" / "notes.json").read_text(encoding="utf-8"))
         self.assertEqual(fresh, committed)
