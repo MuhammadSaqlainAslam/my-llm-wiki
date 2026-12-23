@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article — HHRI-AI Research Wiki</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+  <style>
+    :root, [data-theme="dark"] {
+      --bg:#0d1117; --surface:#161b22; --surface2:#1c232d; --text:#e6edf3;
+      --muted:#8b949e; --border:#30363d; --accent:#a78bfa; --link:#7dd3fc;
+    }
+    [data-theme="light"] {
+      --bg:#fff; --surface:#f6f8fa; --surface2:#eef1f4; --text:#1f2328;
+      --muted:#59636e; --border:#d0d7de; --accent:#7c3aed; --link:#0969da;
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
+    .topbar { position:sticky; top:0; z-index:5; display:flex; align-items:center; gap:18px; padding:12px 24px; background:var(--surface); border-bottom:1px solid var(--border); }
+    .brand { font-weight:650; color:var(--text); white-space:nowrap; }
+    .nav { display:flex; gap:14px; font-size:13px; }
+    .spacer { flex:1; }
+    .theme-btn, .status-btn { border:1px solid var(--border); background:var(--surface2); color:var(--text); border-radius:7px; padding:6px 10px; cursor:pointer; }
+    .layout { display:grid; grid-template-columns:230px minmax(0,860px); gap:48px; max-width:1180px; margin:0 auto; padding:38px 28px 70px; }
+    .toc { position:sticky; top:82px; align-self:start; max-height:calc(100vh - 105px); overflow:auto; padding-right:10px; }
+    .toc-title { color:var(--muted); font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; margin-bottom:12px; }
+    .toc a { display:block; color:var(--muted); font-size:13px; line-height:1.4; padding:5px 0 5px 12px; border-left:2px solid var(--border); }
+    .toc a:hover { color:var(--accent); border-color:var(--accent); text-decoration:none; }
+    .toc a.h3 { padding-left:26px; font-size:12px; }
+    article { min-width:0; }
+    .eyebrow { color:var(--accent); font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+    h1 { font-size:clamp(30px,4vw,44px); line-height:1.15; margin:8px 0 16px; }
+    .authors { color:var(--muted); margin:0 0 18px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 28px; }
+    .badge { display:inline-flex; padding:4px 9px; border:1px solid var(--border); border-radius:14px; color:var(--muted); background:var(--surface); font-size:12px; }
+    .article-actions { display:flex; flex-wrap:wrap; gap:10px; padding-bottom:26px; border-bottom:1px solid var(--border); margin-bottom:30px; }
+    .action { border:1px solid var(--border); border-radius:7px; padding:7px 12px; font-size:13px; }
+    article h2 { font-size:27px; line-height:1.25; margin:42px 0 14px; scroll-margin-top:80px; }
+    article h3 { font-size:21px; margin:30px 0 12px; scroll-margin-top:80px; }
+    article p, article li { max-width:78ch; }
+    article table { width:100%; border-collapse:collapse; margin:18px 0 26px; font-size:14px; }
+    article th, article td { border:1px solid var(--border); padding:9px 11px; text-align:left; vertical-align:top; }
+    article th { background:var(--surface); }
+    article blockquote { margin:22px 0; padding:12px 18px; border-left:3px solid var(--accent); background:var(--surface); color:var(--muted); }
+    article code { background:var(--surface2); border-radius:4px; padding:2px 5px; }
+    article pre { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:16px; overflow:auto; }
+    article pre code { background:transparent; padding:0; }
+    .backlinks { margin-top:48px; padding-top:24px; border-top:1px solid var(--border); }
+    .backlinks h2 { font-size:20px; margin:0 0 12px; }
+    .backlink-list { display:flex; flex-wrap:wrap; gap:8px; }
+    .backlink-list a { padding:5px 9px; background:var(--surface); border:1px solid var(--border); border-radius:6px; font-size:13px; }
+    .error { max-width:700px; margin:80px auto; padding:30px; text-align:center; }
+    @media (max-width:850px) {
+      .layout { display:block; padding:24px 18px 50px; }
+      .toc { position:static; max-height:none; margin-bottom:28px; padding:12px; background:var(--surface); border:1px solid var(--border); border-radius:8px; }
+      .toc a { display:inline-block; border:0; padding:4px 8px 4px 0; margin-right:8px; }
+      .toc a.h3 { padding-left:8px; }
+      .topbar { padding:10px 14px; gap:10px; } .brand { font-size:13px; } .nav { display:none; }
+      article table { display:block; overflow-x:auto; }
+    }
+  </style>
+  <script>
+    (function () {
+      const pref = localStorage.getItem('appearance') || 'dark';
+      const eff = pref === 'system' ? (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark') : pref;
+      document.documentElement.dataset.theme = eff;
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">HHRI-AI Research Wiki</a>
+    <nav class="nav"><a href="index.html">Browse notes</a><a href="graph.html">Knowledge graph</a></nav>
+    <span class="spacer"></span>
+    <button class="status-btn" id="reading-status" type="button">Unread</button>
+    <button class="theme-btn" id="theme-toggle" type="button">Theme</button>
+  </header>
+  <div class="layout" id="article-layout" hidden>
+    <aside class="toc"><div class="toc-title">On this page</div><nav id="toc-links"></nav></aside>
+    <article>
+      <div class="eyebrow" id="note-type"></div>
+      <h1 id="note-title"></h1>
+      <p class="authors" id="note-authors"></p>
+      <div class="meta" id="note-meta"></div>
+      <div class="article-actions" id="note-actions"></div>
+      <div id="note-body"></div>
+      <section class="backlinks" id="backlinks"></section>
+    </article>
+  </div>
+  <div class="error" id="error" hidden><h1>Note not found</h1><p><a href="index.html">Return to all notes</a></p></div>
+  <script>
+    let currentNote = null;
+    let readProgress = {};
+    try { readProgress = JSON.parse(localStorage.getItem('llm-wiki-reading-progress') || '{}'); } catch (e) {}
+
+    function esc(value) {
+      return String(value).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+    function noteUrl(id) { return `note.html?id=${encodeURIComponent(id)}`; }
+    function slugifyHeading(text, index) {
+      const slug = text.toLowerCase().trim().replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,'');
+      return slug || `section-${index + 1}`;
+    }
+    function resolveNoteLinks(html) {
+      return html.replace(/\[\[([^\]|#]+?)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]/g,
+        (_, target, alias) => `<a href="${noteUrl(target.trim().replace(/\s+/g,'-'))}">${esc(alias || target)}</a>`);
+    }
+    function buildTableOfContents(body, container) {
+      const headings = body.querySelectorAll('h2, h3');
+      container.innerHTML = [...headings].map((heading, index) => {
+        heading.id = slugifyHeading(heading.textContent, index);
+        return `<a class="${heading.tagName.toLowerCase()}" href="#${heading.id}">${esc(heading.textContent)}</a>`;
+      }).join('');
+    }
+    function updateReadingStatus() {
+      const status = readProgress[currentNote.id] || 'unread';
+      const button = document.getElementById('reading-status');
+      button.textContent = status === 'done' ? '✓ Done' : status === 'reading' ? '◑ Reading' : '○ Unread';
+    }
+    function renderNote(note) {
+      currentNote = note;
+      document.title = `${note.title} — HHRI-AI Research Wiki`;
+      document.getElementById('note-type').textContent = note.note_type || 'note';
+      document.getElementById('note-title').textContent = note.title;
+      document.getElementById('note-authors').textContent = note.authors || '';
+      document.getElementById('note-meta').innerHTML = [
+        note.year, note.citation_count != null ? `${note.citation_count.toLocaleString()} citations` : '',
+        ...(note.tags || []).map(tag => `#${tag}`)
+      ].filter(Boolean).map(value => `<span class="badge">${esc(value)}</span>`).join('');
+      document.getElementById('note-actions').innerHTML =
+        (note.arxiv ? `<a class="action" href="https://arxiv.org/abs/${esc(note.arxiv)}" target="_blank" rel="noopener">Read on arXiv ↗</a>` : '') +
+        `<a class="action" href="index.html#${esc(note.id)}">Open in browser</a>`;
+      const body = document.getElementById('note-body');
+      body.innerHTML = resolveNoteLinks(note.html || '');
+      buildTableOfContents(body, document.getElementById('toc-links'));
+      document.getElementById('backlinks').innerHTML = note.backlinks?.length
+        ? `<h2>Referenced by ${note.backlinks.length} notes</h2><div class="backlink-list">${note.backlinks.map(id => `<a href="${noteUrl(id)}">${esc(id.replaceAll('-',' '))}</a>`).join('')}</div>` : '';
+      updateReadingStatus();
+      document.getElementById('article-layout').hidden = false;
+      if (typeof renderMathInElement === 'function') {
+        renderMathInElement(body, {delimiters:[
+          {left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false},
+          {left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}
+        ], throwOnError:false});
+      }
+    }
+    async function init() {
+      const params = new URLSearchParams(location.search);
+      const id = params.get('id') || decodeURIComponent(location.hash.slice(1));
+      if (!id) { document.getElementById('error').hidden = false; return; }
+      const response = await fetch('notes.json');
+      const notes = await response.json();
+      const note = notes.find(n => n.id === id);
+      if (!note) { document.getElementById('error').hidden = false; return; }
+      renderNote(note);
+    }
+    document.getElementById('reading-status').addEventListener('click', () => {
+      if (!currentNote) return;
+      const status = readProgress[currentNote.id] || 'unread';
+      const next = status === 'unread' ? 'reading' : status === 'reading' ? 'done' : 'unread';
+      if (next === 'unread') delete readProgress[currentNote.id];
+      else readProgress[currentNote.id] = next;
+      localStorage.setItem('llm-wiki-reading-progress', JSON.stringify(readProgress));
+      updateReadingStatus();
+    });
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      localStorage.setItem('appearance', next);
+    });
+    init().catch(() => { document.getElementById('error').hidden = false; });
+  </script>
+</body>
+</html>

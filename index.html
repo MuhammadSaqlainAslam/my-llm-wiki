@@ -2135,6 +2135,7 @@
             <span id="panel-year"></span>
             <span id="panel-citations"></span>
             <a id="panel-arxiv" class="arxiv-badge" target="_blank" rel="noopener" style="display:none">📄 Read on arXiv →</a>
+            <a id="panel-full" class="arxiv-badge" href="note.html">Full article →</a>
           </div>
           <button id="close-btn">
             <svg width="11" height="11" viewBox="0 0 24 24" fill="none"
@@ -2446,6 +2447,8 @@ const MODE_DESCRIPTIONS = {
 };
 
 function isPaper(note) {
+  if (note.note_type) return note.note_type === 'paper';
+  // Legacy fallback for datasets without explicit note_type.
   // arXiv ID → definitely a paper
   if (note.arxiv && note.arxiv.trim() !== '') return true;
   // Real citation count → it's a paper
@@ -3364,6 +3367,7 @@ function openNote(id) {
   if (!n) return;
 
   openId = id;
+  document.getElementById('panel-full').href = `note.html?id=${encodeURIComponent(id)}`;
   panelYear.textContent = n.year || '';
 
   if (n.citation_count) {
@@ -4146,10 +4150,10 @@ init();
 fetch('notes.json')
   .then(r => r.json())
   .then(notes => {
-    const papers   = notes.filter(n => !n.tags?.includes('glossary')).length;
-    const concepts = notes.filter(n =>  n.tags?.includes('glossary')).length;
+    const papers   = notes.filter(n => n.note_type === 'paper').length;
+    const others   = notes.length - papers;
     const el = document.getElementById('footer-stats');
-    if (el) el.innerHTML = `${notes.length} notes · ${papers} papers · ${concepts} concepts`;
+    if (el) el.innerHTML = `${notes.length} notes · ${papers} papers · ${others} other notes`;
   }).catch(() => {});
 </script>
 </body>

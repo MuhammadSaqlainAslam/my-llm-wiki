@@ -2,6 +2,7 @@
   {
     "id": "000-Index",
     "title": "LLM Wiki Index",
+    "note_type": "navigation",
     "authors": "",
     "tags": [
       "index",
@@ -292,6 +293,7 @@
   {
     "id": "ASIC",
     "title": "ASIC (Application-Specific Integrated Circuit)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -330,6 +332,7 @@
   {
     "id": "Absolute-Zero",
     "title": "Absolute Zero: Reinforced Self-play Reasoning with Zero Data",
+    "note_type": "paper",
     "authors": "Andrew Zhao, Yiran Wu, Yang Yue, Tong Wu, Quentin Xu, Yang Yue, Matthieu Lin, Shenzhi Wang, Qingyun Wu, Zilong Zheng, Gao Huang",
     "tags": [
       "reasoning",
@@ -368,6 +371,7 @@
   {
     "id": "Adapter-Layers",
     "title": "Adapter Layers",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "fine-tuning",
@@ -396,6 +400,7 @@
   {
     "id": "Adapters-Selector",
     "title": "Adapters Selector: Cross-domains and Multi-tasks LoRA Modules Integration Usage Method",
+    "note_type": "paper",
     "authors": "Yimin Tian, Bolin Zhang, Zhiying Tu, Dianhui Chu",
     "tags": [
       "fine-tuning",
@@ -430,6 +435,7 @@
   {
     "id": "Agentic-Memory-AgeMem",
     "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents",
+    "note_type": "paper",
     "authors": "Yi Yu, Liuyi Yao, Yuexiang Xie, Q. Tan, Jiaqi Feng, Yaliang Li, Libing Wu",
     "tags": [
       "agents",
@@ -471,6 +477,7 @@
   {
     "id": "Agentic-RAG-Survey",
     "title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
+    "note_type": "paper",
     "authors": "Aditi Singh, Abul Ehtesham, Saket Kumar, Tala Talaei Khoei, Athanasios V. Vasilakos",
     "tags": [
       "retrieval",
@@ -512,6 +519,7 @@
   {
     "id": "Associative_Memory",
     "title": "Associative Memory",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -544,6 +552,7 @@
   {
     "id": "Attention-Residuals",
     "title": "Attention Residuals",
+    "note_type": "paper",
     "authors": "Kimi Team, Guangyu Chen, Yu Zhang, Jianlin Su, et al.",
     "tags": [
       "architecture",
@@ -584,6 +593,7 @@
   {
     "id": "Attention-sinks",
     "title": "Attention Sinks",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "attention",
@@ -627,6 +637,7 @@
   {
     "id": "Attention-to-Mamba",
     "title": "Attention to Mamba: A Recipe for Cross-Architecture Distillation",
+    "note_type": "paper",
     "authors": "Abhinav Moudgil, Ningyuan Huang, Eeshan Gunesh Dhekane, Pau Rodríguez, Luca Zappella, Federico Danieli",
     "tags": [
       "ssm",
@@ -665,6 +676,7 @@
   {
     "id": "Attention",
     "title": "Attention",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -714,6 +726,7 @@
   {
     "id": "AttuneKV",
     "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+    "note_type": "paper",
     "authors": "Hung-Chun Lin, Ching-Lun Tai, Cheng-Yeh Chen, Yuan-Hsiang Lu, Raghupathy Sivakumar",
     "tags": [
       "kv-cache",
@@ -756,6 +769,7 @@
   {
     "id": "BPE_Tokenization",
     "title": "BPE Tokenization",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -790,6 +804,7 @@
   {
     "id": "Beyond-Token-Balance",
     "title": "Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving",
+    "note_type": "paper",
     "authors": "Yicheng Xing, Xiayi Wang, Dahu Feng, Jianan Zhang, Yuping Zhao, Rong Zhao",
     "tags": [
       "moe",
@@ -830,6 +845,7 @@
   {
     "id": "BitNet-b1.58",
     "title": "The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits (BitNet b1.58)",
+    "note_type": "paper",
     "authors": "Shuming Ma, Hongyu Wang, Lingxiao Ma, Lei Wang, Wenhui Wang, Shaohan Huang, Li Dong, Ruiping Wang, Jilong Xue, Furu Wei (Microsoft Research / UCAS)",
     "tags": [
       "quantization",
@@ -889,6 +905,7 @@
   {
     "id": "Bradley-Terry-Model",
     "title": "Bradley-Terry Model",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "reward-model",
@@ -916,6 +933,7 @@
   {
     "id": "Byte-Latent-Transformer",
     "title": "Byte Latent Transformer: Patches Scale Better Than Tokens",
+    "note_type": "paper",
     "authors": "Artidoro Pagnoni, Ram Pasunuru, Pedro Rodriguez, John Nguyen, Benjamin Muller, Margaret Li, Chunting Zhou, Lili Yu, Jason Weston, Luke Zettlemoyer, Gargi Ghosh, Mike Lewis, Ari Holtzman, Srinivasan Iyer (Meta FAIR / UW / UChicago)",
     "tags": [
       "byte-level",
@@ -967,6 +985,7 @@
   {
     "id": "CLA",
     "title": "CLA",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -1001,6 +1020,7 @@
   {
     "id": "Cache-compression",
     "title": "Cache Compression",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -1040,6 +1060,7 @@
   {
     "id": "Cache-eviction",
     "title": "Cache Eviction",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -1085,6 +1106,7 @@
   {
     "id": "Cauchy-kernel",
     "title": "Cauchy Kernel",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -1126,6 +1148,7 @@
   {
     "id": "Chain-of-Thought-Prompting-Elicits-Reasoning-in-Large-Language-Models",
     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "note_type": "paper",
     "authors": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed H. Chi, Quoc V. Le, Denny Zhou",
     "tags": [
       "foundational",
@@ -1171,6 +1194,7 @@
   {
     "id": "Channel-mixing",
     "title": "Channel-Mixing (RWKV)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -1213,6 +1237,7 @@
   {
     "id": "Chinchilla_Scaling_Laws",
     "title": "Chinchilla Scaling Laws",
+    "note_type": "concept",
     "authors": "Hoffmann et al.",
     "tags": [
       "glossary",
@@ -1248,6 +1273,7 @@
   {
     "id": "Chunkwise-recurrent",
     "title": "Chunkwise Recurrent",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -1292,6 +1318,7 @@
   {
     "id": "Citation-Map",
     "title": "Citation Map",
+    "note_type": "navigation",
     "authors": "",
     "tags": [
       "citations",
@@ -1367,6 +1394,7 @@
   {
     "id": "Combination-strategies",
     "title": "Combination Strategies",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -1400,6 +1428,7 @@
   {
     "id": "Compressed-Sparse-Attention",
     "title": "Compressed Sparse Attention (CSA)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "attention",
@@ -1445,6 +1474,7 @@
   {
     "id": "Compute-Optimal_Training",
     "title": "Compute-Optimal Training",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -1476,6 +1506,7 @@
   {
     "id": "ConSPO",
     "title": "Revisiting Reinforcement Learning with Verifiable Rewards from a Contrastive Perspective",
+    "note_type": "paper",
     "authors": "Feng Zhang, et al.",
     "tags": [
       "rlvr",
@@ -1516,6 +1547,7 @@
   {
     "id": "Constant-error-carousel",
     "title": "Constant Error Carousel",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "lstm",
@@ -1549,6 +1581,7 @@
   {
     "id": "Constitutional-AI",
     "title": "Constitutional AI",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "alignment",
@@ -1579,6 +1612,7 @@
   {
     "id": "Convolutional-view",
     "title": "Convolutional View of SSMs",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -1619,6 +1653,7 @@
   {
     "id": "Covariance-update-rule",
     "title": "Covariance Update Rule",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "xlstm",
@@ -1654,6 +1689,7 @@
   {
     "id": "Cross-LoRA",
     "title": "Cross-LoRA: A Data-Free LoRA Transfer Framework across Heterogeneous LLMs",
+    "note_type": "paper",
     "authors": "Feifan Xia, Mingyang Liao, Yuyang Fang, Defang Li, Yantong Xie, Weikang Li, Yang Li, Deguo Xia, Jizhou Huang",
     "tags": [
       "fine-tuning",
@@ -1694,6 +1730,7 @@
   {
     "id": "DIAMOND",
     "title": "Diffusion for World Modeling: Visual Details Matter in Atari",
+    "note_type": "paper",
     "authors": "Alonso, Jelley, Micheli, Kanervisto, Storkey, Pearce, Fleuret",
     "tags": [
       "world-models",
@@ -1732,6 +1769,7 @@
   {
     "id": "Data-Quality-Standards",
     "title": "Data Quality Standards",
+    "note_type": "navigation",
     "authors": "",
     "tags": [
       "meta",
@@ -1765,6 +1803,7 @@
   {
     "id": "Decode-phase",
     "title": "Decode Phase (LLM Inference)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "inference",
@@ -1810,6 +1849,7 @@
   {
     "id": "Deep-Thinking-Tokens",
     "title": "Think Deep, Not Just Long: Measuring LLM Reasoning Effort via Deep-Thinking Tokens",
+    "note_type": "paper",
     "authors": "Wei-Lin Chen, Liqian Peng, Tian Tan, Chao Zhao, Blake JianHang Chen, Ziqian Lin, Alec Go, Yu Meng",
     "tags": [
       "reasoning",
@@ -1854,6 +1894,7 @@
   {
     "id": "DeepSeek-R1-Incentivizing-Reasoning-Capability-in-LLMs-via-Reinforcement-Learning",
     "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "note_type": "paper",
     "authors": "DeepSeek-AI",
     "tags": [
       "reinforcement-learning",
@@ -1903,6 +1944,7 @@
   {
     "id": "DeepSeek-V2",
     "title": "DeepSeek-V2",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "moe",
@@ -1932,6 +1974,7 @@
   {
     "id": "DeepSeek-V3-Technical-Report",
     "title": "DeepSeek-V3 Technical Report",
+    "note_type": "paper",
     "authors": "DeepSeek-AI",
     "tags": [
       "moe",
@@ -1975,6 +2018,7 @@
   {
     "id": "DeepSeek_V4",
     "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+    "note_type": "paper",
     "authors": "DeepSeek-AI",
     "tags": [
       "moe",
@@ -2036,6 +2080,7 @@
   {
     "id": "DeltaNet",
     "title": "DeltaNet",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -2070,6 +2115,7 @@
   {
     "id": "Diagonal-recurrence",
     "title": "Diagonal Recurrence",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -2116,6 +2162,7 @@
   {
     "id": "DiffuMamba-H-8B",
     "title": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
+    "note_type": "paper",
     "authors": "Vaibhav Singh, Pierre-André Noël, Torsten Scholak, Eugene Belilovsky, Oleksiy Ostapenko",
     "tags": [
       "diffusion",
@@ -2157,6 +2204,7 @@
   {
     "id": "Direct-Preference-Optimization-Your-Language-Model-is-Secretly-a-Reward-Model",
     "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "note_type": "paper",
     "authors": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, Chelsea Finn",
     "tags": [
       "alignment",
@@ -2205,6 +2253,7 @@
   {
     "id": "Discretization",
     "title": "Discretization (SSMs)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -2248,6 +2297,7 @@
   {
     "id": "Draft-model-free-speculative-decoding",
     "title": "Draft-Model-Free Speculative Decoding",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -2286,6 +2336,7 @@
   {
     "id": "Draft-model",
     "title": "Draft Model",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "speculative-decoding",
@@ -2327,6 +2378,7 @@
   {
     "id": "DraftAlign",
     "title": "DraftAlign",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "speculative-decoding",
@@ -2360,6 +2412,7 @@
   {
     "id": "Dreamer-4",
     "title": "Training Agents Inside of Scalable World Models",
+    "note_type": "paper",
     "authors": "Hafner, Yan, Lillicrap",
     "tags": [
       "world-models",
@@ -2393,6 +2446,7 @@
   {
     "id": "DreamerV3",
     "title": "Mastering Diverse Domains through World Models",
+    "note_type": "paper",
     "authors": "Hafner, Pasukonis, Ba, Lillicrap",
     "tags": [
       "world-models",
@@ -2429,6 +2483,7 @@
   {
     "id": "EAGLE-2",
     "title": "EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees",
+    "note_type": "paper",
     "authors": "Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang",
     "tags": [
       "speculative-decoding",
@@ -2470,6 +2525,7 @@
   {
     "id": "EAGLE-3",
     "title": "EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test",
+    "note_type": "paper",
     "authors": "Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang",
     "tags": [
       "speculative-decoding",
@@ -2512,6 +2568,7 @@
   {
     "id": "EAGLE",
     "title": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty",
+    "note_type": "paper",
     "authors": "Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang",
     "tags": [
       "speculative-decoding",
@@ -2588,6 +2645,7 @@
   {
     "id": "EAPO",
     "title": "EAPO: Experience Augmented Policy Optimization for LLM Reasoning",
+    "note_type": "paper",
     "authors": "Jinda Lu, Kexin Huang, Junkang Wu, Shuo Yang, Jinghan Li, Chiyu Ma, Shaohang Wei, Xiang Wang, Guoyin Wang, Jingren Zhou",
     "tags": [
       "rl",
@@ -2632,6 +2690,7 @@
   {
     "id": "Efficient_LLM_Inference",
     "title": "Efficient LLM Inference",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -2664,6 +2723,7 @@
   {
     "id": "Efficient_Transformer_Architectures",
     "title": "Efficient Transformer Architectures",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -2696,6 +2756,7 @@
   {
     "id": "Eviction-policy",
     "title": "Eviction Policy",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -2734,6 +2795,7 @@
   {
     "id": "Exponential-decay",
     "title": "Exponential Decay (in Linear RNNs)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -2786,6 +2848,7 @@
   {
     "id": "Exponential-gating",
     "title": "Exponential Gating",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "lstm",
@@ -2820,6 +2883,7 @@
   {
     "id": "FLAN",
     "title": "Finetuned Language Models Are Zero-Shot Learners",
+    "note_type": "paper",
     "authors": "Jason Wei, Maarten Bosma, Vincent Y. Zhao, Kelvin Guu, Adams Wei Yu, Brian Lester, Nan Du, Andrew M. Dai, Quoc V. Le",
     "tags": [
       "instruction-tuning",
@@ -2858,6 +2922,7 @@
   {
     "id": "FLAT",
     "title": "FLAT",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "hardware",
@@ -2892,6 +2957,7 @@
   {
     "id": "FP8-Training",
     "title": "FP8 Training",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "quantization",
@@ -2922,6 +2988,7 @@
   {
     "id": "FPGA",
     "title": "FPGA (Field-Programmable Gate Array)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -2957,6 +3024,7 @@
   {
     "id": "Feature-uncertainty",
     "title": "Feature Uncertainty",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -2996,6 +3064,7 @@
   {
     "id": "Feature-level-drafting",
     "title": "Feature-Level Drafting",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -3037,6 +3106,7 @@
   {
     "id": "Few-Shot-Learners",
     "title": "Few-Shot Learners (GPT-3)",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "gpt3",
@@ -3065,6 +3135,7 @@
   {
     "id": "Flash-Attention",
     "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "note_type": "paper",
     "authors": "Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré",
     "tags": [
       "attention",
@@ -3141,6 +3212,7 @@
   {
     "id": "FlashAttention-2",
     "title": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+    "note_type": "paper",
     "authors": "Tri Dao",
     "tags": [
       "attention",
@@ -3209,6 +3281,7 @@
   {
     "id": "FlashAttention-3",
     "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+    "note_type": "paper",
     "authors": "Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao",
     "tags": [
       "attention",
@@ -3271,6 +3344,7 @@
   {
     "id": "FlashAttention",
     "title": "FlashAttention",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -3320,6 +3394,7 @@
   {
     "id": "FuseSpec",
     "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+    "note_type": "paper",
     "authors": "Marianne Arriola, Yonggan Fu, Nicolai Oswald, Jindong Jiang, Nima Fathi, Shih-Yang Liu, Qi Cheng, Ali Taghibakhshi, Rui Pan, Xin Li, Volodymyr Kuleshov, Pavlo Molchanov",
     "tags": [
       "speculative-decoding",
@@ -3363,6 +3438,7 @@
   {
     "id": "GAIA-1",
     "title": "GAIA-1: A Generative World Model for Autonomous Driving",
+    "note_type": "paper",
     "authors": "Hu, Russell, Yeo, Murez, Fedoseev, Kendall, Shotton, Corrado",
     "tags": [
       "world-models",
@@ -3396,6 +3472,7 @@
   {
     "id": "GAIA-2",
     "title": "GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving",
+    "note_type": "paper",
     "authors": "Russell, Hu, Bertoni, Fedoseev, Shotton, Arani, Corrado",
     "tags": [
       "world-models",
@@ -3428,6 +3505,7 @@
   {
     "id": "GLM-5",
     "title": "GLM-5: From Vibe Coding to Agentic Engineering",
+    "note_type": "paper",
     "authors": "GLM-5 Team (Zhipu AI & Tsinghua University)",
     "tags": [
       "model-family",
@@ -3468,6 +3546,7 @@
   {
     "id": "GPQA",
     "title": "GPQA",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -3503,6 +3582,7 @@
   {
     "id": "GPT-3",
     "title": "GPT-3",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "stub",
@@ -3531,6 +3611,7 @@
   {
     "id": "GPT-4-Technical-Report",
     "title": "GPT-4 Technical Report",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "gpt4",
@@ -3559,6 +3640,7 @@
   {
     "id": "GPU",
     "title": "GPU (Graphics Processing Unit)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -3612,6 +3694,7 @@
   {
     "id": "GQA",
     "title": "Grouped Query Attention (GQA)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "attention",
@@ -3688,6 +3771,7 @@
   {
     "id": "GRPO",
     "title": "Group Relative Policy Optimization (GRPO)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "rl",
@@ -3745,6 +3829,7 @@
   {
     "id": "GameNGen",
     "title": "Diffusion Models Are Real-Time Game Engines",
+    "note_type": "paper",
     "authors": "Valevski, Leviathan, Arar, Fruchter",
     "tags": [
       "world-models",
@@ -3777,6 +3862,7 @@
   {
     "id": "Gated-Linear-Attention",
     "title": "Gated Linear Attention (GLA)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -3817,6 +3903,7 @@
   {
     "id": "Gated-DeltaNet-2",
     "title": "Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention",
+    "note_type": "paper",
     "authors": "Hatamizadeh, Choi, Kautz",
     "tags": [
       "linear-attention",
@@ -3854,6 +3941,7 @@
   {
     "id": "Gated_DeltaNet_(Yang_et_al._2025)",
     "title": "Gated DeltaNet",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -3889,6 +3977,7 @@
   {
     "id": "Generative-Agents",
     "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "note_type": "paper",
     "authors": "Joon Sung Park, Joseph C. O'Brien, Carrie J. Cai, Meredith Ringel Morris, Percy Liang, Michael S. Bernstein",
     "tags": [
       "agents",
@@ -3932,6 +4021,7 @@
   {
     "id": "Ghost-Attention",
     "title": "Ghost Attention",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -3969,6 +4059,7 @@
   {
     "id": "GoldFinch",
     "title": "GoldFinch",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "ssm",
@@ -4005,6 +4096,7 @@
   {
     "id": "Gorilla",
     "title": "Gorilla: Large Language Model Connected with Massive APIs",
+    "note_type": "paper",
     "authors": "Shishir G. Patil, Tianjun Zhang, Xin Wang, Joseph E. Gonzalez",
     "tags": [
       "tool-use",
@@ -4043,6 +4135,7 @@
   {
     "id": "GraphRAG",
     "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG)",
+    "note_type": "paper",
     "authors": "Darren Edge, Ha Trinh, Newman Cheng, Joshua Bradley, Alex Chao, Apurva Mody, Steven Truitt, Dasha Metropolitansky, Robert Osazuwa Ness, Jonathan Larson (Microsoft Research)",
     "tags": [
       "rag",
@@ -4088,6 +4181,7 @@
   {
     "id": "Griffin",
     "title": "Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models",
+    "note_type": "paper",
     "authors": "Soham De, Samuel L. Smith, Anushan Fernando et al. (Google DeepMind)",
     "tags": [
       "rnn",
@@ -4156,6 +4250,7 @@
   {
     "id": "H2O-eviction",
     "title": "H2O Eviction (Heavy Hitter Oracle)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -4197,6 +4292,7 @@
   {
     "id": "HBM",
     "title": "HBM (High Bandwidth Memory)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -4255,6 +4351,7 @@
   {
     "id": "HGRN2",
     "title": "HGRN2",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -4288,6 +4385,7 @@
   {
     "id": "HIPPO",
     "title": "HiPPO (High-order Polynomial Projection Operators)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -4329,6 +4427,7 @@
   {
     "id": "HYDRA",
     "title": "Hydra: Sequentially-Dependent Draft Heads for Medusa Decoding",
+    "note_type": "paper",
     "authors": "Zachary Ankner, Rishab Parthasarathy, Aniruddha Nrusimha, Christopher Rinard, Jonathan Ragan-Kelley, William Brandon",
     "tags": [
       "speculative-decoding",
@@ -4370,6 +4469,7 @@
   {
     "id": "Hardware-Acceleration-for-Neural-Networks",
     "title": "Hardware Acceleration for Neural Networks: A Comprehensive Survey",
+    "note_type": "paper",
     "authors": "Bin Xu, Ayan Banerjee, Sandeep Gupta",
     "tags": [
       "hardware",
@@ -4534,6 +4634,7 @@
   {
     "id": "Hardware-Aware-Scan",
     "title": "Hardware-Aware Scan",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "mamba",
@@ -4589,6 +4690,7 @@
   {
     "id": "Hardware-aware-algorithms",
     "title": "Hardware-Aware Algorithms",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -4627,6 +4729,7 @@
   {
     "id": "Hawk",
     "title": "Hawk",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -4659,6 +4762,7 @@
   {
     "id": "Heavily-Compressed-Attention",
     "title": "Heavily Compressed Attention (HCA)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "attention",
@@ -4702,6 +4806,7 @@
   {
     "id": "HiPPO-matrix",
     "title": "HiPPO Matrix",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -4748,6 +4853,7 @@
   {
     "id": "HippoRAG",
     "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+    "note_type": "paper",
     "authors": "Bernal Jiménez Gutiérrez, Yiheng Shu, Yu Gu, Michihiro Yasunaga, Yu Su (OSU / collaborators)",
     "tags": [
       "rag",
@@ -4794,6 +4900,7 @@
   {
     "id": "Home",
     "title": "Home",
+    "note_type": "navigation",
     "authors": "",
     "tags": [],
     "year": "",
@@ -4861,6 +4968,7 @@
   {
     "id": "HotpotQA",
     "title": "HotpotQA",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "benchmark",
@@ -4889,6 +4997,7 @@
   {
     "id": "Humanity's-Last-Exam",
     "title": "Humanity's Last Exam: A Comprehensive Evaluation of Expert-Level AI Reasoning",
+    "note_type": "paper",
     "authors": "Long Phan, Alice Gatti, Ziwen Han, Nathaniel Li, et al. (Center for AI Safety, Scale AI)",
     "tags": [
       "benchmarks",
@@ -4938,6 +5047,7 @@
   {
     "id": "Hybrid-memory",
     "title": "Hybrid Memory (KV-Cache Tiering)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -4976,6 +5086,7 @@
   {
     "id": "Hybrid-Linear-Attention-Analysis",
     "title": "A Systematic Analysis of Hybrid Linear Attention",
+    "note_type": "paper",
     "authors": "Dustin Wang, Rui-Jie Zhu, Steven Abreu, Yong Shan, Taylor Kergan, Yuqi Pan, Yuhong Chou, Zheng Li, Jibin Wu, Ge Zhang, Wenhao Huang, Jason Eshraghian",
     "tags": [
       "linear-attention",
@@ -5016,6 +5127,7 @@
   {
     "id": "Hymba",
     "title": "Hymba",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "ssm",
@@ -5050,6 +5162,7 @@
   {
     "id": "IO-awareness",
     "title": "IO-Awareness",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -5097,6 +5210,7 @@
   {
     "id": "IRIS",
     "title": "Transformers are Sample-Efficient World Models",
+    "note_type": "paper",
     "authors": "Micheli, Alonso, Fleuret",
     "tags": [
       "world-models",
@@ -5134,6 +5248,7 @@
   {
     "id": "Illusion-of-Thinking",
     "title": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+    "note_type": "paper",
     "authors": "Parshin Shojaee, Iman Mirzadeh, Keivan Alizadeh, Maxwell Horton, Samy Bengio, Mehrdad Farajtabar (Apple)",
     "tags": [
       "reasoning",
@@ -5173,6 +5288,7 @@
   {
     "id": "In-Context-Learning",
     "title": "In-Context Learning",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "few-shot",
@@ -5214,6 +5330,7 @@
   {
     "id": "In-memory-computing",
     "title": "In-Memory Computing",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -5247,6 +5364,7 @@
   {
     "id": "InfLLM",
     "title": "InfLLM",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -5281,6 +5399,7 @@
   {
     "id": "Inference-optimization",
     "title": "Inference Optimization",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -5325,6 +5444,7 @@
   {
     "id": "Inference-Time-Scaling",
     "title": "Inference-Time Scaling",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "inference",
@@ -5360,6 +5480,7 @@
   {
     "id": "InstructGPT",
     "title": "InstructGPT",
+    "note_type": "paper",
     "authors": "Ouyang et al.",
     "tags": [
       "foundational",
@@ -5395,6 +5516,7 @@
   {
     "id": "Jamba",
     "title": "Jamba: A Hybrid Transformer-Mamba Language Model",
+    "note_type": "paper",
     "authors": "Opher Lieber, Barak Lenz, Hofit Bata, Gal Cohen, Jhonathan Osin, Itay Dalmedigos, et al.",
     "tags": [
       "llm",
@@ -5460,6 +5582,7 @@
   {
     "id": "KL-Divergence",
     "title": "KL-Divergence",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "stub",
@@ -5488,6 +5611,7 @@
   {
     "id": "KV-Cache-Optimization",
     "title": "KV Cache Optimization Strategies for Scalable and Efficient LLM Inference",
+    "note_type": "paper",
     "authors": "Yichun Xu, Navjot K. Khaira, Tejinder Singh",
     "tags": [
       "kv-cache",
@@ -5664,6 +5788,7 @@
   {
     "id": "KV-Cache",
     "title": "KV Cache",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "inference",
@@ -5765,6 +5890,7 @@
   {
     "id": "KV-offloading",
     "title": "KV Offloading",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -5804,6 +5930,7 @@
   {
     "id": "KVQuant",
     "title": "KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization",
+    "note_type": "paper",
     "authors": "Coleman Hooper, Sehoon Kim, Hiva Mohammadzadeh, Michael W. Mahoney, Yakun Sophia Shao, Kurt Keutzer, Amir Gholami",
     "tags": [
       "kv-cache",
@@ -5844,6 +5971,7 @@
   {
     "id": "Kaplan_Scaling_Laws",
     "title": "Kaplan Scaling Laws",
+    "note_type": "concept",
     "authors": "Kaplan et al.",
     "tags": [
       "glossary",
@@ -5875,6 +6003,7 @@
   {
     "id": "Kernel-fusion",
     "title": "Kernel Fusion",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -5924,6 +6053,7 @@
   {
     "id": "Kimi-Delta-Attention-AMX-CPU-Inference",
     "title": "Architecture-aware Kimi Delta Attention Inference on AMX CPUs",
+    "note_type": "paper",
     "authors": "Yukun Zhou, Yiming Qiao, Guangxin He",
     "tags": [
       "hardware",
@@ -5968,6 +6098,7 @@
   {
     "id": "Kimi-K2",
     "title": "Kimi K2: Open Agentic Intelligence",
+    "note_type": "paper",
     "authors": "Kimi Team, Moonshot AI",
     "tags": [
       "model-family",
@@ -6012,6 +6143,7 @@
   {
     "id": "Kimi-K3",
     "title": "Kimi K3: Open Frontier Intelligence",
+    "note_type": "paper",
     "authors": "Kimi Team, Moonshot AI",
     "tags": [
       "model-family",
@@ -6053,6 +6185,7 @@
   {
     "id": "Kimi-k1.5",
     "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+    "note_type": "paper",
     "authors": "Kimi Team (Moonshot AI)",
     "tags": [
       "reasoning",
@@ -6094,6 +6227,7 @@
   {
     "id": "LLM-Benchmarks",
     "title": "LLM Benchmarks",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "benchmarks",
@@ -6152,6 +6286,7 @@
   {
     "id": "LLM-evaluation",
     "title": "LLM Evaluation",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -6200,6 +6335,7 @@
   {
     "id": "LLM-Agent-Memory-Survey",
     "title": "Memory for Autonomous LLM Agents: Mechanisms, Evaluation, and Emerging Frontiers",
+    "note_type": "paper",
     "authors": "Pengfei Du",
     "tags": [
       "agents",
@@ -6242,6 +6378,7 @@
   {
     "id": "LLM-PQ",
     "title": "LLM-PQ",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "quantization",
@@ -6275,6 +6412,7 @@
   {
     "id": "LLaDA",
     "title": "Large Language Diffusion Models (LLaDA)",
+    "note_type": "paper",
     "authors": "Shen Nie, Fengqi Zhu, Zebin You, Xiaolu Zhang, Jingyang Ou, Jun Hu, Jun Zhou, Yankai Lin, Ji-Rong Wen, Chongxuan Li (RUC / collaborators)",
     "tags": [
       "architecture",
@@ -6323,6 +6461,7 @@
   {
     "id": "LLaMA-2",
     "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+    "note_type": "paper",
     "authors": "Hugo Touvron, Louis Martin, Kevin Stone et al. (Meta GenAI)",
     "tags": [
       "language-model",
@@ -6389,6 +6528,7 @@
   {
     "id": "LLaVA-1.5",
     "title": "Improved Baselines with Visual Instruction Tuning",
+    "note_type": "paper",
     "authors": "Liu, Li, Li, Lee",
     "tags": [
       "vision-language",
@@ -6422,6 +6562,7 @@
   {
     "id": "LMCache",
     "title": "LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference",
+    "note_type": "paper",
     "authors": "Yuhan Liu, Yihua Cheng, Jiayi Yao, Yuwei An, Xiaokun Chen, Shaoting Feng, Yuyang Huang, Samuel Shen, Rui Zhang, Kuntai Du, Junchen Jiang",
     "tags": [
       "kv-cache",
@@ -6477,6 +6618,7 @@
   {
     "id": "LOTUS",
     "title": "Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers",
+    "note_type": "paper",
     "authors": "Ying Fan, Anej Svete, Kangwook Lee",
     "tags": [
       "looped-transformer",
@@ -6520,6 +6662,7 @@
   {
     "id": "LPU",
     "title": "LPU (Language Processing Unit)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -6555,6 +6698,7 @@
   {
     "id": "LRU",
     "title": "LRU (Linear Recurrent Unit)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -6593,6 +6737,7 @@
   {
     "id": "LSTM",
     "title": "Long Short-Term Memory (LSTM)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "rnn",
@@ -6638,6 +6783,7 @@
   {
     "id": "Large-Language-Models-are-Zero-Shot-Reasoners",
     "title": "Large Language Models are Zero-Shot Reasoners",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "chain-of-thought",
@@ -6666,6 +6812,7 @@
   {
     "id": "LatentMoE",
     "title": "LatentMoE",
+    "note_type": "paper",
     "authors": "NVIDIA",
     "tags": [
       "moe",
@@ -6715,6 +6862,7 @@
   {
     "id": "LayerSkip",
     "title": "LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding",
+    "note_type": "paper",
     "authors": "Mostafa Elhoushi, Akshat Shrivastava, Diana Liskovich, Basil Hosmer, Bram Wasti, Liangzhen Lai, Anas Mahmoud, Bilge Acun, Saurabh Agarwal, Ahmed Roman, Ahmed A Aly, Beidi Chen, Carole-Jean Wu (Meta / CMU)",
     "tags": [
       "speculative-decoding",
@@ -6771,6 +6919,7 @@
   {
     "id": "LinOSS",
     "title": "Oscillatory State-Space Models",
+    "note_type": "paper",
     "authors": "T. Konstantin Rusch, Daniela Rus",
     "tags": [
       "ssm",
@@ -6804,6 +6953,7 @@
   {
     "id": "LinRNN-Negative-Eigenvalues",
     "title": "Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues",
+    "note_type": "paper",
     "authors": "Riccardo Grazzi, Julien Siems, Arber Zela, Jörg K. H. Franke, Frank Hutter, Massimiliano Pontil",
     "tags": [
       "ssm",
@@ -6838,6 +6988,7 @@
   {
     "id": "LinTree",
     "title": "LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference",
+    "note_type": "paper",
     "authors": "Elisabeth Fink",
     "tags": [
       "long-context",
@@ -6881,6 +7032,7 @@
   {
     "id": "Linear-attention",
     "title": "Linear Attention",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "attention",
@@ -6937,6 +7089,7 @@
   {
     "id": "LoRA-Low-Rank-Adaptation-of-Large-Language-Models",
     "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "note_type": "paper",
     "authors": "Edward Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen",
     "tags": [
       "foundational",
@@ -6985,6 +7138,7 @@
   {
     "id": "LoRA-X",
     "title": "LoRA-X: Bridging Foundation Models with Training-Free Cross-Model Adaptation",
+    "note_type": "paper",
     "authors": "Farzad Farhadzadeh, Debasmit Das, Shubhankar Borse, Fatih Porikli",
     "tags": [
       "fine-tuning",
@@ -7022,6 +7176,7 @@
   {
     "id": "Load-Balancing-Loss",
     "title": "Load Balancing Loss",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "moe",
@@ -7060,6 +7215,7 @@
   {
     "id": "Local-attention",
     "title": "Local Attention (Sliding Window Attention)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -7107,6 +7263,7 @@
   {
     "id": "Long-Range-Arena",
     "title": "Long Range Arena (LRA)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -7150,6 +7307,7 @@
   {
     "id": "Long-Horizon-Tasks",
     "title": "On Training Large Language Models for Long-Horizon Tasks: An Empirical Study of Horizon Length",
+    "note_type": "paper",
     "authors": "Sunghwan Kim, Junhee Cho, Beong-woo Kwak, Taeyoon Kwon, Liang Wang, Nan Yang, Xingxing Zhang, Furu Wei, Jinyoung Yeo",
     "tags": [
       "reasoning",
@@ -7188,6 +7346,7 @@
   {
     "id": "LongSpec",
     "title": "LongSpec",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "speculative-decoding",
@@ -7221,6 +7380,7 @@
   {
     "id": "Lookahead-Decoding",
     "title": "Break the Sequential Dependency of LLM Inference Using Lookahead Decoding",
+    "note_type": "concept",
     "authors": "Yichao Fu, Peter Bailis, Ion Stoica, Hao Zhang",
     "tags": [
       "glossary",
@@ -7262,6 +7422,7 @@
   {
     "id": "Lossless-speedup",
     "title": "Lossless Speedup",
+    "note_type": "navigation",
     "authors": "",
     "tags": [
       "glossary",
@@ -7305,6 +7466,7 @@
   {
     "id": "Lost-in-the-Middle",
     "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "note_type": "paper",
     "authors": "Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang",
     "tags": [
       "long-context",
@@ -7349,6 +7511,7 @@
   {
     "id": "Low-rank-correction",
     "title": "Low-Rank Correction",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -7389,6 +7552,7 @@
   {
     "id": "MAI-Thinking-1",
     "title": "MAI-Thinking-1: Building a Hill-Climbing Machine",
+    "note_type": "paper",
     "authors": "The Microsoft AI Team",
     "tags": [
       "model-family",
@@ -7432,6 +7596,7 @@
   {
     "id": "MATH_Benchmark",
     "title": "MATH Benchmark",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -7465,6 +7630,7 @@
   {
     "id": "MCP-Atlas",
     "title": "MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers",
+    "note_type": "paper",
     "authors": "Chaithanya Bandi, Razvan-Gabriel Dumitru, Ben Hertzberg, Divyansh Agarwal, et al.",
     "tags": [
       "benchmarks",
@@ -7503,6 +7669,7 @@
   {
     "id": "MMLU",
     "title": "MMLU",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -7536,6 +7703,7 @@
   {
     "id": "MQA",
     "title": "MQA (Multi-Query Attention)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -7576,6 +7744,7 @@
   {
     "id": "MagicDec",
     "title": "MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding",
+    "note_type": "paper",
     "authors": "Ranajoy Sadhukhan, Jian Chen, Zhuoming Chen, Vashisth Tiwari, Ruihang Lai, Jinyuan Shi, Ian En-Hsu Yen, Avner May, Tianqi Chen, Beidi Chen",
     "tags": [
       "speculative-decoding",
@@ -7610,6 +7779,7 @@
   {
     "id": "MagicPIG",
     "title": "MagicPIG",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -7644,6 +7814,7 @@
   {
     "id": "Mamba",
     "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "note_type": "paper",
     "authors": "Gu & Dao",
     "tags": [
       "ssm",
@@ -7820,6 +7991,7 @@
   {
     "id": "Mamba2_SSD_Blog_Part1",
     "title": "State Space Duality (Mamba-2) Part I – The Model",
+    "note_type": "paper",
     "authors": [
       "Tri Dao",
       "Albert Gu"
@@ -7881,6 +8053,7 @@
   {
     "id": "Mamba2_SSD_Blog_Part3_Algorithm",
     "title": "State Space Duality (Mamba-2) Part III – The Algorithm",
+    "note_type": "paper",
     "authors": [
       "Tri Dao",
       "Albert Gu"
@@ -7944,6 +8117,7 @@
   {
     "id": "Mamba3",
     "title": "Mamba-3: Improved Sequence Modeling using State Space Principles",
+    "note_type": "paper",
     "authors": "Aakash Lahoti, Kevin Y. Li, Berlin Chen, Caitlin Wang, Aviv Bick, J. Zico Kolter, Tri Dao, Albert Gu",
     "tags": [
       "ssm",
@@ -7993,6 +8167,7 @@
   {
     "id": "Manifold-Constrained-Hyper-Connections",
     "title": "Manifold-Constrained Hyper-Connections (mHC)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "residual",
@@ -8031,6 +8206,7 @@
   {
     "id": "Matrix-memory",
     "title": "Matrix Memory",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "xlstm",
@@ -8068,6 +8244,7 @@
   {
     "id": "Medusa-heads",
     "title": "Medusa Heads",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -8111,6 +8288,7 @@
   {
     "id": "Medusa-1",
     "title": "Medusa-1",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -8151,6 +8329,7 @@
   {
     "id": "Medusa-2",
     "title": "Medusa-2",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -8191,6 +8370,7 @@
   {
     "id": "Medusa",
     "title": "MEDUSA: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
+    "note_type": "paper",
     "authors": "Tianle Cai, Yuhong Li, Zhengyang Geng, Hongwu Peng, Jason D. Lee, Deming Chen, Tri Dao",
     "tags": [
       "speculative-decoding",
@@ -8269,6 +8449,7 @@
   {
     "id": "MegaByte",
     "title": "MegaByte: Predicting Million-byte Sequences with Multiscale Transformers",
+    "note_type": "paper",
     "authors": "Lili Yu, Dániel Simig, Colin Flaherty, Armen Aghajanyan, Luke Zettlemoyer, Mike Lewis (Meta AI)",
     "tags": [
       "byte-level",
@@ -8319,6 +8500,7 @@
   {
     "id": "Memory-hierarchy",
     "title": "Memory Hierarchy",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -8369,6 +8551,7 @@
   {
     "id": "MiniGPT-4",
     "title": "MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models",
+    "note_type": "paper",
     "authors": "Zhu, Chen, Shen, Li, Elhoseiny",
     "tags": [
       "vision-language",
@@ -8401,6 +8584,7 @@
   {
     "id": "MiniMax-Sparse-Attention",
     "title": "MiniMax Sparse Attention",
+    "note_type": "paper",
     "authors": "Xunhao Lai, Weiqi Xu, Yufeng Yang, Qiaorui Chen, Yang Xu, Lunbin Zeng, Xiaolong Li, Haohai Sun, Haichao Zhu, Vito Zhang, Jinkai Hu, Jiayao Li, et al. (MiniMax)",
     "tags": [
       "attention",
@@ -8451,6 +8635,7 @@
   {
     "id": "Ministral-3",
     "title": "Ministral 3",
+    "note_type": "paper",
     "authors": "Liu, Khandelwal, Subramanian, Jouault, et al. (Mistral AI)",
     "tags": [
       "model-family",
@@ -8488,6 +8673,7 @@
   {
     "id": "Mixtral",
     "title": "Mixtral",
+    "note_type": "concept",
     "authors": "Jiang et al.",
     "tags": [
       "glossary",
@@ -8532,6 +8718,7 @@
   {
     "id": "Mixture-of-Depths",
     "title": "Mixture-of-Depths: Dynamically allocating compute in transformer-based language models",
+    "note_type": "paper",
     "authors": "David Raposo, Sam Ritter, Blake Richards, Timothy Lillicrap, Peter Conway Humphreys, Adam Santoro (Google DeepMind)",
     "tags": [
       "architecture",
@@ -8581,6 +8768,7 @@
   {
     "id": "Mixture-of-Experts",
     "title": "Switch Transformers / Mixtral of Experts",
+    "note_type": "paper",
     "authors": "Fedus, Zoph & Shazeer / Jiang et al.",
     "tags": [
       "scaling",
@@ -8650,6 +8838,7 @@
   {
     "id": "MoE-Evolution-Survey",
     "title": "The Evolution of Mixture-of-Experts Architectures in Large Language Models: Routing, Topology, Load Balancing, and Expert Parallelism",
+    "note_type": "paper",
     "authors": "Jiguo Li",
     "tags": [
       "moe",
@@ -8690,6 +8879,7 @@
   {
     "id": "Mooncake",
     "title": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
+    "note_type": "paper",
     "authors": "Ruoyu Qin, Zheming Li, Weiran He, Mingxing Zhang, Yongwei Wu, Weimin Zheng, Xinran Xu (Moonshot AI / Tsinghua)",
     "tags": [
       "kv-cache",
@@ -8746,6 +8936,7 @@
   {
     "id": "Multi-Environment_RLVR_Training",
     "title": "Multi-Environment RLVR Training",
+    "note_type": "paper",
     "authors": "NVIDIA",
     "tags": [
       "reinforcement-learning",
@@ -8796,6 +8987,7 @@
   {
     "id": "Multi-Head-Latent-Attention",
     "title": "Multi-Head Latent Attention",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "attention",
@@ -8824,6 +9016,7 @@
   {
     "id": "Multi-Query-Attention",
     "title": "Multi-Query Attention (MQA)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "attention",
@@ -8861,6 +9054,7 @@
   {
     "id": "Multi-Token-Prediction",
     "title": "Multi-Token Prediction (MTP)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "training",
@@ -8917,6 +9111,7 @@
   {
     "id": "Multi-head-SSM",
     "title": "Multi-Head SSM",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "ssm",
@@ -8947,6 +9142,7 @@
   {
     "id": "Multi-head-attention",
     "title": "Multi-Head Attention (MHA)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -8991,6 +9187,7 @@
   {
     "id": "Multi-scale-retention",
     "title": "Multi-Scale Retention (MSR)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -9032,6 +9229,7 @@
   {
     "id": "Muon-Optimizer",
     "title": "Muon Optimizer",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "optimization",
@@ -9068,6 +9266,7 @@
   {
     "id": "NPU",
     "title": "NPU (Neural Processing Unit)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -9101,6 +9300,7 @@
   {
     "id": "NVFP4",
     "title": "NVFP4",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "quantization",
@@ -9147,6 +9347,7 @@
   {
     "id": "Nabla-Reasoner",
     "title": "∇-Reasoner: LLM Reasoning via Test-Time Gradient Descent in Latent Space",
+    "note_type": "paper",
     "authors": "Peihao Wang, Ruisi Cai, Zhen Wang, Hongyuan Mei, Qiang Liu, Pan Li, Zhangyang Wang",
     "tags": [
       "reasoning",
@@ -9191,6 +9392,7 @@
   {
     "id": "Native-Sparse-Attention",
     "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
+    "note_type": "paper",
     "authors": "Jingyang Yuan, Huazuo Gao, Damai Dai, Junyu Luo, Liang Zhao, Zhengyan Zhang, Zhenda Xie, Y. X. Wei, Lean Wang, Zhiping Xiao, Yuqing Wang, Chong Ruan, Ming Zhang, Wenfeng Liang, Wangding Zeng (DeepSeek-AI / PKU / UW)",
     "tags": [
       "attention",
@@ -9258,6 +9460,7 @@
   {
     "id": "Native-Sparse-DeltaNet",
     "title": "Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging",
+    "note_type": "paper",
     "authors": "Lele Yang, Muxi Diao, Zhonghao Yan, Jiankang Chen, Bin Wen, Tingting Gao, Wentao Zhang, Kongming Liang, Zhanyu Ma, Weiran Xu",
     "tags": [
       "linear-attention",
@@ -9301,6 +9504,7 @@
   {
     "id": "Near-memory-computing",
     "title": "Near-Memory Computing",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -9333,6 +9537,7 @@
   {
     "id": "Nemotron-3",
     "title": "Nemotron 3: Efficient and Open Intelligence",
+    "note_type": "paper",
     "authors": "NVIDIA",
     "tags": [
       "hybrid",
@@ -9400,6 +9605,7 @@
   {
     "id": "Nemotron_3_Super",
     "title": "Nemotron 3 Super",
+    "note_type": "paper",
     "authors": "NVIDIA",
     "tags": [
       "model-family",
@@ -9447,6 +9653,7 @@
   {
     "id": "Nemotron_3_Ultra",
     "title": "Nemotron 3 Ultra",
+    "note_type": "paper",
     "authors": "NVIDIA",
     "tags": [
       "model-family",
@@ -9493,6 +9700,7 @@
   {
     "id": "Nested-MoE",
     "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "note_type": "paper",
     "authors": "Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu, Difan Zou, Tao Chen",
     "tags": [
       "moe",
@@ -9534,6 +9742,7 @@
   {
     "id": "NeuralKV",
     "title": "NeuralKV",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -9567,6 +9776,7 @@
   {
     "id": "Neuromorphic-computing",
     "title": "Neuromorphic Computing",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -9598,6 +9808,7 @@
   {
     "id": "Novel-attention-mechanisms",
     "title": "Novel Attention Mechanisms",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -9635,6 +9846,7 @@
   {
     "id": "OLMoE",
     "title": "OLMoE: Open Mixture-of-Experts Language Models",
+    "note_type": "paper",
     "authors": "Niklas Muennighoff, Luca Soldaini, Dirk Groeneveld, Kyle Lo, Jacob Morrison, Sewon Min, Weijia Shi, Pete Walsh, Oyvind Tafjord, Nathan Lambert, Yuling Gu, Shane Arora, Akshita Bhagia, Dustin Schwenk, David Wadden, Alexander Wettig, Binyuan Hui, Tim Dettmers, Douwe Kiela, Ali Farhadi, Noah A. Smith, Pang Wei Koh, Amanpreet Singh, Hannaneh Hajishirzi",
     "tags": [
       "model-family",
@@ -9668,6 +9880,7 @@
   {
     "id": "OLoRA",
     "title": "OLoRA: Orthonormal Low-Rank Adaptation of Large Language Models",
+    "note_type": "paper",
     "authors": "Kerim Büyükakyüz",
     "tags": [
       "fine-tuning",
@@ -9701,6 +9914,7 @@
   {
     "id": "ORPO-and-KTO",
     "title": "ORPO & KTO: Preference Optimization without a Reference Model (or without Pairs)",
+    "note_type": "paper",
     "authors": "ORPO: Jiwoo Hong, Noah Lee, James Thorne · KTO: Kawin Ethayarajh, Winnie Xu, Niklas Muennighoff, Dan Jurafsky, Douwe Kiela",
     "tags": [
       "rlhf",
@@ -9750,6 +9964,7 @@
   {
     "id": "OSWorld-MCP",
     "title": "OSWorld-MCP: Evaluating Agents with MCP Tool Invocation in Computer Environments",
+    "note_type": "paper",
     "authors": "Hongrui Jia, Jitong Liao, Xi Zhang, Haiyang Xu, Tianbao Xie, Chaoya Jiang, Ming Yan, Si Liu, Wei Ye, Fei Huang",
     "tags": [
       "benchmarks",
@@ -9787,6 +10002,7 @@
   {
     "id": "OSWorld",
     "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+    "note_type": "paper",
     "authors": "Tianbao Xie, Danyang Zhang, Jixuan Chen, Xiaochuan Li, Siheng Zhao, Ruisheng Cao, Toh Jing Hua, Zhoujun Cheng, Dongchan Shin, Fangyu Lei, Yitao Liu, Yiheng Xu, Shuyan Zhou, Silvio Savarese, Caiming Xiong, Victor Zhong, Tao Yu",
     "tags": [
       "benchmarks",
@@ -9824,6 +10040,7 @@
   {
     "id": "Occupancy",
     "title": "GPU Occupancy",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -9867,6 +10084,7 @@
   {
     "id": "On-the-Direction-of-RLVR-Updates",
     "title": "On the Direction of RLVR Updates for LLM Reasoning: Identification and Exploitation",
+    "note_type": "paper",
     "authors": "Kexin Huang, Haoming Meng, Junkang Wu, Jinda Lu, Chiyu Ma, Ziqian Chen, Xue Wang, Bolin Ding, Jiancan Wu, Xiang Wang, Xiangnan He, Guoyin Wang, Jingren Zhou",
     "tags": [
       "rl",
@@ -9905,6 +10123,7 @@
   {
     "id": "On-Policy-Distillation",
     "title": "On-Policy Distillation (OPD)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "post-training",
@@ -9948,6 +10167,7 @@
   {
     "id": "One-step-token-advance",
     "title": "One-Step Token Advance",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -9987,6 +10207,7 @@
   {
     "id": "Online-softmax",
     "title": "Online Softmax",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -10028,6 +10249,7 @@
   {
     "id": "Operator-fusion",
     "title": "Operator Fusion",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -10058,6 +10280,7 @@
   {
     "id": "Opus-4.8-Benchmarks",
     "title": "Opus 4.8 Benchmarks",
+    "note_type": "paper",
     "authors": "Anthropic",
     "tags": [
       "benchmarks",
@@ -10099,6 +10322,7 @@
   {
     "id": "PaLM",
     "title": "PaLM: Scaling Language Modeling with Pathways",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "scaling",
@@ -10127,6 +10351,7 @@
   {
     "id": "Paged-attention",
     "title": "Paged Attention",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -10169,6 +10394,7 @@
   {
     "id": "Pallas-kernel",
     "title": "Pallas Kernel",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -10210,6 +10436,7 @@
   {
     "id": "ParallelSpec",
     "title": "ParallelSpec",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "speculative-decoding",
@@ -10242,6 +10469,7 @@
   {
     "id": "Parameter-Efficient-Fine-Tuning",
     "title": "Parameter-Efficient Fine-Tuning",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "fine-tuning",
@@ -10272,6 +10500,7 @@
   {
     "id": "Pipeline-Parallelism",
     "title": "Pipeline Parallelism",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "distributed-training",
@@ -10299,6 +10528,7 @@
   {
     "id": "Positional-decay",
     "title": "Positional Decay",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -10339,6 +10569,7 @@
   {
     "id": "Positional_Encoding",
     "title": "Positional Encoding",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -10369,6 +10600,7 @@
   {
     "id": "Prefill",
     "title": "Prefill (LLM Inference)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "inference",
@@ -10413,6 +10645,7 @@
   {
     "id": "Prefix-Tuning",
     "title": "Prefix Tuning",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "fine-tuning",
@@ -10440,6 +10673,7 @@
   {
     "id": "Priming",
     "title": "Priming: Hybrid State Space Models From Pre-trained Transformers",
+    "note_type": "paper",
     "authors": "Aditya Chattopadhyay, Elvis Nunez, Prannay Kaul, Benjamin Bowman, Evan Becker, Luca Zancato, David Thomas, Wei Xia, Stefano Soatto",
     "tags": [
       "hybrid-architecture",
@@ -10483,6 +10717,7 @@
   {
     "id": "Proximal-Policy-Optimization",
     "title": "Proximal-Policy-Optimization",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "stub",
@@ -10511,6 +10746,7 @@
   {
     "id": "PyramidKV",
     "title": "PyramidKV",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -10545,6 +10781,7 @@
   {
     "id": "Pythia",
     "title": "Pythia",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -10577,6 +10814,7 @@
   {
     "id": "QLoRA",
     "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "fine-tuning",
@@ -10606,6 +10844,7 @@
   {
     "id": "QuantSpec",
     "title": "QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache",
+    "note_type": "paper",
     "authors": "Rishabh Tiwari, Haocheng Xi, Aditya Tomar, Coleman Hooper, Sehoon Kim, Maxwell Horton, Mahyar Najibi, Michael W. Mahoney, Kurt Keutzer, Amir Gholami",
     "tags": [
       "speculative-decoding",
@@ -10646,6 +10885,7 @@
   {
     "id": "Quantization-Aware-Training",
     "title": "Quantization-Aware Training",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "quantization",
@@ -10672,6 +10912,7 @@
   {
     "id": "Quantization-aware-datapath",
     "title": "Quantization-Aware Datapath",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -10705,6 +10946,7 @@
   {
     "id": "Quantization",
     "title": "Quantization",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -10744,6 +10986,7 @@
   {
     "id": "Qwen2.5",
     "title": "Qwen2.5",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "qwen",
@@ -10772,6 +11015,7 @@
   {
     "id": "Qwen3-Technical-Report",
     "title": "Qwen3 Technical Report",
+    "note_type": "paper",
     "authors": "Qwen Team",
     "tags": [
       "foundational",
@@ -10817,6 +11061,7 @@
   {
     "id": "RAG",
     "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "note_type": "paper",
     "authors": "Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Küttler, Mike Lewis, Wen-tau Yih, Tim Rocktäschel, Sebastian Riedel, Douwe Kiela",
     "tags": [
       "retrieval",
@@ -10867,6 +11112,7 @@
   {
     "id": "RAPTOR",
     "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+    "note_type": "paper",
     "authors": "Parth Sarthi, Salman Abdullah, Aditi Tuli, Shubh Khanna, Anna Goldie, Christopher D. Manning",
     "tags": [
       "retrieval",
@@ -10909,6 +11155,7 @@
   {
     "id": "RETRO",
     "title": "Improving Language Models by Retrieving from Trillions of Tokens",
+    "note_type": "paper",
     "authors": "Sebastian Borgeaud, Arthur Mensch, Jordan Hoffmann, Trevor Cai, Eliza Rutherford, Katie Millican, George van den Driessche, Jean-Baptiste Lespiau, Bogdan Damoc, Aidan Clark, Diego de Las Casas, Aurelia Guy, Jacob Menick, Roman Ring, Tom Hennigan, Saffron Huang, Loren Maggiore, Chris Jones, Albin Cassirer, Andy Brock, Michela Paganini, Geoffrey Irving, Oriol Vinyals, Simon Osindero, Karen Simonyan, Jack W. Rae, Erich Elsen, Laurent Sifre",
     "tags": [
       "retrieval",
@@ -10951,6 +11198,7 @@
   {
     "id": "RG-LRU",
     "title": "RG-LRU (Real-Gated Linear Recurrent Unit)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -10997,6 +11245,7 @@
   {
     "id": "RLHF",
     "title": "RLHF (Reinforcement Learning from Human Feedback)",
+    "note_type": "concept",
     "authors": "Ouyang et al.",
     "tags": [
       "glossary",
@@ -11071,6 +11320,7 @@
   {
     "id": "RLVR",
     "title": "RLVR — Reinforcement Learning with Verifiable Rewards",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "post-training",
@@ -11137,6 +11387,7 @@
   {
     "id": "RMSNorm",
     "title": "RMSNorm",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -11169,6 +11420,7 @@
   {
     "id": "RWKV",
     "title": "RWKV: Reinventing RNNs for the Transformer Era",
+    "note_type": "paper",
     "authors": "Bo Peng et al. (EleutherAI community)",
     "tags": [
       "rnn",
@@ -11244,6 +11496,7 @@
   {
     "id": "ReAct-Synergizing-Reasoning-and-Acting-in-Language-Models",
     "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "note_type": "paper",
     "authors": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao",
     "tags": [
       "foundational",
@@ -11290,6 +11543,7 @@
   {
     "id": "Receptance",
     "title": "Receptance (RWKV)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -11330,6 +11584,7 @@
   {
     "id": "Recomputation",
     "title": "Recomputation (Gradient Checkpointing)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -11371,6 +11626,7 @@
   {
     "id": "Recurrent-state",
     "title": "Recurrent State",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -11414,6 +11670,7 @@
   {
     "id": "Recurrent-Depth-Reasoning",
     "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
+    "note_type": "paper",
     "authors": "Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh, Brian R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, Tom Goldstein",
     "tags": [
       "looped-transformer",
@@ -11463,6 +11720,7 @@
   {
     "id": "Reflexion",
     "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "note_type": "paper",
     "authors": "Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik Narasimhan, Shunyu Yao",
     "tags": [
       "agents",
@@ -11504,6 +11762,7 @@
   {
     "id": "RetNet",
     "title": "Retentive Network: A Successor to Transformer for Large Language Models",
+    "note_type": "paper",
     "authors": "Yutao Sun, Li Dong, Shaohan Huang, Shuming Ma, Yuqing Xia, Jilong Xue, Jianyong Wang, Furu Wei",
     "tags": [
       "rnn",
@@ -11574,6 +11833,7 @@
   {
     "id": "Retention-mechanism",
     "title": "Retention Mechanism",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -11619,6 +11879,7 @@
   {
     "id": "RoPE",
     "title": "RoPE (Rotary Position Embedding)",
+    "note_type": "concept",
     "authors": "Su et al.",
     "tags": [
       "glossary",
@@ -11669,6 +11930,7 @@
   {
     "id": "Roofline-Model",
     "title": "Roofline Model",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "hardware",
@@ -11696,6 +11958,7 @@
   {
     "id": "Routing-Free-MoE",
     "title": "Routing-Free Mixture-of-Experts",
+    "note_type": "paper",
     "authors": "Yilun Liu, Jinru Han, Sikuan Yan, Volker Tresp, Yunpu Ma",
     "tags": [
       "moe",
@@ -11735,6 +11998,7 @@
   {
     "id": "S4",
     "title": "Efficiently Modeling Long Sequences with Structured State Spaces",
+    "note_type": "paper",
     "authors": "Albert Gu, Karan Goel, Christopher Ré",
     "tags": [
       "ssm",
@@ -11795,6 +12059,7 @@
   {
     "id": "SMELT",
     "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
+    "note_type": "paper",
     "authors": "Shaowen Wang, Ge Zhang, Kairong Luo, Yuhao Wu, Shaofan Liu, Jiaheng Liu, Wenhao Huang, Shen Yan, Jian Li",
     "tags": [
       "looped-transformer",
@@ -11837,6 +12102,7 @@
   {
     "id": "SRAM",
     "title": "SRAM (Static Random-Access Memory)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -11888,6 +12154,7 @@
   {
     "id": "SSD",
     "title": "Structured State Space Duality (SSD)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -11930,6 +12197,7 @@
   {
     "id": "STARS-Stable-Looped-LMs",
     "title": "Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models",
+    "note_type": "paper",
     "authors": "Xiao-Wen Yang, Ziyu Han, Xi-Hua Zhang, Wen-Da Wei, Jie-Jing Shao, Lan-Zhe Guo, Yu-Feng Li",
     "tags": [
       "looped-transformer",
@@ -11970,6 +12238,7 @@
   {
     "id": "SWE-bench-Pro",
     "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+    "note_type": "paper",
     "authors": "Xiang Deng, Jeff Da, Edwin Pan, Yannis Yiming He, Charles Ide, Kanak Garg, Niklas Lauffer, et al.",
     "tags": [
       "benchmarks",
@@ -12004,6 +12273,7 @@
   {
     "id": "SWE-bench",
     "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "note_type": "paper",
     "authors": "Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan",
     "tags": [
       "benchmarks",
@@ -12040,6 +12310,7 @@
   {
     "id": "Samba",
     "title": "Samba",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "ssm",
@@ -12076,6 +12347,7 @@
   {
     "id": "Scaling-Laws-for-Neural-Language-Models",
     "title": "Scaling Laws for Neural Language Models",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "scaling",
@@ -12104,6 +12376,7 @@
   {
     "id": "Scaling_Laws",
     "title": "Scaling Laws",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -12142,6 +12415,7 @@
   {
     "id": "Selective-State-Space-Model",
     "title": "Selective State Space Model (S6)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "ssm",
@@ -12177,6 +12451,7 @@
   {
     "id": "Selective-State-Spaces",
     "title": "Selective State Spaces",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "ssm",
@@ -12207,6 +12482,7 @@
   {
     "id": "Self-Consistency-Improves-Chain-of-Thought-Reasoning",
     "title": "Self-Consistency Improves Chain-of-Thought Reasoning",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "chain-of-thought",
@@ -12235,6 +12511,7 @@
   {
     "id": "Self-Consistency",
     "title": "Self-Consistency",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "chain-of-thought",
@@ -12265,6 +12542,7 @@
   {
     "id": "Self-Instruct",
     "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+    "note_type": "paper",
     "authors": "Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, Hannaneh Hajishirzi",
     "tags": [
       "instruction-tuning",
@@ -12304,6 +12582,7 @@
   {
     "id": "Self-RAG",
     "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "note_type": "paper",
     "authors": "Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, Hannaneh Hajishirzi",
     "tags": [
       "retrieval",
@@ -12347,6 +12626,7 @@
   {
     "id": "Semiseparable-matrix",
     "title": "Semiseparable Matrix",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "math",
@@ -12381,6 +12661,7 @@
   {
     "id": "SentencePiece",
     "title": "SentencePiece",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -12414,6 +12695,7 @@
   {
     "id": "Sequence-parallelism",
     "title": "Sequence Parallelism",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "parallelism",
@@ -12452,6 +12734,7 @@
   {
     "id": "SimPO",
     "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward",
+    "note_type": "paper",
     "authors": "Yu Meng, Mengzhou Xia, Danqi Chen (Princeton / NLP group)",
     "tags": [
       "rlhf",
@@ -12500,6 +12783,7 @@
   {
     "id": "Skill-Entropy",
     "title": "Toward Skill-Native LLMs: Skill Entropy for Benchmarking and Training Long-Horizon Reasoning",
+    "note_type": "paper",
     "authors": "Yinghui He, Ling Yang, Jiarui Liu, Yongjin Yang, Lechen Zhang, Yingcheng Wu, Zhenfei Yin, Mengdi Wang, Sanjeev Arora",
     "tags": [
       "reasoning",
@@ -12542,6 +12826,7 @@
   {
     "id": "Sliding-window-attention",
     "title": "Sliding Window Attention",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -12588,6 +12873,7 @@
   {
     "id": "Sluice",
     "title": "Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes",
+    "note_type": "paper",
     "authors": "Achref Rebai, Marco Canini",
     "tags": [
       "kv-cache",
@@ -12633,6 +12919,7 @@
   {
     "id": "SnapKV",
     "title": "SnapKV: LLM Knows What You Are Looking for Before Generation",
+    "note_type": "paper",
     "authors": "Yuhong Li, Yingbing Huang, Bowen Yang, Bharat Venkitesh, Acyr Locatelli, Hanchen Ye, Tianle Cai, Patrick Lewis, Deming Chen",
     "tags": [
       "kv-cache",
@@ -12672,6 +12959,7 @@
   {
     "id": "Softmax",
     "title": "Softmax",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -12702,6 +12990,7 @@
   {
     "id": "Sparrow",
     "title": "Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models",
+    "note_type": "paper",
     "authors": "Yang Zhou, Ranajoy Sadhukhan, Zhaofeng Sun, Zhuoming Chen, Souvik Kundu, Saket Dingliwal, Sai Muralidhar Jayanthi, Aram Galstyan, Haizhong Zheng, Beidi Chen",
     "tags": [
       "rl",
@@ -12741,6 +13030,7 @@
   {
     "id": "SpecAttn",
     "title": "Vegas: Self-Speculative Decoding with Verification-Guided Sparse Attention",
+    "note_type": "paper",
     "authors": "Yikang Yue, Yuqi Xue, Jian Huang",
     "tags": [
       "speculative-decoding",
@@ -12781,6 +13071,7 @@
   {
     "id": "SpecFusion",
     "title": "SpecFusion",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "speculative-decoding",
@@ -12813,6 +13104,7 @@
   {
     "id": "Speculative-Chain-of-Thought",
     "title": "Efficient Reasoning for LLMs through Speculative Chain-of-Thought",
+    "note_type": "paper",
     "authors": "Jikai Wang, Juntao Li, Jianye Hou, Bowen Yan, Lijun Wu, Min Zhang",
     "tags": [
       "reasoning",
@@ -12848,6 +13140,7 @@
   {
     "id": "Speculative-Decoding",
     "title": "Speculative Decoding",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "inference",
@@ -13014,6 +13307,7 @@
   {
     "id": "Speculative-Decoding-Leviathan",
     "title": "Fast Inference from Transformers via Speculative Decoding",
+    "note_type": "paper",
     "authors": "Yaniv Leviathan, Matan Kalman, Yossi Matias",
     "tags": [
       "inference",
@@ -13052,6 +13346,7 @@
   {
     "id": "Speculative-Sampling-Chen",
     "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
+    "note_type": "paper",
     "authors": "Charlie Chen, Sebastian Borgeaud, Geoffrey Irving, Jean-Baptiste Lespiau, Laurent Sifre, John Jumper",
     "tags": [
       "inference",
@@ -13090,6 +13385,7 @@
   {
     "id": "Spike-Sparse-Sink",
     "title": "The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks",
+    "note_type": "paper",
     "authors": "Shangwen Sun, Alfredo Canziani, Yann LeCun, Jiachen Zhu",
     "tags": [
       "interpretability",
@@ -13122,6 +13418,7 @@
   {
     "id": "State-Space-Model",
     "title": "State Space Model (SSM)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "ssm",
@@ -13186,6 +13483,7 @@
   {
     "id": "State-Space-Models",
     "title": "State-Space Models",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -13233,6 +13531,7 @@
   {
     "id": "Step-3.5-Flash",
     "title": "Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters",
+    "note_type": "paper",
     "authors": "StepFun (Ailin Huang, Ang Li, Aobo Kong, et al.)",
     "tags": [
       "model-family",
@@ -13272,6 +13571,7 @@
   {
     "id": "StripedHyena-7B",
     "title": "StripedHyena-7B",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -13305,6 +13605,7 @@
   {
     "id": "Supervised-Fine-Tuning",
     "title": "Supervised Fine-Tuning",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "fine-tuning",
@@ -13337,6 +13638,7 @@
   {
     "id": "SwiGLU",
     "title": "SwiGLU",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -13368,6 +13670,7 @@
   {
     "id": "Systolic-array",
     "title": "Systolic Array",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -13403,6 +13706,7 @@
   {
     "id": "TPU",
     "title": "TPU (Tensor Processing Unit)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -13440,6 +13744,7 @@
   {
     "id": "TRACE",
     "title": "Beyond the Final Answer: Evaluating the Reasoning Trajectories of Tool-Augmented Agents",
+    "note_type": "paper",
     "authors": "Wonjoong Kim, Sangwu Park, Yeonjun In, Sein Kim, Dongha Lee, Chanyoung Park",
     "tags": [
       "benchmarks-evaluation",
@@ -13474,6 +13779,7 @@
   {
     "id": "Tensor-Cores",
     "title": "Tensor Cores",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "hardware",
@@ -13516,6 +13822,7 @@
   {
     "id": "Tensor-parallelism",
     "title": "Tensor Parallelism",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "parallelism",
@@ -13550,6 +13857,7 @@
   {
     "id": "TensorSSM",
     "title": "TensorSSM",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "ssm",
@@ -13584,6 +13892,7 @@
   {
     "id": "Test-Time-Compute",
     "title": "Test-Time Compute",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "inference",
@@ -13620,6 +13929,7 @@
   {
     "id": "The-Llama-3-Herd-of-Models",
     "title": "The Llama 3 Herd of Models",
+    "note_type": "paper",
     "authors": "Llama Team, AI @ Meta",
     "tags": [
       "foundational",
@@ -13656,6 +13966,7 @@
   {
     "id": "Thread-block",
     "title": "Thread Block (GPU)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -13698,6 +14009,7 @@
   {
     "id": "Tiling",
     "title": "Tiling",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -13744,6 +14056,7 @@
   {
     "id": "Time-shift",
     "title": "Time Shift (RWKV)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -13784,6 +14097,7 @@
   {
     "id": "Time-Varying-LoRA",
     "title": "Time-Varying LoRA: Towards Effective Cross-Domain Fine-Tuning of Diffusion Models",
+    "note_type": "paper",
     "authors": "Zhan Zhuang, Yulong Zhang, Xuehao Wang, Jiangang Lu, Ying Wei, Yu Zhang",
     "tags": [
       "fine-tuning",
@@ -13817,6 +14131,7 @@
   {
     "id": "Time-mixing",
     "title": "Time-Mixing (RWKV)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -13860,6 +14175,7 @@
   {
     "id": "Titans",
     "title": "Titans: Learning to Memorize at Test Time",
+    "note_type": "paper",
     "authors": "Ali Behrouz, Peilin Zhong, Vahab Mirrokni (Google Research)",
     "tags": [
       "ssm",
@@ -13918,6 +14234,7 @@
   {
     "id": "Token-budget",
     "title": "Token Budget",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "kv-cache",
@@ -13949,6 +14266,7 @@
   {
     "id": "TokenFormer",
     "title": "TokenFormer: Rethinking Transformer Scaling with Tokenized Model Parameters",
+    "note_type": "paper",
     "authors": "Haiyang Wang, Yue Fan, Muhammad Ferjad Naeem, Yongqin Xian, Jan Eric Lenssen, Liwei Wang, Federico Tombari, Bernt Schiele",
     "tags": [
       "architecture",
@@ -13980,6 +14298,7 @@
   {
     "id": "ToolLLM",
     "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+    "note_type": "paper",
     "authors": "Yujia Qin, Shihao Liang, Yining Ye, Kunlun Zhu, Lan Yan, Yaxi Lu, Yankai Lin, Xin Cong, Xiangru Tang, Bill Qian, Sihan Zhao, Lauren Hong, Runchu Tian, Ruobing Xie, Jie Zhou, Mark Gerstein, Dahai Li, Zhiyuan Liu, Maosong Sun",
     "tags": [
       "benchmarks",
@@ -14017,6 +14336,7 @@
   {
     "id": "Toolformer",
     "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "note_type": "paper",
     "authors": "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, Roberta Raileanu, Maria Lomeli, Luke Zettlemoyer, Nicola Cancedda, Thomas Scialom",
     "tags": [
       "tool-use",
@@ -14055,6 +14375,7 @@
   {
     "id": "Transformer",
     "title": "Attention Is All You Need",
+    "note_type": "paper",
     "authors": "Vaswani et al.",
     "tags": [
       "foundational",
@@ -14256,6 +14577,7 @@
   {
     "id": "Transformers-Are-SSMs",
     "title": "Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality",
+    "note_type": "paper",
     "authors": "Tri Dao, Albert Gu",
     "tags": [
       "ssm",
@@ -14339,6 +14661,7 @@
   {
     "id": "Tree-attention",
     "title": "Tree Attention",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -14382,6 +14705,7 @@
   {
     "id": "Tree-based-decoding",
     "title": "Tree-Based Decoding",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -14421,6 +14745,7 @@
   {
     "id": "Tree-of-Thoughts",
     "title": "Tree of Thoughts",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "reasoning",
@@ -14450,6 +14775,7 @@
   {
     "id": "TreeSpec",
     "title": "TreeSpec",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "speculative-decoding",
@@ -14483,6 +14809,7 @@
   {
     "id": "Typical-acceptance-scheme",
     "title": "Typical Acceptance Scheme",
+    "note_type": "navigation",
     "authors": "",
     "tags": [
       "glossary",
@@ -14522,6 +14849,7 @@
   {
     "id": "V-JEPA-1",
     "title": "Revisiting Feature Prediction for Learning Visual Representations from Video",
+    "note_type": "navigation",
     "authors": "Bardes, Garrido, Ponce, Chen, Rabbat, LeCun, Assran, Ballas",
     "tags": [
       "world-models",
@@ -14558,6 +14886,7 @@
   {
     "id": "V-JEPA-2",
     "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+    "note_type": "navigation",
     "authors": "Assran, Bardes, Fan, Garrido, Howes, et al. (Meta)",
     "tags": [
       "world-models",
@@ -14594,6 +14923,7 @@
   {
     "id": "VL-JEPA",
     "title": "VL-JEPA: Joint Embedding Predictive Architecture for Vision-language",
+    "note_type": "paper",
     "authors": "Delong Chen, Mustafa Shukor, Théo Moutakanni, Willy Chung, Jade Yu, Tejaswi Kasarla, Yejin Bang, Allen Bolourchi, Yann LeCun, Pascale Fung",
     "tags": [
       "vision-language",
@@ -14629,6 +14959,7 @@
   {
     "id": "VeriCache",
     "title": "VeriCache: Turning Lossy KV Cache into Lossless LLM Inference",
+    "note_type": "paper",
     "authors": "Jiayi Yao, Samuel Shen, Kuntai Du, Shaoting Feng, Dongjoo Seo, Rui Zhang, Yuyang Huang, Yuhan Liu, Shan Lu, Junchen Jiang",
     "tags": [
       "kv-cache",
@@ -14669,6 +15000,7 @@
   {
     "id": "Verification-step",
     "title": "Verification Step",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "speculative-decoding",
@@ -14702,6 +15034,7 @@
   {
     "id": "VinePPO",
     "title": "VinePPO: Refining Credit Assignment in RL Training of LLMs",
+    "note_type": "paper",
     "authors": "Kazemnejad, Aghajohari, Portelance, Sordoni, Reddy, Courville, Le Roux",
     "tags": [
       "reinforcement-learning",
@@ -14742,6 +15075,7 @@
   {
     "id": "Vision-LSTM",
     "title": "Vision-LSTM",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "vision",
@@ -14776,6 +15110,7 @@
   {
     "id": "Warp",
     "title": "Warp (GPU)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -14819,6 +15154,7 @@
   {
     "id": "WebArena",
     "title": "WebArena",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -14851,6 +15187,7 @@
   {
     "id": "WebGPT",
     "title": "WebGPT",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "web-search",
@@ -14879,6 +15216,7 @@
   {
     "id": "WordPiece_Tokenization",
     "title": "WordPiece Tokenization",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -14911,6 +15249,7 @@
   {
     "id": "World-Model-Landscape",
     "title": "The World Model Landscape (2019-2026)",
+    "note_type": "paper",
     "authors": "Bessemer Venture Partners (Nagda, Ma, Goldberg)",
     "tags": [
       "world-models",
@@ -14959,6 +15298,7 @@
   {
     "id": "World-Models",
     "title": "World Models",
+    "note_type": "paper",
     "authors": "Ha, Schmidhuber",
     "tags": [
       "world-models",
@@ -15002,6 +15342,7 @@
   {
     "id": "XPOS",
     "title": "XPOS (Extrapolatable Position Embedding)",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "glossary",
@@ -15041,6 +15382,7 @@
   {
     "id": "YOCO",
     "title": "You Only Cache Once: Decoder-Decoder Architectures for Language Models (YOCO)",
+    "note_type": "paper",
     "authors": "Yutao Sun, Li Dong, Yi Zhu, Shaohan Huang, Wenhui Wang, Shuming Ma, Quanlu Zhang, Jianyong Wang, Furu Wei (Microsoft Research / Tsinghua)",
     "tags": [
       "kv-cache",
@@ -15104,6 +15446,7 @@
   {
     "id": "Zamba",
     "title": "Zamba",
+    "note_type": "concept",
     "authors": "",
     "tags": [
       "ssm",
@@ -15139,6 +15482,7 @@
   {
     "id": "llm.c",
     "title": "llm.c",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "LLM inference",
@@ -15185,6 +15529,7 @@
   {
     "id": "mLSTM",
     "title": "mLSTM (matrix xLSTM cell)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "xlstm",
@@ -15220,6 +15565,7 @@
   {
     "id": "micrograd",
     "title": "micrograd",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "autograd",
@@ -15254,6 +15600,7 @@
   {
     "id": "minbpe",
     "title": "minbpe",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "tokenization",
@@ -15293,6 +15640,7 @@
   {
     "id": "nanoGPT",
     "title": "nanoGPT",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "transformer",
@@ -15333,6 +15681,7 @@
   {
     "id": "s1-Simple-Test-Time-Scaling",
     "title": "s1: Simple Test-Time Scaling",
+    "note_type": "paper",
     "authors": "Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li, Li Fei-Fei, Hannaneh Hajishirzi, Luke Zettlemoyer, Percy Liang, Emmanuel Candès, Tatsunori Hashimoto",
     "tags": [
       "reasoning",
@@ -15375,6 +15724,7 @@
   {
     "id": "sLSTM",
     "title": "sLSTM (scalar xLSTM cell)",
+    "note_type": "reference",
     "authors": "",
     "tags": [
       "xlstm",
@@ -15408,6 +15758,7 @@
   {
     "id": "state_spaces_mamba_repo",
     "title": "state-spaces/mamba – Official Mamba / Mamba-2 / Mamba-3 Repository",
+    "note_type": "paper",
     "authors": [
       "Albert Gu",
       "Tri Dao"
@@ -15464,6 +15815,7 @@
   {
     "id": "vLLM",
     "title": "vLLM: PagedAttention for Efficient LLM Serving",
+    "note_type": "paper",
     "authors": "",
     "tags": [
       "inference",
@@ -15498,6 +15850,7 @@
   {
     "id": "xLSTM",
     "title": "xLSTM: Extended Long Short-Term Memory",
+    "note_type": "paper",
     "authors": "Beck, Pöppel, Spanring, Auer, Prudnikova, Kopp, Klambauer, Brandstetter, Hochreiter",
     "tags": [
       "lstm",
@@ -15628,6 +15981,7 @@
   {
     "id": "🗺️-Dashboard",
     "title": "Dashboard",
+    "note_type": "navigation",
     "authors": "",
     "tags": [
       "meta",
