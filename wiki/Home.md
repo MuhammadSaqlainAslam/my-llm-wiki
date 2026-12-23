@@ -23,6 +23,7 @@ AI research knowledge base — papers, concepts & intuitions. Artificial Intelli
 | [[xLSTM]] | LSTM rehab — exponential gating + matrix memory. Competitive with Transformer at 1B+ scale, O(1) inference. |
 | [[Griffin]] | Google DeepMind hybrid: RG-LRU + local attention. Matches LLaMA-2 at 7× fewer training tokens. |
 | [[Titans]] | Test-time-written neural long-term memory + short-term attention. >2M context. |
+| [[Native Sparse DeltaNet]] | Hardware-paged recurrent memory: 53.0% 64K RULER accuracy, 5.9× sparse-training speedup, up to 85% less GPU memory. |
 | [[Mixture-of-Depths]] | Top-k tokens per layer — adaptive compute with a static graph. |
 | [[MegaByte]] | Multiscale global+local Transformers on raw bytes. Million-byte text/image/audio without a tokenizer. |
 | [[Byte Latent Transformer]] | Entropy-patched byte LLM: matches Llama 3 FLOP parity; patches are a second scaling axis. |
@@ -58,6 +59,9 @@ AI research knowledge base — papers, concepts & intuitions. Artificial Intelli
 | [[YOCO]] | One global KV cache shared by all cross-decoder layers. ~L× less memory; 1M prefill 71.8× faster. |
 | [[Mooncake]] | Production KVCache serving: prefill/decode split, DRAM/SSD cache tier, SLO-aware scheduler. |
 | [[LMCache]] | Open-source KV cache layer (offload + share) for vLLM/SGLang. |
+| [[Sluice]] | NUMA-local KV reload scheduling: 428 GB/s and 4.3–4.4× lower median reload TTFT. |
+| [[AttuneKV]] | One receiver token guides KV recomputation and retention: 2.92× faster TTFT with half the message KV. |
+| [[FuseSpec]] | Verify and draft in one target-model pass: 30–51% faster than DSpark with exact verification. |
 | [[GraphRAG]] | Entity graph + community map-reduce for global corpus questions. |
 | [[HippoRAG]] | PageRank over a KG for multi-hop RAG in one retrieve. |
 

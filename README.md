@@ -240,7 +240,7 @@ Three search scope modes are available via the mode selector above the result ba
 
 ## 📚 Wiki Contents
 
-[![Wiki Notes](https://img.shields.io/badge/dynamic/json?url=https://MuhammadSaqlainAslam.github.io/my-llm-wiki/notes.json&query=$.length&label=wiki+notes&color=7c3aed&style=flat&cacheSeconds=30)](https://MuhammadSaqlainAslam.github.io/my-llm-wiki) — 264 paper, reference, and research notes + 82 concept/glossary notes (346 total). Badge reads `notes.json` from the live site and auto-updates with each deploy.
+[![Wiki Notes](https://img.shields.io/badge/dynamic/json?url=https://MuhammadSaqlainAslam.github.io/my-llm-wiki/notes.json&query=$.length&label=wiki+notes&color=7c3aed&style=flat&cacheSeconds=30)](https://MuhammadSaqlainAslam.github.io/my-llm-wiki) — 268 paper, reference, and research notes + 82 concept/glossary notes (350 total). Badge reads `notes.json` from the live site and auto-updates with each deploy.
 
 ### Papers
 
@@ -265,6 +265,7 @@ Three search scope modes are available via the mode selector above the result ba
 | MegaByte | 2023 | ~227 | [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) |
 | Byte Latent Transformer (BLT) | 2024 | ~232 | [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) |
 | Titans | 2025 | ~516 | [arXiv:2501.00663](https://arxiv.org/abs/2501.00663) |
+| Native Sparse DeltaNet | 2026 | — | [arXiv:2612.30355](https://arxiv.org/abs/2612.30355) |
 
 #### Scaling / Parameter Efficiency
 
@@ -293,6 +294,9 @@ Three search scope modes are available via the mode selector above the result ba
 | KV Cache Optimization | 2026 | ~9 | [arXiv:2603.20397](https://arxiv.org/abs/2603.20397) |
 | Native Sparse Attention (NSA) | 2025 | ~723 | [arXiv:2502.11089](https://arxiv.org/abs/2502.11089) |
 | YOCO | 2024 | ~224 | [arXiv:2405.05254](https://arxiv.org/abs/2405.05254) |
+| Sluice | 2026 | — | [arXiv:2612.36934](https://arxiv.org/abs/2612.36934) |
+| AttuneKV | 2026 | — | [arXiv:2612.37607](https://arxiv.org/abs/2612.37607) |
+| FuseSpec | 2026 | — | [arXiv:2612.37709](https://arxiv.org/abs/2612.37709) |
 
 #### Reasoning & RL
 
