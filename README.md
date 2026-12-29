@@ -244,7 +244,7 @@ Three search scope modes are available via the mode selector above the result ba
 
 ## 📚 Wiki Contents
 
-[![Wiki Notes](https://img.shields.io/badge/dynamic/json?url=https://MuhammadSaqlainAslam.github.io/my-llm-wiki/notes.json&query=$.length&label=wiki+notes&color=7c3aed&style=flat&cacheSeconds=30)](https://MuhammadSaqlainAslam.github.io/my-llm-wiki) — 272 paper, reference, and research notes + 82 concept/glossary notes (354 total). Badge reads `notes.json` from the live site and auto-updates with each deploy.
+[![Wiki Notes](https://img.shields.io/badge/dynamic/json?url=https://MuhammadSaqlainAslam.github.io/my-llm-wiki/notes.json&query=$.length&label=wiki+notes&color=7c3aed&style=flat&cacheSeconds=30)](https://MuhammadSaqlainAslam.github.io/my-llm-wiki) — 276 paper, reference, and research notes + 82 concept/glossary notes (358 total). Badge reads `notes.json` from the live site and auto-updates with each deploy.
 
 ### Papers
 
@@ -271,6 +271,7 @@ Three search scope modes are available via the mode selector above the result ba
 | Titans | 2025 | ~516 | [arXiv:2501.00663](https://arxiv.org/abs/2501.00663) |
 | Native Sparse DeltaNet | 2026 | — | [arXiv:2612.30355](https://arxiv.org/abs/2612.30355) |
 | DiffuMamba-H-8B | 2026 | — | [arXiv:2612.36106](https://arxiv.org/abs/2612.36106) |
+| HyLin | 2026 | — | [arXiv:2612.41283](https://arxiv.org/abs/2612.41283) |
 
 #### Scaling / Parameter Efficiency
 
@@ -305,6 +306,9 @@ Three search scope modes are available via the mode selector above the result ba
 | AttuneKV | 2026 | — | [arXiv:2612.37607](https://arxiv.org/abs/2612.37607) |
 | FuseSpec | 2026 | — | [arXiv:2612.37709](https://arxiv.org/abs/2612.37709) |
 | LinTree | 2026 | — | [arXiv:2612.34279](https://arxiv.org/abs/2612.34279) |
+| The 2KB Token | 2026 | — | [arXiv:2612.40502](https://arxiv.org/abs/2612.40502) |
+| DASH | 2026 | — | [arXiv:2612.38234](https://arxiv.org/abs/2612.38234) |
+| PlateauTree | 2026 | — | [arXiv:2612.40521](https://arxiv.org/abs/2612.40521) |
 
 #### Reasoning & RL
 

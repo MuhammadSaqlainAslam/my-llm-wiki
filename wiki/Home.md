@@ -29,6 +29,7 @@ AI research knowledge base — papers, concepts & intuitions. Artificial Intelli
 | [[Titans]] | Test-time-written neural long-term memory + short-term attention. >2M context. |
 | [[Native Sparse DeltaNet]] | Hardware-paged recurrent memory: 53.0% 64K RULER accuracy, 5.9× sparse-training speedup, up to 85% less GPU memory. |
 | [[DiffuMamba-H-8B]] | Hybrid block diffusion: 26 Mamba-2 layers + 6 attention layers; 4.8× faster GSM8K than LLaDA. |
+| [[HyLin]] | Modality-routed attention: 2.1× prefill, 3.6× decode, and 3.4× memory reduction at 64K. ICLR 2027. |
 | [[Mixture-of-Depths]] | Top-k tokens per layer — adaptive compute with a static graph. |
 | [[MegaByte]] | Multiscale global+local Transformers on raw bytes. Million-byte text/image/audio without a tokenizer. |
 | [[Byte Latent Transformer]] | Entropy-patched byte LLM: matches Llama 3 FLOP parity; patches are a second scaling axis. |
@@ -70,6 +71,9 @@ AI research knowledge base — papers, concepts & intuitions. Artificial Intelli
 | [[AttuneKV]] | One receiver token guides KV recomputation and retention: 2.92× faster TTFT with half the message KV. |
 | [[FuseSpec]] | Verify and draft in one target-model pass: 30–51% faster than DSpark with exact verification. |
 | [[LinTree]] | Query-guided 256-token compression for frozen backbones: 3.6–15.1× faster long-context inference. |
+| [[The 2KB Token]] | Shared cross-layer int4 cache: 98.8–99.3% bf16 accuracy with 21–32× larger batches. |
+| [[DASH]] | Recurrent-state-aware drafting: 7.07 accepted tokens per round versus DFlash2's 4.37. |
+| [[PlateauTree]] | Ascend tile-aligned draft trees: up to 63.8× less replay HBM and +15.7% throughput. |
 | [[GraphRAG]] | Entity graph + community map-reduce for global corpus questions. |
 | [[HippoRAG]] | PageRank over a KG for multi-hop RAG in one retrieve. |
 
