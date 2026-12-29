@@ -79,7 +79,7 @@ function renderPaths(notes){
       <div class="path-body">
         <p class="outcome">${esc(path.outcome)}</p>
         <ol class="steps">${path.steps.map((id,stepIndex)=>{
-          const note=byId[id];
+          const note=byId[id.replace(/\s+/g,'-')];
           return `<li class="step"><span class="step-number">${String(stepIndex+1).padStart(2,'0')}</span>${
             note?`<a class="step-link" href="${noteUrl(id)}"><span class="step-title">${esc(note.title)}</span><span class="step-type">${esc(note.note_type)}</span></a>`:
             `<span class="step-link missing">Missing note: ${esc(id)}</span>`
