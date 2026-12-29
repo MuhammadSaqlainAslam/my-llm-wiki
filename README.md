@@ -49,6 +49,7 @@ The most referenced note in the wiki is "Attention Is All You Need" with 99 back
 - **Full article** pages provide permanent `note.html?id=...` links, a wide reading layout, table of contents, backlinks, shared reading progress, and per-paper citation copying
 - **Share view** copies URLs containing search text, search mode, sort order, active tab, and tags; ordinary reloads still start with cleared search text
 - Export the current filtered and sorted notes as **CSV** or **BibTeX**
+- **Research paths** provide six curated reading routes with 42 steps across Transformers, efficient sequence modeling, KV caching, speculative decoding, MoE, and diffusion models
 
 ### Citation Explorer
 
@@ -376,6 +377,7 @@ my-wiki/
 │   ├── index.html                 # Browse, search, Citation Explorer
 │   ├── graph.html                 # D3 knowledge graph
 │   ├── note.html                  # Dedicated full-article view with permanent links
+│   ├── paths.html                 # Curated research reading paths
 │   ├── notes.json                 # All notes as structured JSON
 │   └── meta.json                  # Build-generated content and citation update dates
 ├── raw/                           # Source PDF papers

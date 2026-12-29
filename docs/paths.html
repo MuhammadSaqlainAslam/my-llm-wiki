@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curated research paths through LLM architecture, inference, and systems.">
+  <title>Research Paths — HHRI-AI Research Wiki</title>
+  <style>
+    :root,[data-theme="dark"]{--bg:#0d1117;--surface:#161b22;--surface2:#1c232d;--text:#e6edf3;--muted:#8b949e;--border:#30363d;--accent:#a78bfa;--link:#7dd3fc}
+    [data-theme="light"]{--bg:#fff;--surface:#f6f8fa;--surface2:#eef1f4;--text:#1f2328;--muted:#59636e;--border:#d0d7de;--accent:#7c3aed;--link:#0969da}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+    header{display:flex;align-items:center;gap:18px;padding:14px 24px;background:var(--surface);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:5}.brand{font-weight:650;color:var(--text)}nav{display:flex;gap:14px;font-size:13px}.spacer{flex:1}.theme-btn{border:1px solid var(--border);background:var(--surface2);color:var(--text);border-radius:7px;padding:6px 10px;cursor:pointer}
+    main{max-width:1100px;margin:auto;padding:42px 24px 70px}.intro{max-width:760px;margin-bottom:32px}h1{font-size:clamp(32px,4vw,46px);line-height:1.15;margin:0 0 12px}.intro p{color:var(--muted);font-size:17px}
+    .path-grid{display:grid;gap:18px}.path{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden}.path[open]{border-color:var(--accent)}summary{cursor:pointer;list-style:none;padding:22px 24px;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center}summary::-webkit-details-marker{display:none}.path-number{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--surface2);color:var(--accent);font-weight:700}.path-title{font-size:21px;font-weight:650}.path-goal{display:block;color:var(--muted);font-size:13px;margin-top:3px}.path-count{color:var(--muted);font-size:12px;white-space:nowrap}.path-body{padding:0 24px 24px}.outcome{color:var(--muted);margin:0 0 18px;max-width:75ch}.steps{list-style:none;margin:0;padding:0;display:grid;gap:9px}.step{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start}.step-number{color:var(--accent);font-size:12px;font-weight:700;padding-top:3px}.step-link{display:block;padding:10px 13px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;color:var(--text)}.step-link:hover{border-color:var(--accent);text-decoration:none}.step-title{font-weight:550}.step-type{display:block;color:var(--muted);font-size:11px;margin-top:2px;text-transform:capitalize}.missing{color:var(--muted);font-style:italic}
+    @media(max-width:650px){header{padding:10px 14px;gap:10px}header nav{display:none}main{padding:26px 14px 50px}summary{padding:18px 16px;grid-template-columns:auto 1fr}.path-count{display:none}.path-body{padding:0 16px 18px}.path-title{font-size:18px}}
+  </style>
+  <script>
+    (function(){const pref=localStorage.getItem('appearance')||'dark';document.documentElement.dataset.theme=pref==='system'?(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'):pref})();
+  </script>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">HHRI-AI Research Wiki</a>
+  <nav><a href="index.html">Browse notes</a><a href="graph.html">Knowledge graph</a><a href="paths.html">Research paths</a></nav>
+  <span class="spacer"></span><button class="theme-btn" id="theme-toggle" type="button">Theme</button>
+</header>
+<main>
+  <section class="intro">
+    <h1>Research paths</h1>
+    <p>Curated routes from core intuition to recent systems work. Each step links to a complete article, so you can read in order or jump directly to the mechanism you need.</p>
+  </section>
+  <section class="path-grid" id="paths" aria-label="Curated research paths"></section>
+</main>
+<script>
+const RESEARCH_PATHS = [
+  {
+    id:"transformers",title:"Transformer Foundations",goal:"Attention, positional structure, and IO-aware kernels",
+    outcome:"Build the mental model behind modern LLMs, from self-attention and multi-head computation to memory-efficient attention kernels.",
+    steps:["Transformer","Attention","Multi-head attention","RoPE","GQA","Flash Attention","FlashAttention-2","FlashAttention-3"]
+  },
+  {
+    id:"sequence-models",title:"Efficient Sequence Modeling",goal:"SSMs, delta rules, and hybrid architectures",
+    outcome:"Trace how fixed-size recurrent state developed from S4 and Mamba into DeltaNet hybrids, sparse memory, and diffusion backbones.",
+    steps:["State Space Model","S4","Mamba","Transformers Are SSMs","Gated-DeltaNet-2","Native Sparse DeltaNet","DiffuMamba-H-8B"]
+  },
+  {
+    id:"kv-cache",title:"KV Cache and Long-Context Inference",goal:"Memory layout, compression, reuse, and scheduling",
+    outcome:"Understand why long-context serving is bandwidth-bound and how cache layout, compression, handoff, and host-memory scheduling reduce its cost.",
+    steps:["KV Cache","Paged attention","KV Cache Optimization","KVQuant","SnapKV","LMCache","The 2KB Token","Sluice","AttuneKV"]
+  },
+  {
+    id:"speculative-decoding",title:"Speculative Decoding",goal:"Drafting, verification, trees, and recurrent targets",
+    outcome:"Follow speculative decoding from draft chains to feature drafting, fused self-drafting, recurrent-state readers, and hardware-aligned trees.",
+    steps:["Speculative Decoding","Draft model","Verification step","Medusa","EAGLE","EAGLE-2","EAGLE-3","FuseSpec","DASH","PlateauTree"]
+  },
+  {
+    id:"moe",title:"Mixture-of-Experts",goal:"Routing, compression, placement, and serving",
+    outcome:"Learn how sparse activation changes the memory-compute trade-off and how expert ordering and placement make large MoEs deployable.",
+    steps:["Mixture-of-Experts","Load Balancing Loss","Mixtral","Nemotron-3","Nested-MoE","Beyond Token Balance"]
+  },
+  {
+    id:"diffusion",title:"Diffusion Language Models",goal:"Parallel denoising and exact-cache generation",
+    outcome:"Explore language generation beyond left-to-right autoregression and see how hybrid recurrent state makes block diffusion faster to serve.",
+    steps:["LLaDA","DiffuMamba-H-8B"]
+  }
+];
+
+function esc(value){return String(value).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function noteUrl(id){return `note.html?id=${encodeURIComponent(id.replace(/\s+/g,'-'))}`}
+function renderPaths(notes){
+  const byId=Object.fromEntries(notes.map(note=>[note.id,note]));
+  document.getElementById('paths').innerHTML=RESEARCH_PATHS.map((path,index)=>`
+    <details class="path" ${index===0?'open':''}>
+      <summary>
+        <span class="path-number">${String(index+1).padStart(2,'0')}</span>
+        <span><span class="path-title">${esc(path.title)}</span><span class="path-goal">${esc(path.goal)}</span></span>
+        <span class="path-count">${path.steps.length} steps</span>
+      </summary>
+      <div class="path-body">
+        <p class="outcome">${esc(path.outcome)}</p>
+        <ol class="steps">${path.steps.map((id,stepIndex)=>{
+          const note=byId[id];
+          return `<li class="step"><span class="step-number">${String(stepIndex+1).padStart(2,'0')}</span>${
+            note?`<a class="step-link" href="${noteUrl(id)}"><span class="step-title">${esc(note.title)}</span><span class="step-type">${esc(note.note_type)}</span></a>`:
+            `<span class="step-link missing">Missing note: ${esc(id)}</span>`
+          }</li>`;
+        }).join('')}</ol>
+      </div>
+    </details>`).join('');
+}
+async function init(){
+  const response=await fetch('notes.json');
+  if(!response.ok)throw new Error('Unable to load notes');
+  renderPaths(await response.json());
+}
+document.getElementById('theme-toggle').addEventListener('click',()=>{
+  const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+  document.documentElement.dataset.theme=next;localStorage.setItem('appearance',next);
+});
+init().catch(error=>{document.getElementById('paths').textContent=error.message});
+</script>
+</body>
+</html>
