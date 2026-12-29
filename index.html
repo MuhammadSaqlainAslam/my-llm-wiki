@@ -1467,11 +1467,12 @@
       font-weight: 600;
     }
     .reset-view-btn {
-      margin-left: auto; padding: 4px 13px; font-size: 12px;
+      padding: 4px 13px; font-size: 12px;
       border: 0.5px solid var(--border); border-radius: 20px;
       background: transparent; color: var(--text); cursor: pointer;
       white-space: nowrap;
     }
+    #reset-view { margin-left: auto; }
     .reset-view-btn:hover { border-color: var(--accent); color: var(--accent); }
     .ce-uncited-toggle {
       display: flex; align-items: center; gap: 7px; margin-top: 10px;
@@ -2085,6 +2086,18 @@
         <button class="mode-btn" data-mode="fulltext"
                 title="Search complete note content including body text"
                 onclick="setSearchMode('fulltext')">Full text</button>
+        <button class="reset-view-btn" id="share-view" type="button"
+                onclick="shareView()" title="Copy a link to this search and filter view">
+          Share view
+        </button>
+        <button class="reset-view-btn" id="export-csv" type="button"
+                onclick="exportNotes('csv')" title="Export filtered notes as CSV">
+          CSV
+        </button>
+        <button class="reset-view-btn" id="export-bibtex" type="button"
+                onclick="exportNotes('bibtex')" title="Export filtered notes as BibTeX">
+          BibTeX
+        </button>
         <button class="reset-view-btn" id="reset-view" type="button"
                 onclick="resetView()" title="Clear search, filters, and selections">
           Reset view
@@ -2251,10 +2264,49 @@ let highlightedCards   = [];    // matching card elements in step-highlight mode
 let highlightStep      = -1;    // current step index (-1 = not yet stepped)
 let currentSearchMode   = 'concepts'; // 'papers' | 'concepts' | 'fulltext'
 
+function buildViewUrl(baseUrl) {
+  const url = new URL(baseUrl);
+  const params = new URLSearchParams();
+  if (query) params.set('q', query);
+  if (currentSearchMode !== 'concepts') params.set('mode', currentSearchMode);
+  if (sortBy !== 'title') params.set('sort', sortBy);
+  if (activeTab !== 'all') params.set('tab', activeTab);
+  if (activeTags.size) params.set('tags', [...activeTags].sort().join(','));
+  url.search = params.toString();
+  return url.toString();
+}
+
+function updateViewUrl() {
+  history.replaceState(null, '', buildViewUrl(location.href));
+}
+
+function hasViewParams() {
+  const params = new URLSearchParams(location.search);
+  return ['q', 'mode', 'sort', 'tab', 'tags'].some(key => params.has(key));
+}
+
+function restoreViewFromUrl() {
+  const params = new URLSearchParams(location.search);
+  query = params.get('q') || '';
+  currentSearchMode = 'concepts';
+  sortBy = 'title';
+  activeTab = 'all';
+  const mode = params.get('mode');
+  const sort = params.get('sort');
+  const tab = params.get('tab');
+  if (['papers', 'concepts', 'fulltext'].includes(mode)) currentSearchMode = mode;
+  if (['title', 'year', 'citations'].includes(sort)) sortBy = sort;
+  if (['all', 'by-theme', 'timeline', 'top-cited', 'agent'].includes(tab)) activeTab = tab;
+  activeTags = new Set((params.get('tags') || '').split(',').filter(Boolean));
+  searchEl.value = query;
+  updateSearchClearBtn();
+}
+
 function saveBrowseState() {
   localStorage.setItem('llm-wiki-browse-state', JSON.stringify({
     sortBy, activeTab, currentSearchMode
   }));
+  updateViewUrl();
 }
 
 // ── reading progress ──────────────────────────────────────────────────────
@@ -2367,6 +2419,7 @@ async function init() {
       currentSearchMode = saved.currentSearchMode;
     }
   } catch (e) {}
+  if (hasViewParams()) restoreViewFromUrl();
   searchEl.value = query;
   updateSearchClearBtn();
   headerCount.textContent = `${notes.length} notes`;
@@ -2388,6 +2441,7 @@ async function init() {
   document.querySelectorAll('.progress-filter-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       progressFilter = btn.dataset.pf;
+      saveBrowseState();
       render();
     });
   });
@@ -3900,16 +3954,19 @@ function toggleTag(tag) {
   if (!tag) return;
   if (activeTags.has(tag)) activeTags.delete(tag);
   else                     activeTags.add(tag);
+  saveBrowseState();
   render();
 }
 
 function removeTag(tag) {
   activeTags.delete(tag);
+  saveBrowseState();
   render();
 }
 
 function clearTags() {
   activeTags.clear();
+  saveBrowseState();
   render();
 }
 
@@ -3934,6 +3991,64 @@ function resetView() {
   setSearchMode('concepts');
   renderCompareTray();
   render();
+}
+
+function articleUrl(id) {
+  return new URL(`note.html?id=${encodeURIComponent(id)}`, location.href).toString();
+}
+
+function csvCell(value) {
+  return `"${String(value ?? '').replace(/"/g, '""')}"`;
+}
+
+function notesToCsv(items) {
+  const header = ['id','title','note_type','authors','year','arxiv','citation_count','tags','url'];
+  const rows = items.map(n => [
+    n.id, n.title, n.note_type, n.authors, n.year, n.arxiv,
+    n.citation_count ?? '', (n.tags || []).join(';'), articleUrl(n.id)
+  ]);
+  return [header, ...rows].map(row => row.map(csvCell).join(',')).join('\n') + '\n';
+}
+
+function bibEscape(value) {
+  return String(value ?? '').replace(/[{}]/g, '');
+}
+
+function notesToBibtex(items) {
+  return items.map((n, index) => {
+    const key = `${n.id.replace(/[^A-Za-z0-9]/g, '')}${n.year || 'nd'}${index + 1}`;
+    const fields = [
+      ['title', n.title], ['author', n.authors], ['year', n.year],
+      ['eprint', n.arxiv], ['archivePrefix', n.arxiv ? 'arXiv' : ''],
+      ['url', articleUrl(n.id)], ['note', (n.tags || []).join(', ')]
+    ].filter(([, value]) => value);
+    return `@misc{${key},\n${fields.map(([key, value]) => `  ${key} = {${bibEscape(value)}}`).join(',\n')}\n}`;
+  }).join('\n\n') + '\n';
+}
+
+function downloadText(filename, text, type) {
+  const blob = new Blob([text], {type});
+  const url = URL.createObjectURL(blob);
+  const anchor = document.createElement('a');
+  anchor.href = url;
+  anchor.download = filename;
+  anchor.click();
+  URL.revokeObjectURL(url);
+}
+
+function exportNotes(format) {
+  const items = sortedNotes(filteredNotes());
+  if (!items.length) return;
+  if (format === 'csv') downloadText('llm-wiki-notes.csv', notesToCsv(items), 'text/csv;charset=utf-8');
+  else downloadText('llm-wiki-notes.bib', notesToBibtex(items), 'application/x-bibtex');
+}
+
+async function shareView() {
+  const button = document.getElementById('share-view');
+  await navigator.clipboard.writeText(buildViewUrl(location.href));
+  const original = button.textContent;
+  button.textContent = 'Copied!';
+  setTimeout(() => { button.textContent = original; }, 1200);
 }
 
 // ── utils ─────────────────────────────────────────────────────────────────
@@ -4058,6 +4173,16 @@ function clearSearch() {
 }
 
 // ── events ────────────────────────────────────────────────────────────────
+window.addEventListener('popstate', () => {
+  restoreViewFromUrl();
+  updateSearchModeLabels();
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.tab === activeTab);
+  });
+  setSearchMode(currentSearchMode);
+  render();
+});
+
 searchEl.addEventListener('input', () => {
   if (searchHighlightMode) {
     searchHighlightMode = false;

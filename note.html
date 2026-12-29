@@ -37,7 +37,7 @@
     .meta { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 28px; }
     .badge { display:inline-flex; padding:4px 9px; border:1px solid var(--border); border-radius:14px; color:var(--muted); background:var(--surface); font-size:12px; }
     .article-actions { display:flex; flex-wrap:wrap; gap:10px; padding-bottom:26px; border-bottom:1px solid var(--border); margin-bottom:30px; }
-    .action { border:1px solid var(--border); border-radius:7px; padding:7px 12px; font-size:13px; }
+    .action { border:1px solid var(--border); border-radius:7px; padding:7px 12px; font-size:13px; background:var(--surface); color:var(--text); cursor:pointer; }
     article h2 { font-size:27px; line-height:1.25; margin:42px 0 14px; scroll-margin-top:80px; }
     article h3 { font-size:21px; margin:30px 0 12px; scroll-margin-top:80px; }
     article p, article li { max-width:78ch; }
@@ -104,6 +104,12 @@
       const slug = text.toLowerCase().trim().replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,'');
       return slug || `section-${index + 1}`;
     }
+    function citationForNote(note) {
+      const authors = note.authors ? `${note.authors}. ` : '';
+      const year = note.year ? `(${note.year}). ` : '. ';
+      const source = note.arxiv ? ` arXiv:${note.arxiv}.` : '';
+      return `${authors}${year}${note.title}.${source} ${noteUrl(note.id)}`;
+    }
     function resolveNoteLinks(html) {
       return html.replace(/\[\[([^\]|#]+?)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]/g,
         (_, target, alias) => `<a href="${noteUrl(target.trim().replace(/\s+/g,'-'))}">${esc(alias || target)}</a>`);
@@ -132,7 +138,12 @@
       ].filter(Boolean).map(value => `<span class="badge">${esc(value)}</span>`).join('');
       document.getElementById('note-actions').innerHTML =
         (note.arxiv ? `<a class="action" href="https://arxiv.org/abs/${esc(note.arxiv)}" target="_blank" rel="noopener">Read on arXiv ↗</a>` : '') +
-        `<a class="action" href="index.html#${esc(note.id)}">Open in browser</a>`;
+        `<a class="action" href="index.html#${esc(note.id)}">Open in browser</a>` +
+        '<button class="action" id="copy-citation" type="button">Copy citation</button>';
+      document.getElementById('copy-citation').addEventListener('click', async event => {
+        await navigator.clipboard.writeText(citationForNote(note));
+        event.currentTarget.textContent = 'Copied!';
+      });
       const body = document.getElementById('note-body');
       body.innerHTML = resolveNoteLinks(note.html || '');
       buildTableOfContents(body, document.getElementById('toc-links'));
