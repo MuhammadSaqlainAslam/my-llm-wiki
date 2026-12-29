@@ -21,6 +21,16 @@ test('article wikilinks become permanent note URLs', () => {
   assert.match(rendered, /href="note.html\?id=Sluice">Sluice<\/a>/);
 });
 
+test('citation copying includes source metadata and permanent URL', () => {
+  const noteUrl = id => `note.html?id=${encodeURIComponent(id)}`;
+  const citationForNote = eval(`${scriptSource('citationForNote')}\ncitationForNote`);
+  const citation = citationForNote({
+    id:'Paper-One', title:'Paper One', authors:'A. Researcher', year:'2026', arxiv:'2612.00001',
+  });
+  assert.match(citation, /A\. Researcher\. \(2026\)\. Paper One\. arXiv:2612.00001\./);
+  assert.match(citation, /note.html\?id=Paper-One/);
+});
+
 test('table of contents uses headings and stable section IDs', () => {
   const slugifyHeading = eval(`${scriptSource('slugifyHeading')}\nslugifyHeading`);
   const esc = value => String(value);

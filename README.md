@@ -46,7 +46,9 @@ The most referenced note in the wiki is "Attention Is All You Need" with 99 back
 - Note cards showing title, year badge, citation count badge (🔖 N citations), tags, and 3-line TL;DR
 - Sort by title A–Z, year (newest first), or citation count descending
 - Side panel opens the full note — rendered Markdown with KaTeX math, live `[[wikilink]]` resolution, and clickable cross-references
-- **Full article** pages provide permanent `note.html?id=...` links, a wide reading layout, table of contents, backlinks, and shared reading progress
+- **Full article** pages provide permanent `note.html?id=...` links, a wide reading layout, table of contents, backlinks, shared reading progress, and per-paper citation copying
+- **Share view** copies URLs containing search text, search mode, sort order, active tab, and tags; ordinary reloads still start with cleared search text
+- Export the current filtered and sorted notes as **CSV** or **BibTeX**
 
 ### Citation Explorer
 
