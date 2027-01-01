@@ -255,24 +255,24 @@ Three search scope modes are available via the mode selector above the result ba
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| Attention Is All You Need | 2017 | ~211,360 | [arXiv:1706.03762](https://arxiv.org/abs/1706.03762) |
-| LLaMA 2 | 2023 | ~19,605 | [arXiv:2307.09288](https://arxiv.org/abs/2307.09288) |
+| Attention Is All You Need | 2017 | ~213,611 | [arXiv:1706.03762](https://arxiv.org/abs/1706.03762) |
+| LLaMA 2 | 2023 | ~19,730 | [arXiv:2307.09288](https://arxiv.org/abs/2307.09288) |
 
 #### Efficient Sequence Modeling
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
 | S4: Structured State Spaces | 2022 | ~5,090 | [arXiv:2111.00396](https://arxiv.org/abs/2111.00396) |
-| RWKV | 2023 | ~1,386 | [arXiv:2305.13048](https://arxiv.org/abs/2305.13048) |
-| RetNet | 2023 | ~898 | [arXiv:2307.08621](https://arxiv.org/abs/2307.08621) |
-| Mamba | 2023 | ~11,314 | [arXiv:2312.00752](https://arxiv.org/abs/2312.00752) |
-| Griffin | 2024 | ~326 | [arXiv:2402.19427](https://arxiv.org/abs/2402.19427) |
-| Transformers are SSMs (Mamba-2) | 2024 | ~2,510 | [arXiv:2405.21060](https://arxiv.org/abs/2405.21060) |
-| xLSTM | 2024 | ~792 | [arXiv:2405.04517](https://arxiv.org/abs/2405.04517) |
-| MegaByte | 2023 | ~227 | [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) |
-| Byte Latent Transformer (BLT) | 2024 | ~232 | [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) |
-| Titans | 2025 | ~516 | [arXiv:2501.00663](https://arxiv.org/abs/2501.00663) |
-| Native Sparse DeltaNet | 2026 | — | [arXiv:2612.30355](https://arxiv.org/abs/2612.30355) |
+| RWKV | 2023 | ~1,411 | [arXiv:2305.13048](https://arxiv.org/abs/2305.13048) |
+| RetNet | 2023 | ~911 | [arXiv:2307.08621](https://arxiv.org/abs/2307.08621) |
+| Mamba | 2023 | ~11,599 | [arXiv:2312.00752](https://arxiv.org/abs/2312.00752) |
+| Griffin | 2024 | ~339 | [arXiv:2402.19427](https://arxiv.org/abs/2402.19427) |
+| Transformers are SSMs (Mamba-2) | 2024 | ~2,593 | [arXiv:2405.21060](https://arxiv.org/abs/2405.21060) |
+| xLSTM | 2024 | ~808 | [arXiv:2405.04517](https://arxiv.org/abs/2405.04517) |
+| MegaByte | 2023 | ~233 | [arXiv:2305.07185](https://arxiv.org/abs/2305.07185) |
+| Byte Latent Transformer (BLT) | 2024 | ~240 | [arXiv:2412.09871](https://arxiv.org/abs/2412.09871) |
+| Titans | 2025 | ~541 | [arXiv:2501.00663](https://arxiv.org/abs/2501.00663) |
+| Native Sparse DeltaNet | 2026 | ~2 | [arXiv:2612.30355](https://arxiv.org/abs/2612.30355) |
 | DiffuMamba-H-8B | 2026 | — | [arXiv:2612.36106](https://arxiv.org/abs/2612.36106) |
 | HyLin | 2026 | — | [arXiv:2612.41283](https://arxiv.org/abs/2612.41283) |
 
@@ -288,23 +288,23 @@ Three search scope modes are available via the mode selector above the result ba
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| FlashAttention | 2022 | ~6,427 | [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) |
-| FlashAttention-2 | 2023 | ~3,973 | [arXiv:2307.08691](https://arxiv.org/abs/2307.08691) |
-| FlashAttention-3 | 2024 | ~985 | [arXiv:2407.08608](https://arxiv.org/abs/2407.08608) |
-| BitNet b1.58 | 2024 | ~574 | [arXiv:2402.17764](https://arxiv.org/abs/2402.17764) |
+| FlashAttention | 2022 | ~6,598 | [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) |
+| FlashAttention-2 | 2023 | ~4,086 | [arXiv:2307.08691](https://arxiv.org/abs/2307.08691) |
+| FlashAttention-3 | 2024 | ~1,033 | [arXiv:2407.08608](https://arxiv.org/abs/2407.08608) |
+| BitNet b1.58 | 2024 | ~590 | [arXiv:2402.17764](https://arxiv.org/abs/2402.17764) |
 | Hardware Acceleration for Neural Networks | 2025 | ~11 | [arXiv:2512.23914](https://arxiv.org/abs/2512.23914) |
-| Architecture-aware Kimi Delta Attention Inference on AMX CPUs | 2026 | — | [arXiv:2612.12960](https://arxiv.org/abs/2612.12960) |
+| Architecture-aware Kimi Delta Attention Inference on AMX CPUs | 2026 | ~1 | [arXiv:2612.12960](https://arxiv.org/abs/2612.12960) |
 
 #### Inference Optimization
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| Medusa | 2024 | ~1,250 | [arXiv:2401.10774](https://arxiv.org/abs/2401.10774) |
-| EAGLE | 2024 | ~907 | [arXiv:2401.15077](https://arxiv.org/abs/2401.15077) |
+| Medusa | 2024 | ~1,306 | [arXiv:2401.10774](https://arxiv.org/abs/2401.10774) |
+| EAGLE | 2024 | ~955 | [arXiv:2401.15077](https://arxiv.org/abs/2401.15077) |
 | Speculative Decoding | 2025 | ~6 | [arXiv:2601.11580](https://arxiv.org/abs/2601.11580) |
 | KV Cache Optimization | 2026 | ~9 | [arXiv:2603.20397](https://arxiv.org/abs/2603.20397) |
-| Native Sparse Attention (NSA) | 2025 | ~723 | [arXiv:2502.11089](https://arxiv.org/abs/2502.11089) |
-| YOCO | 2024 | ~224 | [arXiv:2405.05254](https://arxiv.org/abs/2405.05254) |
+| Native Sparse Attention (NSA) | 2025 | ~762 | [arXiv:2502.11089](https://arxiv.org/abs/2502.11089) |
+| YOCO | 2024 | ~231 | [arXiv:2405.05254](https://arxiv.org/abs/2405.05254) |
 | Sluice | 2026 | — | [arXiv:2612.36934](https://arxiv.org/abs/2612.36934) |
 | AttuneKV | 2026 | — | [arXiv:2612.37607](https://arxiv.org/abs/2612.37607) |
 | FuseSpec | 2026 | — | [arXiv:2612.37709](https://arxiv.org/abs/2612.37709) |
@@ -317,24 +317,24 @@ Three search scope modes are available via the mode selector above the result ba
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| Chain-of-Thought Prompting | 2022 | ~25,444 | [arXiv:2201.11903](https://arxiv.org/abs/2201.11903) |
+| Chain-of-Thought Prompting | 2022 | ~25,814 | [arXiv:2201.11903](https://arxiv.org/abs/2201.11903) |
 | ReAct: Reasoning + Acting | 2022 | ~12,685 | [arXiv:2210.03629](https://arxiv.org/abs/2210.03629) |
-| DeepSeek-R1 | 2025 | ~6,873 | [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) |
+| DeepSeek-R1 | 2025 | ~6,788 | [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) |
 
 #### Fine-tuning & Alignment
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| LoRA | 2021 | ~28,586 | [arXiv:2106.09685](https://arxiv.org/abs/2106.09685) |
+| LoRA | 2021 | ~29,159 | [arXiv:2106.09685](https://arxiv.org/abs/2106.09685) |
 | Direct Preference Optimization (DPO) | 2023 | ~12,358 | [arXiv:2305.18290](https://arxiv.org/abs/2305.18290) |
 
 #### Frontier Model Families
 
 | Paper | Year | ~Citations | arXiv |
 |-------|------|-----------|-------|
-| The Llama 3 Herd of Models | 2024 | ~22,510 | [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) |
+| The Llama 3 Herd of Models | 2024 | ~22,928 | [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) |
 | DeepSeek-V3 | 2024 | ~292 (curated) | [arXiv:2412.19437](https://arxiv.org/abs/2412.19437) |
-| Qwen3 Technical Report | 2025 | ~11,684 | [arXiv:2505.09388](https://arxiv.org/abs/2505.09388) |
+| Qwen3 Technical Report | 2025 | ~12,123 | [arXiv:2505.09388](https://arxiv.org/abs/2505.09388) |
 
 #### Modern Synthesis
 

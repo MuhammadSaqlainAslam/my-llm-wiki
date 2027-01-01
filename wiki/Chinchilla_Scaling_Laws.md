@@ -5,7 +5,7 @@ title: "Chinchilla Scaling Laws"
 authors: "Hoffmann et al."
 tags: [glossary, scaling, training, llms]
 arxiv: "2203.15556"
-citation_count: 4356
+citation_count: 4441
 tldr: "For a fixed compute budget, model size and training tokens should scale equally — overturning the Kaplan et al. belief that bigger models are always better."
 ---
 

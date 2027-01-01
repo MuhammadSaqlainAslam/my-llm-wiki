@@ -357,7 +357,7 @@
       "s1-Simple-Test-Time-Scaling",
       "Multi-Environment_RLVR_Training"
     ],
-    "citation_count": 484,
+    "citation_count": 496,
     "created": "2026-09-29",
     "arxiv": "2505.03335",
     "technical_report": "",
@@ -462,7 +462,7 @@
       "Reflexion",
       "RLVR"
     ],
-    "citation_count": 111,
+    "citation_count": 117,
     "created": "2026-09-01",
     "arxiv": "2601.01885",
     "technical_report": "",
@@ -505,7 +505,7 @@
       "Self-RAG",
       "RAPTOR"
     ],
-    "citation_count": 548,
+    "citation_count": 566,
     "created": "2026-09-01",
     "arxiv": "2501.09136",
     "technical_report": "",
@@ -579,7 +579,7 @@
       "Kimi-K3",
       "Mixture-of-Experts"
     ],
-    "citation_count": 119,
+    "citation_count": 125,
     "created": "2026-07-30",
     "arxiv": "2603.15031",
     "technical_report": "",
@@ -891,7 +891,7 @@
       "Mixture-of-Experts",
       "vLLM"
     ],
-    "citation_count": 574,
+    "citation_count": 590,
     "created": "2026-10-19",
     "arxiv": "2402.17764",
     "technical_report": "",
@@ -972,7 +972,7 @@
       "LLaMA-2",
       "The-Llama-3-Herd-of-Models"
     ],
-    "citation_count": 232,
+    "citation_count": 240,
     "created": "2026-10-19",
     "arxiv": "2412.09871",
     "technical_report": "",
@@ -1177,7 +1177,7 @@
       "GPT-3",
       "PaLM"
     ],
-    "citation_count": 25444,
+    "citation_count": 25814,
     "created": "2026-06-10",
     "arxiv": "2201.11903",
     "technical_report": "",
@@ -1261,7 +1261,7 @@
       "Kaplan_Scaling_Laws",
       "Speculative-Decoding"
     ],
-    "citation_count": 4356,
+    "citation_count": 4441,
     "created": "2026-05-28",
     "arxiv": "2203.15556",
     "technical_report": "",
@@ -1717,7 +1717,7 @@
       "Qwen3-Technical-Report",
       "GLM-5"
     ],
-    "citation_count": 19,
+    "citation_count": 20,
     "created": "2026-07-08",
     "arxiv": "2508.05232",
     "technical_report": "",
@@ -1797,7 +1797,7 @@
       "DreamerV3",
       "World-Model-Landscape"
     ],
-    "citation_count": 534,
+    "citation_count": 556,
     "created": "2026-06-29",
     "arxiv": "2405.12399",
     "technical_report": "",
@@ -1929,7 +1929,7 @@
       "GPQA",
       "Chain-of-Thought-Prompting-Elicits-Reasoning-in-Large-Language-Models"
     ],
-    "citation_count": 36,
+    "citation_count": 37,
     "created": "2026-10-13",
     "arxiv": "2602.13517",
     "technical_report": "",
@@ -1968,7 +1968,7 @@
       "Scaling_Laws",
       "Test-Time-Compute"
     ],
-    "citation_count": 6873,
+    "citation_count": 6788,
     "created": "2026-06-10",
     "arxiv": "2501.12948",
     "technical_report": "",
@@ -2283,7 +2283,7 @@
       "Constitutional-AI",
       "Transformer"
     ],
-    "citation_count": 12358,
+    "citation_count": 12532,
     "created": "2026-06-10",
     "arxiv": "2305.1829",
     "technical_report": "",
@@ -2483,7 +2483,7 @@
       "World-Models",
       "World-Model-Landscape"
     ],
-    "citation_count": 218,
+    "citation_count": 224,
     "created": "2026-06-29",
     "arxiv": "2509.24527",
     "technical_report": "",
@@ -2517,7 +2517,7 @@
       "DIAMOND",
       "VinePPO"
     ],
-    "citation_count": 1754,
+    "citation_count": 1785,
     "created": "2026-06-29",
     "arxiv": "2301.04104",
     "technical_report": "",
@@ -2560,7 +2560,7 @@
       "Medusa",
       "Lookahead-Decoding"
     ],
-    "citation_count": 566,
+    "citation_count": 592,
     "created": "2026-08-02",
     "arxiv": "2406.16858",
     "technical_report": "",
@@ -2601,7 +2601,7 @@
       "Medusa",
       "HYDRA"
     ],
-    "citation_count": 574,
+    "citation_count": 625,
     "created": "2026-08-02",
     "arxiv": "2503.01840",
     "technical_report": "",
@@ -2658,7 +2658,7 @@
       "HBM",
       "Inference-optimization"
     ],
-    "citation_count": 907,
+    "citation_count": 955,
     "created": "2026-05-20",
     "arxiv": "2401.15077",
     "technical_report": "",
@@ -2959,7 +2959,7 @@
       "Self-Instruct",
       "In-Context-Learning"
     ],
-    "citation_count": 5746,
+    "citation_count": 5781,
     "created": "2026-08-14",
     "arxiv": "2109.01652",
     "technical_report": "",
@@ -3224,7 +3224,7 @@
       "KV-Cache-Optimization",
       "Speculative-Decoding"
     ],
-    "citation_count": 6427,
+    "citation_count": 6598,
     "created": "2026-05-12",
     "arxiv": "2205.14135",
     "technical_report": "",
@@ -3302,7 +3302,7 @@
       "GQA",
       "Kernel-fusion"
     ],
-    "citation_count": 3973,
+    "citation_count": 4086,
     "created": "2026-05-20",
     "arxiv": "2307.08691",
     "technical_report": "",
@@ -3380,7 +3380,7 @@
       "Hardware-aware-algorithms",
       "Hardware-Acceleration-for-Neural-Networks"
     ],
-    "citation_count": 985,
+    "citation_count": 1033,
     "created": "2026-10-19",
     "arxiv": "2407.08608",
     "technical_report": "",
@@ -3512,7 +3512,7 @@
       "GAIA-2",
       "World-Model-Landscape"
     ],
-    "citation_count": 885,
+    "citation_count": 907,
     "created": "2026-06-29",
     "arxiv": "2309.17080",
     "technical_report": "",
@@ -3545,7 +3545,7 @@
       "World-Models",
       "World-Model-Landscape"
     ],
-    "citation_count": 255,
+    "citation_count": 268,
     "created": "2026-06-29",
     "arxiv": "2503.20523",
     "technical_report": "",
@@ -3582,7 +3582,7 @@
       "DeepSeek-V3-Technical-Report",
       "Qwen3-Technical-Report"
     ],
-    "citation_count": 877,
+    "citation_count": 925,
     "created": "2026-07-06",
     "arxiv": "2602.15763",
     "technical_report": "",
@@ -3903,7 +3903,7 @@
       "World-Model-Landscape",
       "World-Models"
     ],
-    "citation_count": 502,
+    "citation_count": 527,
     "created": "2026-06-29",
     "arxiv": "2408.14837",
     "technical_report": "",
@@ -3981,7 +3981,7 @@
       "State-Space-Models",
       "Flash-Attention"
     ],
-    "citation_count": 91,
+    "citation_count": 103,
     "created": "2026-06-24",
     "arxiv": "2605.22791",
     "technical_report": "",
@@ -4061,7 +4061,7 @@
       "LLM-Agent-Memory-Survey",
       "Agentic-Memory-AgeMem"
     ],
-    "citation_count": 7173,
+    "citation_count": 7372,
     "created": "2026-08-14",
     "arxiv": "2304.03442",
     "technical_report": "",
@@ -4177,7 +4177,7 @@
       "RAG",
       "In-Context-Learning"
     ],
-    "citation_count": 2058,
+    "citation_count": 2102,
     "created": "2026-08-14",
     "arxiv": "2305.15334",
     "technical_report": "",
@@ -4224,7 +4224,7 @@
       "Tree-of-Thoughts",
       "SWE-bench"
     ],
-    "citation_count": 2921,
+    "citation_count": 3013,
     "created": "2026-10-19",
     "arxiv": "2404.16130",
     "technical_report": "",
@@ -4277,7 +4277,7 @@
       "KV-Cache",
       "Nemotron-3"
     ],
-    "citation_count": 326,
+    "citation_count": 339,
     "created": "2026-05-20",
     "arxiv": "2402.19427",
     "technical_report": "",
@@ -4512,7 +4512,7 @@
       "EAGLE-3",
       "Speculative-Decoding"
     ],
-    "citation_count": 175,
+    "citation_count": 181,
     "created": "2026-08-02",
     "arxiv": "2402.05109",
     "technical_report": "",
@@ -4946,7 +4946,7 @@
       "Titans",
       "Memory-hierarchy"
     ],
-    "citation_count": 581,
+    "citation_count": 616,
     "created": "2026-10-19",
     "arxiv": "2405.14831",
     "technical_report": "",
@@ -5090,7 +5090,7 @@
       "Transformer",
       "Speculative-Decoding"
     ],
-    "citation_count": 509,
+    "citation_count": 521,
     "created": "2026-06-03",
     "arxiv": "2501.14249",
     "technical_report": "",
@@ -5220,7 +5220,7 @@
       "Priming",
       "Mamba"
     ],
-    "citation_count": 49,
+    "citation_count": 51,
     "created": "2026-09-01",
     "arxiv": "2507.06457",
     "technical_report": "",
@@ -5335,7 +5335,7 @@
       "DIAMOND",
       "World-Model-Landscape"
     ],
-    "citation_count": 478,
+    "citation_count": 486,
     "created": "2026-06-29",
     "arxiv": "2209.00588",
     "technical_report": "",
@@ -5604,7 +5604,7 @@
       "FLAN",
       "Self-Instruct"
     ],
-    "citation_count": 27180,
+    "citation_count": 27514,
     "created": "2026-06-10",
     "arxiv": "2203.02155",
     "technical_report": "",
@@ -5663,7 +5663,7 @@
       "LSTM",
       "BPE_Tokenization"
     ],
-    "citation_count": 606,
+    "citation_count": 621,
     "created": "2026-05-28",
     "arxiv": "2403.19887",
     "technical_report": "",
@@ -6063,7 +6063,7 @@
       "GQA",
       "Speculative-Decoding"
     ],
-    "citation_count": 966,
+    "citation_count": 1024,
     "created": "2026-06-11",
     "arxiv": "2401.18079",
     "technical_report": "",
@@ -6101,7 +6101,7 @@
       "Attention",
       "Speculative-Decoding"
     ],
-    "citation_count": 10144,
+    "citation_count": 10279,
     "created": "2026-06-03",
     "arxiv": "2001.08361",
     "technical_report": "",
@@ -6195,7 +6195,7 @@
       "SRAM",
       "Hardware-Acceleration-for-Neural-Networks"
     ],
-    "citation_count": 0,
+    "citation_count": 1,
     "created": "2026-12-23",
     "arxiv": "2612.12960",
     "technical_report": "",
@@ -6232,7 +6232,7 @@
       "Attention-Residuals",
       "Kimi-K3"
     ],
-    "citation_count": 501,
+    "citation_count": 513,
     "created": "2026-07-06",
     "arxiv": "2507.20534",
     "technical_report": "",
@@ -6281,7 +6281,7 @@
       "LatentMoE",
       "Nemotron-3"
     ],
-    "citation_count": 247,
+    "citation_count": 272,
     "created": "2026-07-30",
     "arxiv": "2607.24653",
     "technical_report": "",
@@ -6321,7 +6321,7 @@
       "VinePPO",
       "Absolute-Zero"
     ],
-    "citation_count": 1231,
+    "citation_count": 1246,
     "created": "2026-09-29",
     "arxiv": "2501.12599",
     "technical_report": "",
@@ -6473,7 +6473,7 @@
       "ReAct-Synergizing-Reasoning-and-Acting-in-Language-Models",
       "Agentic-Memory-AgeMem"
     ],
-    "citation_count": 83,
+    "citation_count": 91,
     "created": "2026-09-01",
     "arxiv": "2603.07670",
     "technical_report": "",
@@ -6558,7 +6558,7 @@
       "Qwen3-Technical-Report",
       "The-Llama-3-Herd-of-Models"
     ],
-    "citation_count": 1238,
+    "citation_count": 1280,
     "created": "2026-10-19",
     "arxiv": "2502.09992",
     "technical_report": "",
@@ -6609,7 +6609,7 @@
       "KV-Cache",
       "Mixture-of-Experts"
     ],
-    "citation_count": 19605,
+    "citation_count": 19730,
     "created": "2026-05-20",
     "arxiv": "2307.09288",
     "technical_report": "",
@@ -6659,7 +6659,7 @@
       "LLaMA-2",
       "Transformer"
     ],
-    "citation_count": 6653,
+    "citation_count": 6723,
     "created": "2026-06-21",
     "arxiv": "2310.03744",
     "technical_report": "",
@@ -6715,7 +6715,7 @@
       "RAG",
       "Lost-in-the-Middle"
     ],
-    "citation_count": 291,
+    "citation_count": 314,
     "created": "2026-10-19",
     "arxiv": "2510.09665",
     "technical_report": "",
@@ -6756,7 +6756,7 @@
       "Inference-Time-Scaling",
       "DeepSeek-R1-Incentivizing-Reasoning-Capability-in-LLMs-via-Reinforcement-Learning"
     ],
-    "citation_count": 28,
+    "citation_count": 30,
     "created": "2026-09-07",
     "arxiv": "2606.31779",
     "technical_report": "",
@@ -7017,7 +7017,7 @@
       "Decode-phase",
       "Transformer"
     ],
-    "citation_count": 505,
+    "citation_count": 528,
     "created": "2026-10-19",
     "arxiv": "2404.16710",
     "technical_report": "",
@@ -7052,7 +7052,7 @@
       "S4",
       "RWKV"
     ],
-    "citation_count": 55,
+    "citation_count": 60,
     "created": "2026-07-16",
     "arxiv": "2410.03943",
     "technical_report": "",
@@ -7087,7 +7087,7 @@
       "LinOSS",
       "Transformers-Are-SSMs"
     ],
-    "citation_count": 145,
+    "citation_count": 158,
     "created": "2026-07-16",
     "arxiv": "2411.12537",
     "technical_report": "",
@@ -7230,7 +7230,7 @@
       "Adapters-Selector",
       "Time-Varying-LoRA"
     ],
-    "citation_count": 28586,
+    "citation_count": 29159,
     "created": "2026-06-10",
     "arxiv": "2106.09685",
     "technical_report": "",
@@ -7272,7 +7272,7 @@
       "QLoRA",
       "Parameter-Efficient-Fine-Tuning"
     ],
-    "citation_count": 18,
+    "citation_count": 19,
     "created": "2026-07-08",
     "arxiv": "2501.16559",
     "technical_report": "",
@@ -7443,7 +7443,7 @@
       "Kimi-k1.5",
       "RLVR"
     ],
-    "citation_count": 10,
+    "citation_count": 11,
     "created": "2026-09-29",
     "arxiv": "2605.02572",
     "technical_report": "",
@@ -7520,7 +7520,7 @@
       "Draft-model",
       "Transformer"
     ],
-    "citation_count": 463,
+    "citation_count": 477,
     "created": "2026-05-20",
     "arxiv": "2402.02057",
     "technical_report": "",
@@ -7605,7 +7605,7 @@
       "KV-Cache-Optimization",
       "In-Context-Learning"
     ],
-    "citation_count": 6740,
+    "citation_count": 6968,
     "created": "2026-08-14",
     "arxiv": "2307.03172",
     "technical_report": "",
@@ -7770,7 +7770,7 @@
       "RLHF",
       "Transformer"
     ],
-    "citation_count": 76,
+    "citation_count": 79,
     "created": "2026-06-03",
     "arxiv": "2602.00933",
     "technical_report": "",
@@ -7881,7 +7881,7 @@
       "KV-Cache-Optimization",
       "Speculative-Decoding"
     ],
-    "citation_count": 162,
+    "citation_count": 175,
     "created": "2026-07-16",
     "arxiv": "2408.11049",
     "technical_report": "",
@@ -7950,7 +7950,7 @@
       "Transformer",
       "Mixture-of-Experts"
     ],
-    "citation_count": 11314,
+    "citation_count": 11599,
     "created": "2026-04-28",
     "arxiv": "2312.00752",
     "technical_report": "",
@@ -8267,7 +8267,7 @@
       "Gated-Linear-Attention",
       "Jamba"
     ],
-    "citation_count": 181,
+    "citation_count": 195,
     "created": "2026-05-28",
     "arxiv": "2603.15569",
     "technical_report": "",
@@ -8521,7 +8521,7 @@
       "LLaMA-2",
       "Inference-optimization"
     ],
-    "citation_count": 1250,
+    "citation_count": 1306,
     "created": "2026-05-20",
     "arxiv": "2401.10774",
     "technical_report": "",
@@ -8600,7 +8600,7 @@
       "Prefill",
       "Decode-phase"
     ],
-    "citation_count": 227,
+    "citation_count": 233,
     "created": "2026-10-19",
     "arxiv": "2305.07185",
     "technical_report": "",
@@ -8685,7 +8685,7 @@
       "Transformer",
       "LLaMA-2"
     ],
-    "citation_count": 3572,
+    "citation_count": 3587,
     "created": "2026-06-21",
     "arxiv": "2304.10592",
     "technical_report": "",
@@ -8736,7 +8736,7 @@
       "KV-Cache-Optimization",
       "GPU"
     ],
-    "citation_count": 78,
+    "citation_count": 89,
     "created": "2026-10-13",
     "arxiv": "2606.13392",
     "technical_report": "",
@@ -8775,7 +8775,7 @@
       "Scaling_Laws",
       "LoRA-Low-Rank-Adaptation-of-Large-Language-Models"
     ],
-    "citation_count": 110,
+    "citation_count": 117,
     "created": "2026-06-24",
     "arxiv": "2601.08584",
     "technical_report": "",
@@ -8816,7 +8816,7 @@
       "Transformer",
       "DeepSeek_V4"
     ],
-    "citation_count": 2419,
+    "citation_count": 2460,
     "created": "2026-05-20",
     "arxiv": "2401.04088",
     "technical_report": "",
@@ -8871,7 +8871,7 @@
       "Transformer",
       "GPU"
     ],
-    "citation_count": 362,
+    "citation_count": 370,
     "created": "2026-10-19",
     "arxiv": "2404.02258",
     "technical_report": "",
@@ -8906,7 +8906,7 @@
       "MoE-Evolution-Survey",
       "Routing-Free-MoE"
     ],
-    "citation_count": 5860,
+    "citation_count": 5977,
     "created": "2026-04-28",
     "arxiv": "2101.03961",
     "technical_report": "",
@@ -9036,7 +9036,7 @@
       "Long-Range-Arena",
       "Lost-in-the-Middle"
     ],
-    "citation_count": 378,
+    "citation_count": 400,
     "created": "2026-10-19",
     "arxiv": "2407.00079",
     "technical_report": "",
@@ -9557,7 +9557,7 @@
       "DeepSeek-V2",
       "GPU"
     ],
-    "citation_count": 723,
+    "citation_count": 762,
     "created": "2026-10-19",
     "arxiv": "2502.11089",
     "technical_report": "",
@@ -9609,7 +9609,7 @@
       "Paged-attention",
       "GPU"
     ],
-    "citation_count": 0,
+    "citation_count": 2,
     "created": "2026-12-23",
     "arxiv": "2612.30355",
     "technical_report": "",
@@ -9679,7 +9679,7 @@
       "Mixture-of-Experts",
       "Transformer"
     ],
-    "citation_count": 72,
+    "citation_count": 78,
     "created": "2026-04-28",
     "arxiv": "2512.20856",
     "technical_report": "",
@@ -9754,7 +9754,7 @@
       "GRPO",
       "Hardware-Aware-Scan"
     ],
-    "citation_count": 79,
+    "citation_count": 86,
     "created": "2026-06-17",
     "arxiv": "2604.12374",
     "technical_report": "https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Super-Technical-Report.pdf",
@@ -9987,7 +9987,7 @@
       "Mixtral",
       "GLM-5"
     ],
-    "citation_count": 442,
+    "citation_count": 456,
     "created": "2026-07-16",
     "arxiv": "2409.02060",
     "technical_report": "",
@@ -10070,7 +10070,7 @@
       "On-Policy-Distillation",
       "Qwen3-Technical-Report"
     ],
-    "citation_count": 787,
+    "citation_count": 797,
     "created": "2026-10-19",
     "arxiv": "2403.07691",
     "technical_report": "KTO arXiv:2402.01306",
@@ -10143,7 +10143,7 @@
       "RLHF",
       "RLVR"
     ],
-    "citation_count": 1766,
+    "citation_count": 1851,
     "created": "2026-06-03",
     "arxiv": "2404.07972",
     "technical_report": "",
@@ -10226,7 +10226,7 @@
       "Sparrow",
       "GRPO"
     ],
-    "citation_count": 18,
+    "citation_count": 19,
     "created": "2026-08-02",
     "arxiv": "2603.22117",
     "technical_report": "",
@@ -11031,7 +11031,7 @@
       "KV-Cache",
       "Multi-Token-Prediction"
     ],
-    "citation_count": 56,
+    "citation_count": 64,
     "created": "2026-06-11",
     "arxiv": "2502.10424",
     "technical_report": "",
@@ -11201,7 +11201,7 @@
       "RLHF",
       "Inference-Time-Scaling"
     ],
-    "citation_count": 11684,
+    "citation_count": 12123,
     "created": "2026-06-10",
     "arxiv": "2505.09388",
     "technical_report": "",
@@ -11248,7 +11248,7 @@
       "RAPTOR",
       "Agentic-RAG-Survey"
     ],
-    "citation_count": 23461,
+    "citation_count": 24152,
     "created": "2026-08-14",
     "arxiv": "2005.11401",
     "technical_report": "",
@@ -11296,7 +11296,7 @@
       "Self-RAG",
       "RETRO"
     ],
-    "citation_count": 1006,
+    "citation_count": 1049,
     "created": "2026-08-14",
     "arxiv": "2401.18059",
     "technical_report": "",
@@ -11341,7 +11341,7 @@
       "Transformer",
       "KV-Cache-Optimization"
     ],
-    "citation_count": 2134,
+    "citation_count": 2165,
     "created": "2026-08-14",
     "arxiv": "2112.04426",
     "technical_report": "",
@@ -11617,7 +11617,7 @@
       "RetNet",
       "State-Space-Model"
     ],
-    "citation_count": 1386,
+    "citation_count": 1411,
     "created": "2026-05-20",
     "arxiv": "2305.13048",
     "technical_report": "",
@@ -11860,7 +11860,7 @@
       "Speculative-Decoding",
       "KV-Cache"
     ],
-    "citation_count": 739,
+    "citation_count": 811,
     "created": "2026-09-07",
     "arxiv": "2502.05171",
     "technical_report": "",
@@ -11905,7 +11905,7 @@
       "Self-RAG",
       "Chain-of-Thought-Prompting-Elicits-Reasoning-in-Large-Language-Models"
     ],
-    "citation_count": 7762,
+    "citation_count": 8042,
     "created": "2026-08-14",
     "arxiv": "2303.11366",
     "technical_report": "",
@@ -11961,7 +11961,7 @@
       "Linear-attention",
       "State-Space-Model"
     ],
-    "citation_count": 898,
+    "citation_count": 911,
     "created": "2026-05-20",
     "arxiv": "2307.08621",
     "technical_report": "",
@@ -12068,7 +12068,7 @@
       "Flash-Attention",
       "XPOS"
     ],
-    "citation_count": 8019,
+    "citation_count": 8265,
     "created": "2026-05-20",
     "arxiv": "2104.09864",
     "technical_report": "",
@@ -13104,7 +13104,7 @@
       "GQA",
       "KVQuant"
     ],
-    "citation_count": 1373,
+    "citation_count": 1450,
     "created": "2026-06-11",
     "arxiv": "2404.14469",
     "technical_report": "",
@@ -13219,7 +13219,7 @@
       "Multi-Token-Prediction",
       "Sliding-window-attention"
     ],
-    "citation_count": 13,
+    "citation_count": 14,
     "created": "2026-06-11",
     "arxiv": "2602.07223",
     "technical_report": "",
@@ -13289,7 +13289,7 @@
       "RLVR",
       "EAPO"
     ],
-    "citation_count": 29,
+    "citation_count": 32,
     "created": "2026-08-02",
     "arxiv": "2504.19095",
     "technical_report": "",
@@ -13327,7 +13327,7 @@
       "EAGLE",
       "KV-Cache"
     ],
-    "citation_count": 2772,
+    "citation_count": 2914,
     "created": "2026-04-28",
     "arxiv": "2211.17192",
     "technical_report": "",
@@ -13531,7 +13531,7 @@
       "KV-Cache-Optimization",
       "Speculative-Decoding"
     ],
-    "citation_count": 1503,
+    "citation_count": 1580,
     "created": "2026-07-13",
     "arxiv": "2302.01318",
     "technical_report": "",
@@ -13720,7 +13720,7 @@
       "GLM-5",
       "Kimi-K2"
     ],
-    "citation_count": 42,
+    "citation_count": 44,
     "created": "2026-07-30",
     "arxiv": "2602.10604",
     "technical_report": "",
@@ -14158,7 +14158,7 @@
       "Mixture-of-Experts",
       "GPT-4-Technical-Report"
     ],
-    "citation_count": 22510,
+    "citation_count": 22928,
     "created": "2026-06-10",
     "arxiv": "2407.21783",
     "technical_report": "",
@@ -14427,7 +14427,7 @@
       "State-Space-Model",
       "Linear-attention"
     ],
-    "citation_count": 516,
+    "citation_count": 541,
     "created": "2026-10-19",
     "arxiv": "2501.00663",
     "technical_report": "",
@@ -14492,7 +14492,7 @@
       "Scaling_Laws",
       "LoRA-Low-Rank-Adaptation-of-Large-Language-Models"
     ],
-    "citation_count": 15,
+    "citation_count": 16,
     "created": "2026-07-16",
     "arxiv": "2410.23168",
     "technical_report": "",
@@ -14529,7 +14529,7 @@
       "Gorilla",
       "Toolformer"
     ],
-    "citation_count": 2895,
+    "citation_count": 2971,
     "created": "2026-06-03",
     "arxiv": "2307.16789",
     "technical_report": "",
@@ -14566,7 +14566,7 @@
       "RLHF",
       "InstructGPT"
     ],
-    "citation_count": 7426,
+    "citation_count": 7635,
     "created": "2026-06-10",
     "arxiv": "2302.04761",
     "technical_report": "",
@@ -14604,7 +14604,7 @@
       "Attention-Residuals",
       "Nemotron-3"
     ],
-    "citation_count": 211360,
+    "citation_count": 213611,
     "created": "2026-04-28",
     "arxiv": "1706.03762",
     "technical_report": "",
@@ -14831,7 +14831,7 @@
       "Multi-head-attention",
       "FlashAttention"
     ],
-    "citation_count": 2510,
+    "citation_count": 2593,
     "created": "2026-05-12",
     "arxiv": "2405.21060",
     "technical_report": "",
@@ -15080,7 +15080,7 @@
       "V-JEPA-2",
       "World-Model-Landscape"
     ],
-    "citation_count": 933,
+    "citation_count": 995,
     "created": "2026-06-29",
     "arxiv": "2404.08471",
     "technical_report": "",
@@ -15116,7 +15116,7 @@
       "World-Models",
       "Dreamer-4"
     ],
-    "citation_count": 1513,
+    "citation_count": 1616,
     "created": "2026-06-29",
     "arxiv": "2506.09985",
     "technical_report": "",
@@ -15156,7 +15156,7 @@
       "V-JEPA-2",
       "Transformer"
     ],
-    "citation_count": 105,
+    "citation_count": 109,
     "created": "2026-09-01",
     "arxiv": "2512.10942",
     "technical_report": "",
@@ -15193,7 +15193,7 @@
       "KV-Cache",
       "Hybrid-memory"
     ],
-    "citation_count": 14,
+    "citation_count": 17,
     "created": "2026-09-01",
     "arxiv": "2605.17613",
     "technical_report": "",
@@ -15265,7 +15265,7 @@
       "Ministral-3",
       "Multi-Environment_RLVR_Training"
     ],
-    "citation_count": 232,
+    "citation_count": 244,
     "created": "2026-06-28",
     "arxiv": "2410.01679",
     "technical_report": "",
@@ -15528,7 +15528,7 @@
       "Multi-Environment_RLVR_Training",
       "World-Model-Landscape"
     ],
-    "citation_count": 2663,
+    "citation_count": 2711,
     "created": "2026-06-29",
     "arxiv": "1803.10122",
     "technical_report": "",
@@ -15640,7 +15640,7 @@
       "vLLM",
       "GPU"
     ],
-    "citation_count": 224,
+    "citation_count": 231,
     "created": "2026-10-19",
     "arxiv": "2405.05254",
     "technical_report": "",
@@ -15916,7 +15916,7 @@
       "Inference-Time-Scaling",
       "Illusion-of-Thinking"
     ],
-    "citation_count": 1795,
+    "citation_count": 1828,
     "created": "2026-09-29",
     "arxiv": "2501.19393",
     "technical_report": "",
@@ -16097,7 +16097,7 @@
       "Nemotron-3",
       "State-Space-Model"
     ],
-    "citation_count": 792,
+    "citation_count": 808,
     "created": "2026-05-12",
     "arxiv": "2405.04517",
     "technical_report": "",

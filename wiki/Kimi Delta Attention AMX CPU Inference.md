@@ -5,7 +5,7 @@ title: "Architecture-aware Kimi Delta Attention Inference on AMX CPUs"
 authors: "Yukun Zhou, Yiming Qiao, Guangxin He"
 year: 2026
 arxiv: "2612.12960"
-citation_count: 0
+citation_count: 1
 tags: [hardware, cpu, inference, linear-attention, prefill, decode-phase, kernel-fusion]
 tldr: "Redesigning Kimi Delta Attention kernels around whole-head locality in private CPU L2 caches delivers 2.66–3.21× prefill-kernel and 1.17–1.59× decode-kernel speedups over GPU-flow CPU baselines on 64 Xeon AMX cores."
 aliases: [KDA on AMX CPUs, Kimi Delta Attention CPU Inference]

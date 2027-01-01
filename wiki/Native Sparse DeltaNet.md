@@ -5,7 +5,7 @@ title: "Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Pag
 authors: "Lele Yang, Muxi Diao, Zhonghao Yan, Jiankang Chen, Bin Wen, Tingting Gao, Wentao Zhang, Kongming Liang, Zhanyu Ma, Weiran Xu"
 year: 2026
 arxiv: "2612.30355"
-citation_count: 0
+citation_count: 2
 tags: [linear-attention, deltanet, long-context, sparse-memory, hardware, inference]
 tldr: "Native Sparse DeltaNet pages recurrent memory in 4 KiB blocks, improving 64K RULER accuracy from 20.9% to 53.0%, accelerating block-sparse training 5.9×, and cutting GPU memory by up to 85%."
 aliases: [Native Sparse DeltaNet, NSD]
